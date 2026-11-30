@@ -29,46 +29,50 @@
     --border: oklch(0.9 0.005 80);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px; }
+  body { font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-feature-settings: "ss01", "cv11"; -webkit-font-smoothing: antialiased; background: var(--bg); color: var(--text); line-height: 1.625; font-size: 16px; }
   .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
   header { padding: 20px 0; border-bottom: 1px solid var(--border); }
   .logo img { height: 28px; width: auto; display: block; }
   .hero { padding: 72px 0 56px; text-align: center; }
-  .eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
-  h1 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 3.2rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 20px; }
-  .subhead { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
-  .cta { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 2px; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; }
+  .eyebrow { font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  h1, h2, h3, h4 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-weight: 500; letter-spacing: -0.02em; }
+  h1 { font-size: clamp(44px, 6.5vw, 84px); line-height: 0.98; margin-bottom: 20px; }
+  .subhead { font-size: 18px; line-height: 1.625; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
+  .cta { display: inline-flex; align-items: center; padding: 14px 28px; border-radius: 2px; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; }
   .cta:hover { opacity: 0.85; }
   .note { font-size: 0.9rem; color: var(--muted); margin-top: 14px; }
   section { padding: 56px 0; }
-  h2 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 2.2rem; font-weight: 500; margin-bottom: 32px; text-align: center; }
+  h2 { font-size: clamp(32px, 3.8vw, 52px); line-height: 1.05; margin-bottom: 32px; text-align: center; }
   .features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .card { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 28px 24px; }
-  .card h3 { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; font-weight: 500; margin-bottom: 8px; }
-  .card p { color: var(--muted); font-size: 0.95rem; }
+  .card h3 { font-size: 24px; line-height: 1.2; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 15px; line-height: 1.625; }
   .pain { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 40px; }
   .pain ul { list-style: none; }
   .pain li { padding: 8px 0; padding-left: 24px; position: relative; color: var(--muted); }
   .pain li:before { content: "—"; position: absolute; left: 0; color: var(--text); }
   .form-section { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 48px 40px; text-align: center; margin: 20px 0 40px; }
   form { max-width: 440px; margin: 0 auto; text-align: left; }
-  label { display: block; font-size: 0.85rem; margin-bottom: 6px; font-weight: 500; }
-  input, select, textarea { width: 100%; padding: 10px 12px; margin-bottom: 16px; background: var(--bg); border: 1px solid var(--border); border-radius: 2px; color: var(--text); font-size: 1rem; font-family: Inter, sans-serif; }
-  button[type="submit"] { width: 100%; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); border: none; padding: 12px 18px; border-radius: 2px; font-weight: 500; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; font-family: Inter, sans-serif; }
+  label { display: block; margin-bottom: 8px; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+  input, select, textarea { width: 100%; padding: 12px 0; margin-bottom: 24px; background: transparent; border: none; border-bottom: 1px solid color-mix(in oklch, var(--text) 30%, transparent); border-radius: 0; color: var(--text); font-size: 15px; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; }
+  input:focus, select:focus, textarea:focus { outline: none; border-bottom-color: var(--text); }
+  button[type="submit"] { background: #0a0a0a; color: #fafaf5; border: none; padding: 14px 28px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; }
+  .v2-thanks { margin-top: 2.5rem; border: 1px solid var(--border); padding: 2rem; text-align: left; }
+  .v2-thanks .thanks-title { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 24px; font-weight: 500; letter-spacing: -0.02em; color: var(--text); }
   .disclaimer { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
   footer { border-top: 1px solid var(--border); padding: 36px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
   footer a { color: var(--text); }
   @media (max-width: 768px) {
     .container { padding: 0 20px; }
     .hero { padding: 48px 0 36px; }
-    h1 { font-size: 2.4rem; }
-    .subhead { font-size: 1.05rem; }
-    h2 { font-size: 1.85rem; }
+    h1 { font-size: 44px; }
+    .subhead { font-size: 17px; }
+    h2 { font-size: 32px; }
     .features { grid-template-columns: 1fr; }
     .form-section, .pain { padding: 28px 20px; }
     input, select, textarea { font-size: 16px; }
   }
-  @media (max-width: 480px) { h1 { font-size: 2rem; } .container { padding: 0 16px; } }
+  @media (max-width: 480px) { h1 { font-size: 40px; } .container { padding: 0 16px; } }
 
   /* Additions for SEO/AI-search upgrade (existing rules above are unchanged) */
   .answer { font-size: 1rem; color: var(--text); max-width: 680px; margin: 24px auto 0; }
@@ -81,8 +85,9 @@
   .faq { max-width: 720px; margin: 0 auto; text-align: left; }
   .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
   .faq-item:first-child { padding-top: 0; }
-  .faq-item h3 { font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 1.05rem; font-weight: 600; line-height: 1.4; margin-bottom: 8px; }
-  .faq-item p { color: var(--muted); font-size: 0.95rem; }
+  .faq-item h3 { font-size: 22px; line-height: 1.2; margin-bottom: 8px; }
+  .faq-item p { color: var(--muted); font-size: 15px; line-height: 1.625; }
+  @media (max-width: 768px) { .faq-item h3 { font-size: 20px; } }
   @media (max-width: 768px) { .features-3 { grid-template-columns: 1fr; } }
 </style>
 <script type="application/ld+json">
@@ -323,15 +328,15 @@
   <div class="container">
     <h2>Request a Pilot</h2>
     <p>Start with one real question on one real case. We’ll reach out to schedule a time that works for you.</p>
-    <form action="https://publius.law/demo/" method="get">
-      <label for="name">Name</label>
-      <input type="text" id="name" name="name" required placeholder="Your name">
-      <label for="email">Email</label>
-      <input type="email" id="email" name="email" required placeholder="you@firm.com">
+    <form data-v2-form="1" data-subject="Publius family law pilot request" data-thanks="&lt;p class=&quot;eyebrow&quot;&gt;Request received&lt;/p&gt;&lt;p class=&quot;thanks-title&quot;&gt;Thank you.&lt;/p&gt;&lt;p class=&quot;note&quot;&gt;A member of our team will be in touch within one business day.&lt;/p&gt;">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
       <label for="firm">Firm / Practice</label>
-      <input type="text" id="firm" name="firm" placeholder="Firm name or solo practice">
+      <input type="text" id="firm" name="firm">
       <label for="notes">Anything else we should know?</label>
-      <textarea id="notes" name="notes" rows="3" placeholder="Optional — e.g., document volume, specific pain point"></textarea>
+      <textarea id="notes" name="notes" rows="4"></textarea>
       <button type="submit">Submit Request</button>
     </form>
     <p class="disclaimer">By submitting this form, you agree to receive communications from Publius about our products and services. Publius does not provide legal advice.</p>
@@ -344,5 +349,19 @@
     <p style="margin-top: 8px;">© Publius 2026 · <a href="https://publius.law/">publius.law</a></p>
   </div>
 </footer>
+<script>
+(function(){
+var F="https://formspree.io/f/xlgbkyzz";
+document.querySelectorAll("form[data-v2-form]").forEach(function(f){
+ var busy=false;
+ f.addEventListener("submit",function(e){
+  e.preventDefault(); if(busy) return; busy=true;
+  var fd=new FormData(f); fd.append("_subject",f.getAttribute("data-subject"));
+  var done=function(){var t=document.createElement("div");t.className="v2-thanks";t.setAttribute("role","status");t.innerHTML=f.getAttribute("data-thanks");f.replaceWith(t)};
+  fetch(F,{method:"POST",body:fd,mode:"no-cors"}).then(done,done);
+ });
+});
+})();
+</script>
 </body>
 </html>
