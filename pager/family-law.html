@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI for Family Law Attorneys: Case Intelligence | Publius</title>
+<meta name="description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<link rel="canonical" href="https://publius.law/practice/family-law/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Publius">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://publius.law/practice/family-law/">
+<meta property="og:title" content="AI for Family Law Attorneys: Case Intelligence | Publius">
+<meta property="og:description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<meta property="og:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI for Family Law Attorneys: Case Intelligence | Publius">
+<meta name="twitter:description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<meta name="twitter:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: oklch(0.985 0.005 85);
+    --text: oklch(0.16 0.005 60);
+    --muted: oklch(0.42 0.005 70);
+    --surface: #ffffff;
+    --border: oklch(0.9 0.005 80);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; font-size: 16px; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 20px 0; border-bottom: 1px solid var(--border); }
+  .logo img { height: 28px; width: auto; display: block; }
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .eyebrow { font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  h1 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 3.2rem; font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; margin-bottom: 20px; }
+  .subhead { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
+  .cta { display: inline-flex; align-items: center; padding: 10px 18px; border-radius: 2px; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); font-size: 12px; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; }
+  .cta:hover { opacity: 0.85; }
+  .note { font-size: 0.9rem; color: var(--muted); margin-top: 14px; }
+  section { padding: 56px 0; }
+  h2 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 2.2rem; font-weight: 500; margin-bottom: 32px; text-align: center; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 28px 24px; }
+  .card h3 { font-family: "Cormorant Garamond", serif; font-size: 1.4rem; font-weight: 500; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 0.95rem; }
+  .pain { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 40px; }
+  .pain ul { list-style: none; }
+  .pain li { padding: 8px 0; padding-left: 24px; position: relative; color: var(--muted); }
+  .pain li:before { content: "—"; position: absolute; left: 0; color: var(--text); }
+  .form-section { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 48px 40px; text-align: center; margin: 20px 0 40px; }
+  form { max-width: 440px; margin: 0 auto; text-align: left; }
+  label { display: block; font-size: 0.85rem; margin-bottom: 6px; font-weight: 500; }
+  input, select, textarea { width: 100%; padding: 10px 12px; margin-bottom: 16px; background: var(--bg); border: 1px solid var(--border); border-radius: 2px; color: var(--text); font-size: 1rem; font-family: Inter, sans-serif; }
+  button[type="submit"] { width: 100%; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); border: none; padding: 12px 18px; border-radius: 2px; font-weight: 500; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; cursor: pointer; font-family: Inter, sans-serif; }
+  .disclaimer { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
+  footer { border-top: 1px solid var(--border); padding: 36px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--text); }
+  @media (max-width: 768px) {
+    .container { padding: 0 20px; }
+    .hero { padding: 48px 0 36px; }
+    h1 { font-size: 2.4rem; }
+    .subhead { font-size: 1.05rem; }
+    h2 { font-size: 1.85rem; }
+    .features { grid-template-columns: 1fr; }
+    .form-section, .pain { padding: 28px 20px; }
+    input, select, textarea { font-size: 16px; }
+  }
+  @media (max-width: 480px) { h1 { font-size: 2rem; } .container { padding: 0 16px; } }
+
+  /* Additions for SEO/AI-search upgrade (existing rules above are unchanged) */
+  .answer { font-size: 1rem; color: var(--text); max-width: 680px; margin: 24px auto 0; }
+  .section-intro { font-size: 1rem; color: var(--muted); max-width: 720px; margin: -8px auto 32px; text-align: center; }
+  .features-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .features-3 .card:last-child { grid-column: 1 / -1; }
+  .pain p { color: var(--muted); }
+  .pain p + p { margin-top: 16px; }
+  .pain a, .card a { color: var(--text); }
+  .faq { max-width: 720px; margin: 0 auto; text-align: left; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .faq-item:first-child { padding-top: 0; }
+  .faq-item h3 { font-family: Inter, ui-sans-serif, system-ui, sans-serif; font-size: 1.05rem; font-weight: 600; line-height: 1.4; margin-bottom: 8px; }
+  .faq-item p { color: var(--muted); font-size: 0.95rem; }
+  @media (max-width: 768px) { .features-3 { grid-template-columns: 1fr; } }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://publius.law/practice/family-law/#webpage",
+      "url": "https://publius.law/practice/family-law/",
+      "name": "AI for Family Law Attorneys: Case Intelligence | Publius",
+      "description": "AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.",
+      "isPartOf": {
+        "@id": "https://publius.law/#website"
+      },
+      "about": [
+        {
+          "@id": "https://publius.law/#organization"
+        },
+        {
+          "@id": "https://publius.law/#product"
+        }
+      ],
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@id": "https://publius.law/practice/family-law/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://publius.law/practice/family-law/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://publius.law/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Practice Areas",
+          "item": "https://publius.law/practice/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Family Law",
+          "item": "https://publius.law/practice/family-law/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://publius.law/practice/family-law/#faq",
+      "isPartOf": {
+        "@id": "https://publius.law/practice/family-law/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Publius help with financial discovery in divorce cases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Publius indexes bank statements, tax returns, and asset disclosures in one workspace, flagging inconsistencies — unreported accounts, timing gaps, and contradictions between filings — so attorneys walk into hearings with a complete financial picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Publius for custody disputes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius builds structured timelines from parenting logs, communications, and incident records — giving attorneys a clear, source-linked chronology for mediation or hearing preparation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Publius handle emails, texts, and messaging history in a family matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records. Every answer links back to the document and passage it came from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Publius help me prepare for a settlement conference or hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius organizes the financial, communications, and custody record in one workspace, so preparation for settlement conferences, mediation, and hearings is grounded in cited documents rather than memory. You review each source before relying on it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to upload sensitive family records to Publius?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All data is encrypted in transit and at rest. Each client workspace is isolated. Publius never uses your case data to train models, and you retain full control of your files. Publius is pursuing SOC 2 compliance; that work is in progress, not completed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I try Publius on a family law matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Request a pilot. Every pilot starts with one real question on one real case, such as a financial disclosure you need to check or a custody timeline you need to rebuild. The team will reach out to schedule a time that works for you. Publius is a legal technology provider, not a law firm, and does not provide legal advice."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="/" class="logo" aria-label="Publius — Home">
+      <img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="125" height="28">
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">For Family Law Practitioners</div>
+    <h1>Clarity in the most sensitive matters.</h1>
+    <p class="subhead">Publius connects scattered case files into a source-grounded workspace — so solo and small firm attorneys can find the facts, see the connections, and prepare faster on document-heavy family law matters.</p>
+    <a href="#request" class="cta">Request a Pilot</a>
+    <p class="note">Bring one matter. See what Publius finds.</p>
+    <p class="answer">Publius helps family law attorneys connect financial documents, communications, and custody records into one source-linked workspace, so client meetings, hearings, and negotiations are grounded in the record, not memory.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Built for family law case records</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Source-linked answers</h3>
+        <p>Every answer links back to the document and passage — bank statements, tax returns, asset disclosures, and communications.</p>
+      </div>
+      <div class="card">
+        <h3>Connect the record</h3>
+        <p>Link people, dates, financial events, communications, and parenting incidents into one coherent view of the matter.</p>
+      </div>
+      <div class="card">
+        <h3>Prepare with confidence</h3>
+        <p>Reuse the connected context for client meetings, settlement conferences, mediation, and hearing preparation.</p>
+      </div>
+      <div class="card">
+        <h3>Secure by design</h3>
+        <p>Encrypted in transit and at rest. Isolated workspaces. Your case data is never used to train models.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="pain">
+      <h2 style="margin-bottom: 20px;">Family law matters generate dense financial, communications, and custody records</h2>
+      <ul>
+        <li>Bank statements, tax returns, and asset disclosures</li>
+        <li>Emails, texts, and messaging history that may span years</li>
+        <li>Parenting logs, custody exchanges, and incident records</li>
+        <li>Declarations and supporting records that must stay consistent</li>
+        <li>Chronologies needed for mediation, hearings, and client review</li>
+      </ul>
+      <p style="margin-top: 20px; color: var(--muted);">Publius starts with the matter — so preparation begins from understanding, not from searching.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>What Publius does for family law attorneys</h2>
+    <div class="features features-3">
+      <div class="card">
+        <h3>Financial discovery</h3>
+        <p>Indexes financial documents — bank statements, tax returns, asset disclosures — and surfaces inconsistencies: unreported accounts, timing gaps, contradictions between declarations and supporting records.</p>
+      </div>
+      <div class="card">
+        <h3>Communications review</h3>
+        <p>Searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records.</p>
+      </div>
+      <div class="card">
+        <h3>Custody timelines</h3>
+        <p>Assembles chronologies of parenting events, custody exchanges, and incidents from the underlying documents — ready for mediation, hearing prep, or client review.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="pain">
+      <h2 style="margin-bottom: 20px;">Where family law preparation gets slow</h2>
+      <p>A family law matter often starts with a stack of financial documents: bank statements, tax returns, and asset disclosures. The same figures appear in several of them, and they have to agree. Publius indexes these records in one workspace and surfaces inconsistencies — unreported accounts, timing gaps, and contradictions between declarations and supporting records — so a figure in a filing can be traced to the document behind it.</p>
+      <p>Communications can span years and sit in different places. Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant, without manual scrolling through the full record.</p>
+      <p>Custody work depends on a clear chronology. Publius assembles timelines of parenting events, custody exchanges, and incidents from the underlying documents, ready for mediation, hearing preparation, or client review. Every answer links back to the document and passage it came from. You review the source, and you decide what it means for the case.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Can Publius help with financial discovery in divorce cases?</h3>
+        <p>Yes. Publius indexes bank statements, tax returns, and asset disclosures in one workspace, flagging inconsistencies — unreported accounts, timing gaps, and contradictions between filings — so attorneys walk into hearings with a complete financial picture.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use Publius for custody disputes?</h3>
+        <p>Publius builds structured timelines from parenting logs, communications, and incident records — giving attorneys a clear, source-linked chronology for mediation or hearing preparation.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How does Publius handle emails, texts, and messaging history in a family matter?</h3>
+        <p>Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records. Every answer links back to the document and passage it came from.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can Publius help me prepare for a settlement conference or hearing?</h3>
+        <p>Publius organizes the financial, communications, and custody record in one workspace, so preparation for settlement conferences, mediation, and hearings is grounded in cited documents rather than memory. You review each source before relying on it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is it safe to upload sensitive family records to Publius?</h3>
+        <p>All data is encrypted in transit and at rest. Each client workspace is isolated. Publius never uses your case data to train models, and you retain full control of your files. Publius is pursuing SOC 2 compliance; that work is in progress, not completed.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I try Publius on a family law matter?</h3>
+        <p>Request a pilot. Every pilot starts with one real question on one real case, such as a financial disclosure you need to check or a custody timeline you need to rebuild. The team will reach out to schedule a time that works for you. Publius is a legal technology provider, not a law firm, and does not provide legal advice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="request" class="form-section">
+  <div class="container">
+    <h2>Request a Pilot</h2>
+    <p>Start with one real question on one real case. We’ll reach out to schedule a time that works for you.</p>
+    <form action="https://publius.law/demo/" method="get">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required placeholder="Your name">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required placeholder="you@firm.com">
+      <label for="firm">Firm / Practice</label>
+      <input type="text" id="firm" name="firm" placeholder="Firm name or solo practice">
+      <label for="notes">Anything else we should know?</label>
+      <textarea id="notes" name="notes" rows="3" placeholder="Optional — e.g., document volume, specific pain point"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+    <p class="disclaimer">By submitting this form, you agree to receive communications from Publius about our products and services. Publius does not provide legal advice.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Case intelligence for lean litigation teams.</p>
+    <p style="margin-top: 8px;">© Publius 2026 · <a href="https://publius.law/">publius.law</a></p>
+  </div>
+</footer>
+</body>
+</html>
