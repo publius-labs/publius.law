@@ -3,84 +3,364 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
-<title>Private page — Publius</title>
-<link rel="icon" href="/images/favicon.ico">
+<title>AI for Family Law Attorneys: Case Intelligence | Publius</title>
+<meta name="description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<link rel="canonical" href="https://publius.law/practice/family-law/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Publius">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://publius.law/practice/family-law/">
+<meta property="og:title" content="AI for Family Law Attorneys: Case Intelligence | Publius">
+<meta property="og:description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<meta property="og:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AI for Family Law Attorneys: Case Intelligence | Publius">
+<meta name="twitter:description" content="AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.">
+<meta name="twitter:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root { --bg: oklch(0.985 0.005 85); --text: oklch(0.16 0.005 60); --muted: oklch(0.42 0.005 70); --border: oklch(0.9 0.005 80); }
+  :root {
+    --bg: oklch(0.985 0.005 85);
+    --text: oklch(0.16 0.005 60);
+    --muted: oklch(0.42 0.005 70);
+    --surface: #ffffff;
+    --border: oklch(0.9 0.005 80);
+  }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { min-height: 100vh; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-feature-settings: "ss01", "cv11"; -webkit-font-smoothing: antialiased; background: var(--bg); color: var(--text); }
+  body { font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-feature-settings: "ss01", "cv11"; -webkit-font-smoothing: antialiased; background: var(--bg); color: var(--text); line-height: 1.625; font-size: 16px; }
+  .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
   header { padding: 20px 0; border-bottom: 1px solid var(--border); }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
   .logo img { height: 28px; width: auto; display: block; }
-  main { max-width: 420px; margin: 0 auto; padding: 88px 24px 48px; }
-  .eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
-  h1 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-weight: 500; font-size: 44px; letter-spacing: -0.02em; line-height: 0.98; margin-bottom: 16px; }
-  p.lead { font-size: 15px; line-height: 1.625; color: var(--muted); margin-bottom: 32px; }
-  label { display: block; margin-bottom: 8px; font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
-  input { width: 100%; padding: 12px 0; margin-bottom: 8px; background: transparent; border: none; border-bottom: 1px solid color-mix(in oklch, var(--text) 30%, transparent); color: var(--text); font: 15px "Inter", ui-sans-serif, system-ui, sans-serif; }
-  input:focus { outline: none; border-bottom-color: var(--text); }
-  button { margin-top: 20px; background: #0a0a0a; color: #fafaf5; border: none; padding: 14px 28px; border-radius: 2px; font: 500 14px "Inter", ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; }
-  button:hover { opacity: 0.85; }
-  .err { margin-top: 16px; font-size: 14px; color: var(--text); }
+  .hero { padding: 72px 0 56px; text-align: center; }
+  .eyebrow { font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); margin-bottom: 16px; }
+  h1, h2, h3, h4 { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-weight: 500; letter-spacing: -0.02em; }
+  h1 { font-size: clamp(44px, 6.5vw, 84px); line-height: 0.98; margin-bottom: 20px; }
+  .subhead { font-size: 18px; line-height: 1.625; color: var(--muted); max-width: 640px; margin: 0 auto 32px; }
+  .cta { display: inline-flex; align-items: center; padding: 14px 28px; border-radius: 2px; background: oklch(0.16 0.005 60); color: oklch(0.985 0.005 85); font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; }
+  .cta:hover { opacity: 0.85; }
+  .note { font-size: 0.9rem; color: var(--muted); margin-top: 14px; }
+  section { padding: 56px 0; }
+  h2 { font-size: clamp(32px, 3.8vw, 52px); line-height: 1.05; margin-bottom: 32px; text-align: center; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 28px 24px; }
+  .card h3 { font-size: 24px; line-height: 1.2; margin-bottom: 8px; }
+  .card p { color: var(--muted); font-size: 15px; line-height: 1.625; }
+  .pain { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 40px; }
+  .pain ul { list-style: none; }
+  .pain li { padding: 8px 0; padding-left: 24px; position: relative; color: var(--muted); }
+  .pain li:before { content: "—"; position: absolute; left: 0; color: var(--text); }
+  .form-section { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 48px 40px; text-align: center; margin: 20px 0 40px; }
+  form { max-width: 440px; margin: 0 auto; text-align: left; }
+  label { display: block; margin-bottom: 8px; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase; color: var(--muted); }
+  input, select, textarea { width: 100%; padding: 12px 0; margin-bottom: 24px; background: transparent; border: none; border-bottom: 1px solid color-mix(in oklch, var(--text) 30%, transparent); border-radius: 0; color: var(--text); font-size: 15px; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; }
+  input:focus, select:focus, textarea:focus { outline: none; border-bottom-color: var(--text); }
+  button[type="submit"] { background: #0a0a0a; color: #fafaf5; border: none; padding: 14px 28px; border-radius: 2px; font-weight: 500; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; font-family: "Inter", ui-sans-serif, system-ui, sans-serif; }
+  .v2-thanks { margin-top: 2.5rem; border: 1px solid var(--border); padding: 2rem; text-align: left; }
+  .v2-thanks .thanks-title { font-family: "Cormorant Garamond", ui-serif, Georgia, serif; font-size: 24px; font-weight: 500; letter-spacing: -0.02em; color: var(--text); }
+  .disclaimer { font-size: 0.8rem; color: var(--muted); margin-top: 16px; }
+  footer { border-top: 1px solid var(--border); padding: 36px 0; text-align: center; color: var(--muted); font-size: 0.85rem; }
+  footer a { color: var(--text); }
+  @media (max-width: 768px) {
+    .container { padding: 0 20px; }
+    .hero { padding: 48px 0 36px; }
+    h1 { font-size: 44px; }
+    .subhead { font-size: 17px; }
+    h2 { font-size: 32px; }
+    .features { grid-template-columns: 1fr; }
+    .form-section, .pain { padding: 28px 20px; }
+    input, select, textarea { font-size: 16px; }
+  }
+  @media (max-width: 480px) { h1 { font-size: 40px; } .container { padding: 0 16px; } }
+
+  /* Additions for SEO/AI-search upgrade (existing rules above are unchanged) */
+  .answer { font-size: 1rem; color: var(--text); max-width: 680px; margin: 24px auto 0; }
+  .section-intro { font-size: 1rem; color: var(--muted); max-width: 720px; margin: -8px auto 32px; text-align: center; }
+  .features-3 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .features-3 .card:last-child { grid-column: 1 / -1; }
+  .pain p { color: var(--muted); }
+  .pain p + p { margin-top: 16px; }
+  .pain a, .card a { color: var(--text); }
+  .faq { max-width: 720px; margin: 0 auto; text-align: left; }
+  .faq-item { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .faq-item:first-child { padding-top: 0; }
+  .faq-item h3 { font-size: 22px; line-height: 1.2; margin-bottom: 8px; }
+  .faq-item p { color: var(--muted); font-size: 15px; line-height: 1.625; }
+  @media (max-width: 768px) { .faq-item h3 { font-size: 20px; } }
+  @media (max-width: 768px) { .features-3 { grid-template-columns: 1fr; } }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://publius.law/practice/family-law/#webpage",
+      "url": "https://publius.law/practice/family-law/",
+      "name": "AI for Family Law Attorneys: Case Intelligence | Publius",
+      "description": "AI for family law attorneys: connect financials, communications, and custody records, trace facts to sources, and prepare for hearings from the record.",
+      "isPartOf": {
+        "@id": "https://publius.law/#website"
+      },
+      "about": [
+        {
+          "@id": "https://publius.law/#organization"
+        },
+        {
+          "@id": "https://publius.law/#product"
+        }
+      ],
+      "inLanguage": "en-US",
+      "breadcrumb": {
+        "@id": "https://publius.law/practice/family-law/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://publius.law/practice/family-law/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://publius.law/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Practice Areas",
+          "item": "https://publius.law/practice/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Family Law",
+          "item": "https://publius.law/practice/family-law/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://publius.law/practice/family-law/#faq",
+      "isPartOf": {
+        "@id": "https://publius.law/practice/family-law/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can Publius help with financial discovery in divorce cases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Publius indexes bank statements, tax returns, and asset disclosures in one workspace, flagging inconsistencies — unreported accounts, timing gaps, and contradictions between filings — so attorneys walk into hearings with a complete financial picture."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use Publius for custody disputes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius builds structured timelines from parenting logs, communications, and incident records — giving attorneys a clear, source-linked chronology for mediation or hearing preparation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Publius handle emails, texts, and messaging history in a family matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records. Every answer links back to the document and passage it came from."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Publius help me prepare for a settlement conference or hearing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Publius organizes the financial, communications, and custody record in one workspace, so preparation for settlement conferences, mediation, and hearings is grounded in cited documents rather than memory. You review each source before relying on it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is it safe to upload sensitive family records to Publius?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "All data is encrypted in transit and at rest. Each client workspace is isolated. Publius never uses your case data to train models, and you retain full control of your files. Publius is pursuing SOC 2 compliance; that work is in progress, not completed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I try Publius on a family law matter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Request a pilot. Every pilot starts with one real question on one real case, such as a financial disclosure you need to check or a custody timeline you need to rebuild. The team will reach out to schedule a time that works for you. Publius is a legal technology provider, not a law firm, and does not provide legal advice."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<header><div class="wrap"><a href="/" class="logo" aria-label="Publius — Home"><img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="125" height="28"></a></div></header>
-<main>
-  <p class="eyebrow">Private</p>
-  <h1>Enter the password.</h1>
-  <p class="lead">This page is available to people who have the password.</p>
-  <form id="gate">
-    <label for="pw">Password</label>
-    <input id="pw" name="password" type="password" autocomplete="current-password" required>
-    <button type="submit">View page</button>
-    <p class="err" id="err" hidden>That password is not correct.</p>
-  </form>
-</main>
-<script type="application/json" id="payload">{"iter":200000,"salt":"8BUXxOfmlGLBrvQwYJFa1Q==","iv":"ZyvsATGDHNogfKqX","data":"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"}</script>
+<header>
+  <div class="container">
+    <a href="/" class="logo" aria-label="Publius — Home">
+      <img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="125" height="28">
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">For Family Law Practitioners</div>
+    <h1>Clarity in the most sensitive matters.</h1>
+    <p class="subhead">Publius connects scattered case files into a source-grounded workspace — so solo and small firm attorneys can find the facts, see the connections, and prepare faster on document-heavy family law matters.</p>
+    <a href="#request" class="cta">Request a Pilot</a>
+    <p class="note">Bring one matter. See what Publius finds.</p>
+    <p class="answer">Publius helps family law attorneys connect financial documents, communications, and custody records into one source-linked workspace, so client meetings, hearings, and negotiations are grounded in the record, not memory.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Built for family law case records</h2>
+    <div class="features">
+      <div class="card">
+        <h3>Source-linked answers</h3>
+        <p>Every answer links back to the document and passage — bank statements, tax returns, asset disclosures, and communications.</p>
+      </div>
+      <div class="card">
+        <h3>Connect the record</h3>
+        <p>Link people, dates, financial events, communications, and parenting incidents into one coherent view of the matter.</p>
+      </div>
+      <div class="card">
+        <h3>Prepare with confidence</h3>
+        <p>Reuse the connected context for client meetings, settlement conferences, mediation, and hearing preparation.</p>
+      </div>
+      <div class="card">
+        <h3>Secure by design</h3>
+        <p>Encrypted in transit and at rest. Isolated workspaces. Your case data is never used to train models.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="pain">
+      <h2 style="margin-bottom: 20px;">Family law matters generate dense financial, communications, and custody records</h2>
+      <ul>
+        <li>Bank statements, tax returns, and asset disclosures</li>
+        <li>Emails, texts, and messaging history that may span years</li>
+        <li>Parenting logs, custody exchanges, and incident records</li>
+        <li>Declarations and supporting records that must stay consistent</li>
+        <li>Chronologies needed for mediation, hearings, and client review</li>
+      </ul>
+      <p style="margin-top: 20px; color: var(--muted);">Publius starts with the matter — so preparation begins from understanding, not from searching.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>What Publius does for family law attorneys</h2>
+    <div class="features features-3">
+      <div class="card">
+        <h3>Financial discovery</h3>
+        <p>Indexes financial documents — bank statements, tax returns, asset disclosures — and surfaces inconsistencies: unreported accounts, timing gaps, contradictions between declarations and supporting records.</p>
+      </div>
+      <div class="card">
+        <h3>Communications review</h3>
+        <p>Searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records.</p>
+      </div>
+      <div class="card">
+        <h3>Custody timelines</h3>
+        <p>Assembles chronologies of parenting events, custody exchanges, and incidents from the underlying documents — ready for mediation, hearing prep, or client review.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="pain">
+      <h2 style="margin-bottom: 20px;">Where family law preparation gets slow</h2>
+      <p>A family law matter often starts with a stack of financial documents: bank statements, tax returns, and asset disclosures. The same figures appear in several of them, and they have to agree. Publius indexes these records in one workspace and surfaces inconsistencies — unreported accounts, timing gaps, and contradictions between declarations and supporting records — so a figure in a filing can be traced to the document behind it.</p>
+      <p>Communications can span years and sit in different places. Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant, without manual scrolling through the full record.</p>
+      <p>Custody work depends on a clear chronology. Publius assembles timelines of parenting events, custody exchanges, and incidents from the underlying documents, ready for mediation, hearing preparation, or client review. Every answer links back to the document and passage it came from. You review the source, and you decide what it means for the case.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Frequently asked questions</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <h3>Can Publius help with financial discovery in divorce cases?</h3>
+        <p>Yes. Publius indexes bank statements, tax returns, and asset disclosures in one workspace, flagging inconsistencies — unreported accounts, timing gaps, and contradictions between filings — so attorneys walk into hearings with a complete financial picture.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can I use Publius for custody disputes?</h3>
+        <p>Publius builds structured timelines from parenting logs, communications, and incident records — giving attorneys a clear, source-linked chronology for mediation or hearing preparation.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How does Publius handle emails, texts, and messaging history in a family matter?</h3>
+        <p>Publius searches across emails, texts, and messaging history to find relevant exchanges by topic, date, or participant — without manual scrolling through years of records. Every answer links back to the document and passage it came from.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Can Publius help me prepare for a settlement conference or hearing?</h3>
+        <p>Publius organizes the financial, communications, and custody record in one workspace, so preparation for settlement conferences, mediation, and hearings is grounded in cited documents rather than memory. You review each source before relying on it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Is it safe to upload sensitive family records to Publius?</h3>
+        <p>All data is encrypted in transit and at rest. Each client workspace is isolated. Publius never uses your case data to train models, and you retain full control of your files. Publius is pursuing SOC 2 compliance; that work is in progress, not completed.</p>
+      </div>
+      <div class="faq-item">
+        <h3>How do I try Publius on a family law matter?</h3>
+        <p>Request a pilot. Every pilot starts with one real question on one real case, such as a financial disclosure you need to check or a custody timeline you need to rebuild. The team will reach out to schedule a time that works for you. Publius is a legal technology provider, not a law firm, and does not provide legal advice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="request" class="form-section">
+  <div class="container">
+    <h2>Request a Pilot</h2>
+    <p>Start with one real question on one real case. We’ll reach out to schedule a time that works for you.</p>
+    <form data-v2-form="1" data-subject="Publius family law pilot request" data-thanks="&lt;p class=&quot;eyebrow&quot;&gt;Request received&lt;/p&gt;&lt;p class=&quot;thanks-title&quot;&gt;Thank you.&lt;/p&gt;&lt;p class=&quot;note&quot;&gt;A member of our team will be in touch within one business day.&lt;/p&gt;">
+      <label for="name">Name *</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+      <label for="firm">Firm / Practice</label>
+      <input type="text" id="firm" name="firm">
+      <label for="notes">Anything else we should know?</label>
+      <textarea id="notes" name="notes" rows="4"></textarea>
+      <button type="submit">Submit Request</button>
+    </form>
+    <p class="disclaimer">By submitting this form, you agree to receive communications from Publius about our products and services. Publius does not provide legal advice.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Case intelligence for lean litigation teams.</p>
+    <p style="margin-top: 8px;">© Publius 2026 · <a href="https://publius.law/">publius.law</a></p>
+  </div>
+</footer>
 <script>
-(function () {
-  var KEY = "publius-pager-family-law";
-  var payload = JSON.parse(document.getElementById("payload").textContent);
-  function b64(s) {
-    var bin = atob(s), out = new Uint8Array(bin.length);
-    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
-    return out;
-  }
-  function unlock(password) {
-    var enc = new TextEncoder();
-    return crypto.subtle.importKey("raw", enc.encode(password), "PBKDF2", false, ["deriveKey"]).then(function (material) {
-      return crypto.subtle.deriveKey(
-        { name: "PBKDF2", salt: b64(payload.salt), iterations: payload.iter, hash: "SHA-256" },
-        material,
-        { name: "AES-GCM", length: 256 },
-        false,
-        ["decrypt"]
-      );
-    }).then(function (key) {
-      return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(payload.iv) }, key, b64(payload.data));
-    }).then(function (buf) {
-      var html = new TextDecoder().decode(buf);
-      try { sessionStorage.setItem(KEY, password); } catch (e) {}
-      document.open();
-      document.write(html);
-      document.close();
-    });
-  }
-  var form = document.getElementById("gate");
-  var err = document.getElementById("err");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    err.hidden = true;
-    unlock(document.getElementById("pw").value).catch(function () { err.hidden = false; });
-  });
-  var saved = "";
-  try { saved = sessionStorage.getItem(KEY) || ""; } catch (e) {}
-  if (saved) unlock(saved).catch(function () { try { sessionStorage.removeItem(KEY); } catch (e) {} });
+(function(){
+var F="https://formspree.io/f/xlgbkyzz";
+document.querySelectorAll("form[data-v2-form]").forEach(function(f){
+ var busy=false;
+ f.addEventListener("submit",function(e){
+  e.preventDefault(); if(busy) return; busy=true;
+  var fd=new FormData(f); fd.append("_subject",f.getAttribute("data-subject"));
+  var done=function(){var t=document.createElement("div");t.className="v2-thanks";t.setAttribute("role","status");t.innerHTML=f.getAttribute("data-thanks");f.replaceWith(t)};
+  fetch(F,{method:"POST",body:fd,mode:"no-cors"}).then(done,done);
+ });
+});
 })();
 </script>
 </body>
