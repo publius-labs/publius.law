@@ -95,7 +95,7 @@ LINK = lambda href, text: f'<a class="text-foreground underline underline-offset
 PAGES = {
     "security/index.html": dict(
         title="Security and Data Handling | Publius",
-        desc="How Publius handles case data: encryption in transit and at rest, isolated workspaces, no model training on your data, deletion on request. SOC 2 is in progress.",
+        desc="How Publius handles case data: its own AI infrastructure on AWS, encryption in transit and at rest, isolated workspaces, no model training, deletion on request. SOC 2 is in progress.",
         sections=[
             hero(None, "Security", "Your case record stays yours.",
                  "Publius holds the documents, emails, transcripts, and exhibits that make up a client matter. "
@@ -103,13 +103,14 @@ PAGES = {
             cards("How case data is handled", [
                 ("Encrypted", "Client data is encrypted in transit and at rest."),
                 ("Isolated workspaces", "Each client workspace is isolated from every other workspace."),
-                ("No model training", "Your case data is never used to train models."),
+                ("Our own AI infrastructure", "Publius runs its models on its own infrastructure in AWS. Your case data is not sent to third-party AI model APIs, and it is never used to train models."),
                 ("Least-privilege access", "Stored data is protected by access controls based on least privilege, with logging and monitoring appropriate for sensitive legal and client documents."),
                 ("Limited service providers", "Data is shared only with service providers acting as processors (such as hosting, storage, and infrastructure providers), strictly as needed to run the service and under contractual confidentiality and security obligations. They may not use it for their own purposes."),
                 ("Deletion on request", f"You can request deletion of your data by emailing {MAIL}. Requests are processed promptly, as described in our {LINK('/legal-terms', 'Legal Terms')}."),
             ]),
             listing("Where things stand", "What is and isn’t in place.", [
                 "SOC 2: in progress. Publius is not yet SOC 2 certified or attested.",
+                "Hosting: Publius runs on its own infrastructure in AWS, including the AI models that process your case data.",
                 "Stage: pilot, with select solo and small-firm litigation teams.",
                 "Every answer links back to the document and passage it came from, so attorneys can verify it.",
                 "Publius is a technology provider, not a law firm, and does not provide legal advice.",
@@ -119,6 +120,8 @@ PAGES = {
                  "No. Publius is pursuing SOC 2 compliance; it is in progress and not yet complete. We will update this page when that changes."),
                 ("Is my case data used to train AI models?",
                  "No. Publius never uses your case data to train models."),
+                ("Where do the AI models run?",
+                 "On Publius’s own infrastructure in AWS. Case data is not sent to third-party AI model APIs to generate answers."),
                 ("Who can see my data?",
                  "Each client workspace is isolated. Outside your workspace, data is available only to the service providers needed to operate the platform, under confidentiality and security obligations, and they may not use it for their own purposes."),
                 ("Can I delete my data?",
@@ -132,15 +135,15 @@ PAGES = {
     ),
     "pricing/index.html": dict(
         title="Pricing — Pilot-Based Access | Publius",
-        desc="Publius is in a pilot stage with no public price list. Pilots start with one real matter and include onboarding and a walkthrough; pricing is discussed directly with each firm.",
+        desc="Publius is in a pilot stage with no public price list. Paid pilots start with one real matter and include onboarding and a walkthrough; pricing is set directly with each firm.",
         sections=[
             hero(None, "Pricing", "Pricing starts with one matter.",
                  "Publius is in a pilot stage. There is no self-serve plan or public price list yet. "
-                 "Instead, each firm starts with a pilot on one real case, and pricing is discussed directly once you have seen Publius on your own documents."),
+                 "Each firm starts with a paid pilot on one real case, and pilot pricing is set directly with your firm before it begins."),
             cards("How a pilot works", [
                 ("1. Request a pilot", f"Tell us about your firm and the kind of matter you want to bring. {LINK('/demo', 'Request a pilot')} or email {MAIL}."),
                 ("2. Bring one matter", "Start with one real question on one real case. You upload your case files, and Publius handles ingestion, normalization, and workspace setup with minimal configuration."),
-                ("3. Decide on next steps", "After the walkthrough, we discuss pricing, implementation, and getting started for your firm."),
+                ("3. Decide on next steps", "After the pilot, we discuss ongoing pricing, implementation, and rolling Publius out across your matters."),
             ]),
             listing("What a pilot includes", "Included in every pilot.", [
                 "Onboarding and a walkthrough of your first matter",
@@ -149,8 +152,10 @@ PAGES = {
                 "Most firms are up and running within a week",
             ]),
             faq([
+                ("Is the pilot paid?",
+                 f"Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email {MAIL}."),
                 ("Why isn’t pricing published?",
-                 f"Publius is in a pilot stage, and pricing is discussed directly with each firm. If you want to talk about cost before requesting a pilot, email {MAIL}."),
+                 "Publius is in a pilot stage, and pricing is set directly with each firm."),
                 ("Who are pilots for?",
                  "Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."),
                 ("How long does it take to get started?",
@@ -164,26 +169,26 @@ PAGES = {
     ),
     "features/case-chronology/index.html": dict(
         title="Case Chronology from Your Case Files | Publius",
-        desc="Publius surfaces the people, dates, and events across a matter's documents, emails, transcripts, and exhibits and organizes them into a structured timeline grounded in the record.",
+        desc="Publius builds a structured case chronology from a matter's documents, emails, transcripts, and exhibits. Every entry links to the document and passage it came from.",
         sections=[
             hero(("/process", "Our Process"), "Case Chronology", "A chronology built from the record.",
                  "Publius surfaces the people, dates, and events across a matter’s documents, emails, transcripts, and exhibits, "
-                 "and organizes them into a structured timeline — so attorneys spend their time checking the chronology, not assembling it by hand."),
+                 "and organizes them into a structured timeline. Every entry links to the document and passage it came from, so attorneys spend their time checking the chronology, not assembling it by hand."),
             cards("How it works", [
                 ("Connect the record", "Upload the matter’s documents, emails, transcripts, and exhibits. Publius connects people, events, and dates across them into one matter view."),
-                ("Trace back to the source", "Ask about an event or a witness in plain language. Every answer links back to the document and passage it came from, so you can verify it before relying on it."),
+                ("Every entry cites its source", "Each timeline entry links to the document and passage it came from, and so does every answer when you ask about an event or a witness in plain language. Verify before you rely on it."),
                 ("Carry it into preparation", "Reuse the connected case context for research, deposition preparation, motion work, and trial preparation, alongside review-ready document sets and exhibit lists."),
             ]),
             listing("Attorney review", "Built for verification.", [
                 "Publius organizes the record; the attorney decides what it means",
-                "Answers cite the underlying document and passage",
+                "Every timeline entry and every answer cites the underlying document and passage",
                 "Outputs support your workflow and should be independently reviewed before you rely on them",
             ]),
             faq([
                 ("What goes into a chronology?",
                  "The materials in the matter workspace: documents, emails, transcripts, and exhibits you upload. Publius surfaces the people, dates, and events across them."),
-                ("How do I check where a fact came from?",
-                 "Follow the source link. Every answer links back to the document and passage it came from."),
+                ("How do I check where a timeline entry came from?",
+                 "Follow its source link. Every entry links to the document and passage it came from, so you can read the original in context."),
                 ("Does it replace attorney judgment?",
                  f"No. Publius is a technology provider, not a law firm, and its outputs should be independently reviewed. See our {LINK('/legal-terms', 'Legal Terms')}."),
                 ("What kinds of matters is this for?",
