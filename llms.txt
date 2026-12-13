@@ -8,6 +8,7 @@
 - Who it is for: solo practitioners and small litigation firms handling document-heavy matters, civil and criminal. Other practice areas are supported where a matter turns on the documents.
 - Stage: pilot. Publius is currently piloting with litigation teams and onboarding select solo and small-firm attorneys to an early access program.
 - Data handling (as stated on the site): AI models run on Publius's own infrastructure in AWS, and case data is not sent to third-party AI model APIs; client data is encrypted in transit and at rest; each client workspace is isolated; case data is never used to train models.
+- Retention (as stated on the site): case data is kept while a workspace is active; after a pilot or agreement ends, customers have 30 days to export, then data is deleted from active systems and encrypted backups expire within 90 days. Deletion requests: removed from active systems within 30 days.
 - Compliance: Publius is pursuing SOC 2. It is in progress, not completed.
 - Company: Publius Legal Inc. (Delaware C-corp), founded 2026. Founder and CEO: Edward Kabatsky.
 - Pricing: paid pilots; there is no public price list. Pilot pricing is set with each firm before it starts. Pilots begin with one real question on one real matter and include onboarding and a walkthrough. See https://publius.law/pricing/ or contact info@publius.law.

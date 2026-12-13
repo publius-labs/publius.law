@@ -95,7 +95,7 @@ LINK = lambda href, text: f'<a class="text-foreground underline underline-offset
 PAGES = {
     "security/index.html": dict(
         title="Security and Data Handling | Publius",
-        desc="How Publius handles case data: its own AI infrastructure on AWS, encryption in transit and at rest, isolated workspaces, no model training, deletion on request. SOC 2 is in progress.",
+        desc="How Publius handles case data: its own AI infrastructure on AWS, encryption, isolated workspaces, no model training, 30-day export and deletion after a pilot ends. SOC 2 is in progress.",
         sections=[
             hero(None, "Security", "Your case record stays yours.",
                  "Publius holds the documents, emails, transcripts, and exhibits that make up a client matter. "
@@ -106,11 +106,12 @@ PAGES = {
                 ("Our own AI infrastructure", "Publius runs its models on its own infrastructure in AWS. Your case data is not sent to third-party AI model APIs, and it is never used to train models."),
                 ("Least-privilege access", "Stored data is protected by access controls based on least privilege, with logging and monitoring appropriate for sensitive legal and client documents."),
                 ("Limited service providers", "Data is shared only with service providers acting as processors (such as hosting, storage, and infrastructure providers), strictly as needed to run the service and under contractual confidentiality and security obligations. They may not use it for their own purposes."),
-                ("Deletion on request", f"You can request deletion of your data by emailing {MAIL}. Requests are processed promptly, as described in our {LINK('/legal-terms', 'Legal Terms')}."),
+                ("Retention and deletion", f"Your case data is kept while your workspace is active, and you can ask us to delete it at any time by emailing {MAIL}. Deleted data is removed from active systems within 30 days, and from encrypted backups within 90 days."),
             ]),
             listing("Where things stand", "What is and isn’t in place.", [
                 "SOC 2: in progress. Publius is not yet SOC 2 certified or attested.",
                 "Hosting: Publius runs on its own infrastructure in AWS, including the AI models that process your case data.",
+                "Retention: case data is kept while your workspace is active. When a pilot or agreement ends, you have 30 days to export it; it is then deleted, and backup copies expire within 90 days.",
                 "Stage: pilot, with select solo and small-firm litigation teams.",
                 "Every answer links back to the document and passage it came from, so attorneys can verify it.",
                 "Publius is a technology provider, not a law firm, and does not provide legal advice.",
@@ -124,8 +125,10 @@ PAGES = {
                  "On Publius’s own infrastructure in AWS. Case data is not sent to third-party AI model APIs to generate answers."),
                 ("Who can see my data?",
                  "Each client workspace is isolated. Outside your workspace, data is available only to the service providers needed to operate the platform, under confidentiality and security obligations, and they may not use it for their own purposes."),
-                ("Can I delete my data?",
-                 f"Yes. Email {MAIL} to request deletion. See the Data Retention &amp; Deletion section of our {LINK('/legal-terms', 'Legal Terms')} for details."),
+                ("How long do you keep my data?",
+                 "For as long as your workspace is active. When a pilot or agreement ends, you have 30 days to export your data. After that it is deleted from active systems, and encrypted backup copies expire within 90 days, unless the law requires us to keep something longer."),
+                ("Can I delete my data sooner?",
+                 f"Yes. Email {MAIL} to request deletion at any time. Deleted data is removed from active systems within 30 days and from backups within 90 days. See also our {LINK('/legal-terms', 'Legal Terms')}."),
                 ("Can you answer our firm’s security questionnaire?",
                  f"Send it to {MAIL}. Attorneys remain responsible for their own confidentiality obligations, so we would rather answer your specific questions directly than have you rely on a summary page."),
             ]),
@@ -161,7 +164,7 @@ PAGES = {
                 ("How long does it take to get started?",
                  "Most firms are up and running within a week."),
                 ("What happens to my data if I don’t continue?",
-                 f"You can request deletion of your data at any time by emailing {MAIL}. See our {LINK('/security', 'Security')} page and {LINK('/legal-terms', 'Legal Terms')}."),
+                 f"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing {MAIL}. See our {LINK('/security', 'Security')} page."),
             ]),
             related("Related", [("Security", "/security"), ("Our Process", "/process"), ("Case Chronology", "/features/case-chronology"), ("Practice Areas", "/practice")]),
             cta("See Publius on your matter.", "We start every pilot with one real question on one real case.", "Request a Pilot", "/demo"),
