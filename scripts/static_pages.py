@@ -32,7 +32,7 @@ def shell():
     body = raw[raw.index("</head>"):]
     header = body[: body.index('<main class="flex-1">')]
     # The shell page highlights "Practice Areas" in the nav; neutralise it.
-    header = header.replace('<a href="/practice" style="color:oklch(0.16 0.005 60)">', f'<a href="/practice" style="{MUTED}">')
+    header = header.replace('<a href="/practice/" style="color:oklch(0.16 0.005 60)">', f'<a href="/practice/" style="{MUTED}">')
     footer = body[body.index("</main>") + len("</main>"):]
     return head, header, footer
 
@@ -128,12 +128,12 @@ PAGES = {
                 ("How long do you keep my data?",
                  "For as long as your workspace is active. When a pilot or agreement ends, you have 30 days to export your data. After that it is deleted from active systems, and encrypted backup copies expire within 90 days, unless the law requires us to keep something longer."),
                 ("Can I delete my data sooner?",
-                 f"Yes. Email {MAIL} to request deletion at any time. Deleted data is removed from active systems within 30 days and from backups within 90 days. See also our {LINK('/legal-terms', 'Legal Terms')}."),
+                 f"Yes. Email {MAIL} to request deletion at any time. Deleted data is removed from active systems within 30 days and from backups within 90 days. See also our {LINK('/legal-terms/', 'Legal Terms')}."),
                 ("Can you answer our firm’s security questionnaire?",
                  f"Send it to {MAIL}. Attorneys remain responsible for their own confidentiality obligations, so we would rather answer your specific questions directly than have you rely on a summary page."),
             ]),
-            related("Related", [("Our Process", "/process"), ("Pricing", "/pricing"), ("Case Chronology", "/features/case-chronology"), ("Legal Terms", "/legal-terms")]),
-            cta("Have a security questionnaire?", "Send it to info@publius.law, or get in touch and we will set up a call.", "Contact Us", "/contact"),
+            related("Related", [("Our Process", "/process/"), ("Pricing", "/pricing/"), ("Case Chronology", "/features/case-chronology/"), ("Legal Terms", "/legal-terms/")]),
+            cta("Have a security questionnaire?", "Send it to info@publius.law, or get in touch and we will set up a call.", "Contact Us", "/contact/"),
         ],
     ),
     "pricing/index.html": dict(
@@ -144,7 +144,7 @@ PAGES = {
                  "Publius is in a pilot stage. There is no self-serve plan or public price list yet. "
                  "Each firm starts with a paid pilot on one real case, and pilot pricing is set directly with your firm before it begins."),
             cards("How a pilot works", [
-                ("1. Request a pilot", f"Tell us about your firm and the kind of matter you want to bring. {LINK('/demo', 'Request a pilot')} or email {MAIL}."),
+                ("1. Request a pilot", f"Tell us about your firm and the kind of matter you want to bring. {LINK('/demo/', 'Request a pilot')} or email {MAIL}."),
                 ("2. Bring one matter", "Start with one real question on one real case. You upload your case files, and Publius handles ingestion, normalization, and workspace setup with minimal configuration."),
                 ("3. Decide on next steps", "After the pilot, we discuss ongoing pricing, implementation, and rolling Publius out across your matters."),
             ]),
@@ -164,17 +164,17 @@ PAGES = {
                 ("How long does it take to get started?",
                  "Most firms are up and running within a week."),
                 ("What happens to my data if I don’t continue?",
-                 f"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing {MAIL}. See our {LINK('/security', 'Security')} page."),
+                 f"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing {MAIL}. See our {LINK('/security/', 'Security')} page."),
             ]),
-            related("Related", [("Security", "/security"), ("Our Process", "/process"), ("Case Chronology", "/features/case-chronology"), ("Practice Areas", "/practice")]),
-            cta("See Publius on your matter.", "We start every pilot with one real question on one real case.", "Request a Pilot", "/demo"),
+            related("Related", [("Security", "/security/"), ("Our Process", "/process/"), ("Case Chronology", "/features/case-chronology/"), ("Practice Areas", "/practice/")]),
+            cta("See Publius on your matter.", "We start every pilot with one real question on one real case.", "Request a Pilot", "/demo/"),
         ],
     ),
     "features/case-chronology/index.html": dict(
         title="Case Chronology from Your Case Files | Publius",
         desc="Publius builds a structured case chronology from a matter's documents, emails, transcripts, and exhibits. Every entry links to the document and passage it came from.",
         sections=[
-            hero(("/process", "Our Process"), "Case Chronology", "A chronology built from the record.",
+            hero(("/process/", "Our Process"), "Case Chronology", "A chronology built from the record.",
                  "Publius surfaces the people, dates, and events across a matter’s documents, emails, transcripts, and exhibits, "
                  "and organizes them into a structured timeline. Every entry links to the document and passage it came from, so attorneys spend their time checking the chronology, not assembling it by hand."),
             cards("How it works", [
@@ -193,12 +193,12 @@ PAGES = {
                 ("How do I check where a timeline entry came from?",
                  "Follow its source link. Every entry links to the document and passage it came from, so you can read the original in context."),
                 ("Does it replace attorney judgment?",
-                 f"No. Publius is a technology provider, not a law firm, and its outputs should be independently reviewed. See our {LINK('/legal-terms', 'Legal Terms')}."),
+                 f"No. Publius is a technology provider, not a law firm, and its outputs should be independently reviewed. See our {LINK('/legal-terms/', 'Legal Terms')}."),
                 ("What kinds of matters is this for?",
-                 f"Document-heavy litigation, civil and criminal, where the facts are spread across many files. See {LINK('/practice/litigation', 'Litigation')} and {LINK('/practice/criminal-defense', 'Criminal Defense')}."),
+                 f"Document-heavy litigation, civil and criminal, where the facts are spread across many files. See {LINK('/practice/litigation/', 'Litigation')} and {LINK('/practice/criminal-defense/', 'Criminal Defense')}."),
             ]),
-            related("Related", [("Our Process", "/process"), ("Litigation", "/practice/litigation"), ("Criminal Defense", "/practice/criminal-defense"), ("Security", "/security"), ("Pricing", "/pricing")]),
-            cta("See a chronology from your own matter.", "Bring one case. We start every pilot with one real question.", "Request a Pilot", "/demo"),
+            related("Related", [("Our Process", "/process/"), ("Litigation", "/practice/litigation/"), ("Criminal Defense", "/practice/criminal-defense/"), ("Security", "/security/"), ("Pricing", "/pricing/")]),
+            cta("See a chronology from your own matter.", "Bring one case. We start every pilot with one real question.", "Request a Pilot", "/demo/"),
         ],
     ),
     "404.html": dict(
@@ -208,9 +208,9 @@ PAGES = {
         sections=[
             hero(None, "404", "This page doesn’t exist.",
                  "The link may be out of date. Publius is case intelligence for solo attorneys and small litigation firms — start from one of the pages below."),
-            related("Where to go", [("Home", "/"), ("Our Process", "/process"), ("Case Chronology", "/features/case-chronology"),
-                                    ("Practice Areas", "/practice"), ("Security", "/security"), ("Pricing", "/pricing"),
-                                    ("About", "/about"), ("Contact", "/contact")]),
+            related("Where to go", [("Home", "/"), ("Our Process", "/process/"), ("Case Chronology", "/features/case-chronology/"),
+                                    ("Practice Areas", "/practice/"), ("Security", "/security/"), ("Pricing", "/pricing/"),
+                                    ("About", "/about/"), ("Contact", "/contact/")]),
         ],
     ),
 }
