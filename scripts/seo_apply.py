@@ -51,6 +51,7 @@ PAGES = [
     ("features/case-chronology/index.html", "/features/case-chronology/", None, "WebPage", [("Case Chronology", "/features/case-chronology/")]),
     ("security/index.html", "/security/", None, "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", None, "WebPage", [("Pricing", "/pricing/")]),
+    ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
     ("legal-terms/index.html", "/legal-terms/", None, "WebPage", [("Legal Terms", "/legal-terms/")]),
     ("terms-of-service/index.html", "/terms-of-service/", None, "WebPage", [("Terms of Service", "/terms-of-service/")]),
 ]

@@ -20,6 +20,7 @@
 - [Case Chronology](https://publius.law/features/case-chronology/): Structured case timeline in which every entry links to its source document and passage.
 - [Security](https://publius.law/security/): Data handling: encryption, workspace isolation, no model training, deletion on request, SOC 2 status.
 - [Pricing](https://publius.law/pricing/): Pilot-based access and what a pilot includes.
+- [Get Started](https://publius.law/get-started/): Sign-up form for name, email, plan, and an optional promo code.
 - [About Publius](https://publius.law/about/): Background, who it serves, and the limits of the service.
 - [Practice Areas](https://publius.law/practice/): Practice areas supported by Publius.
 - [Request a Pilot](https://publius.law/demo/): Start a guided pilot on one matter.

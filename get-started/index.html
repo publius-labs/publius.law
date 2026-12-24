@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link as="image" href="/assets/publius-logo-CYq_9hn7.png" rel="preload"/><link as="image" href="/assets/hero-santa-christmas.jpg" rel="preload"/><link data-precedence="default" href="/assets/styles-CP-vRe7j.css" rel="stylesheet"/><link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><title>Get Started — Create Your Publius Account | Publius</title><meta content="Publius" name="author"/><meta content="Sign up for Publius. Choose a plan, enter your name and email, and add a promo code if you have one." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><link href="/images/favicon.ico" rel="icon" type="image/x-icon"/><link href="/images/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/images/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="/images/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<style>
+body{margin:0;font-family:"Inter",ui-sans-serif,system-ui,sans-serif}
+header[style*="sticky"]{position:sticky;top:0;z-index:50}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.gs-hero{position:relative;overflow:hidden;background:oklch(0.16 0.005 60);min-height:62vh}
+.gs-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% center}
+.gs-hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,10,10,.78) 0%,rgba(10,10,10,.52) 38%,rgba(10,10,10,.22) 68%,rgba(10,10,10,.34) 100%),linear-gradient(180deg,rgba(10,10,10,.28) 0%,rgba(10,10,10,.12) 55%,rgba(18,14,8,.55) 100%)}
+.gs-snow{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.gs-snow i{position:absolute;top:-12px;border-radius:50%;background:#FAFAF5;animation:gs-fall linear infinite}
+@keyframes gs-fall{to{transform:translate3d(12px,72vh,0)}}
+.gs-hero-copy{position:relative;max-width:1240px;margin:0 auto;padding:96px 24px 88px;box-sizing:border-box;min-height:62vh;display:flex;flex-direction:column;justify-content:flex-end}
+.gs-season{display:inline-flex;align-items:center;gap:10px;margin:0 0 22px;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:rgba(250,250,245,.78)}
+.gs-season svg{width:18px;height:18px;stroke:#d7c4a3;fill:none;stroke-width:1.6}
+.gs-promo-hero{margin:28px 0 0;display:inline-block;max-width:34rem;padding:16px 18px;border:1px solid rgba(201,164,92,.85);background:rgba(20,17,11,.55)}
+.gs-promo-hero strong{display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c}
+.gs-promo-hero span{display:block;margin-top:8px;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(28px,4vw,40px);line-height:1.05;color:#f4f1ea}
+.gs-phone{margin:16px 0 0;font-size:15px;line-height:1.5;color:rgba(250,250,245,.86)}
+.gs-phone a{color:#f4f1ea;text-decoration:none;border-bottom:1px solid rgba(201,164,92,.8)}
+.gs-phone a:hover{border-bottom-color:#f4f1ea}
+.gs-plan-was{margin:18px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;letter-spacing:-0.025em;line-height:1.05;font-weight:500;color:#1a1408;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:#6d2b2b}
+.gs-plan-promo{margin:8px 0 0;font-size:13px;font-weight:700;letter-spacing:.04em;color:#7e5e22}
+.gs-plan-rec .gs-plan-was{color:#f4f1ea;text-decoration-color:#c9a45c}
+.gs-plan-rec .gs-plan-promo{color:#c9a45c}
+.gs-plans{display:grid;gap:16px}
+@media (min-width:900px){.gs-plans{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
+.gs-plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #dcd6ca;border-radius:10px;padding:28px 26px 24px;cursor:pointer;min-height:100%;color:#1a1408}
+.gs-plan input{position:absolute;opacity:0;pointer-events:none}
+.gs-plan:hover{border-color:#1a1408}
+.gs-plan:has(input:checked){box-shadow:inset 0 0 0 2px #1a1408}
+.gs-plan:has(input:focus-visible){outline:2px solid #1a1408;outline-offset:3px}
+.gs-plan-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gs-plan-name{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;letter-spacing:-0.02em;line-height:1;font-weight:500}
+.gs-plan-audience{margin:10px 0 0;font-size:14px;line-height:1.45;color:#5c574d}
+.gs-plan-price{margin:6px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:42px;letter-spacing:-0.03em;line-height:1;font-weight:500}
+.gs-plan-price span{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:15px;letter-spacing:0;color:#5c574d}
+.gs-plan-seats{margin:12px 0 0;font-size:13px;font-weight:600;color:#7e5e22}
+.gs-plan-includes{margin:18px 0 0;padding:16px 0 0;border-top:1px solid #dcd6ca;font-size:14px;font-weight:600}
+.gs-plan ul{margin:12px 0 0;padding:0;list-style:none;flex:1}
+.gs-plan li{position:relative;padding:0 0 8px 16px;font-size:14px;line-height:1.45;color:#5c574d}
+.gs-plan li.gs-plan-cap{font-weight:600;color:#1a1408}
+.gs-plan li:before{content:"–";position:absolute;left:0;top:0;color:#7e5e22}
+.gs-plan-units{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid #dcd6ca}
+.gs-plan-units p{margin:0;font-size:13px;color:#5c574d}
+.gs-plan-units strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:500;color:#7e5e22;margin-right:6px}
+.gs-plan-mark{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5c574d}
+.gs-plan:has(input:checked) .gs-plan-mark{color:#1a1408}
+.gs-plan-rec{background:#14110b;border-color:#14110b;color:#f4f1ea}
+.gs-plan-rec:hover{border-color:#c9a45c}
+.gs-plan-rec:has(input:checked){box-shadow:inset 0 0 0 2px #c9a45c}
+.gs-plan-rec:has(input:focus-visible){outline-color:#c9a45c}
+.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec li{color:#b3ac9f}
+.gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before,.gs-plan-rec .gs-plan-units strong{color:#c9a45c}
+.gs-plan-rec .gs-plan-includes,.gs-plan-rec li.gs-plan-cap{color:#f4f1ea}
+.gs-plan-rec .gs-plan-includes,.gs-plan-rec .gs-plan-units{border-top-color:#3d3527}
+.gs-plan-rec .gs-plan-mark,.gs-plan-rec:has(input:checked) .gs-plan-mark{color:#f4f1ea}
+.gs-plan-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:#c9a45c;color:#14110b;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.gs-plan-lead{margin:0 0 22px;max-width:40rem;font-size:15px;line-height:1.55;color:#5c574d}
+.gs-options{display:grid;gap:16px;margin-top:16px}
+@media (min-width:900px){.gs-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gs-option{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #dcd6ca;border-radius:10px;padding:22px 22px 20px;cursor:pointer;color:#1a1408}
+.gs-option:hover{border-color:#1a1408}
+.gs-option:has(input:checked){box-shadow:inset 0 0 0 2px #1a1408}
+.gs-option:has(input:focus-visible){outline:2px solid #1a1408;outline-offset:3px}
+.gs-option input{margin-top:6px;width:16px;height:16px;accent-color:#14110b;flex:none}
+.gs-option h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;letter-spacing:-0.02em;font-weight:500}
+.gs-option p{margin:8px 0 0;font-size:14px;line-height:1.5;color:#5c574d}
+.gs-option .gs-plan-price{margin:12px 0 0;font-size:32px}
+.gs-footnote{margin:16px 0 0;font-size:13px;line-height:1.55;color:#5c574d}
+.gs-form-card{border:1px solid var(--hairline);padding:32px 28px 36px;background:oklch(0.985 0.005 85)}
+.gs-error{margin:8px 0 0;font-size:13px;line-height:1.4;color:oklch(0.55 0.2 27)}
+.gs-fields{display:flex;flex-direction:column;gap:28px}
+.gs-thanks{border:1px solid var(--hairline);padding:2rem;background:#F2EFE8}
+.gs-check{display:flex;gap:12px;align-items:flex-start}
+.gs-check input{margin-top:4px;width:16px;height:16px;accent-color:#0A0A0A}
+.gs-note{margin-top:28px;padding:18px 0 0;border-top:1px solid var(--hairline);font-size:14px;line-height:1.625;color:oklch(0.42 0.005 70)}
+#attorney-wrap[hidden],.gs-error[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.gs-snow{display:none}}
+@media (max-width:767px){.gs-hero,.gs-hero-copy{min-height:68vh}.gs-hero img{object-position:82% 22%}.gs-hero-copy{padding:72px 24px 76px}.gs-form-card{padding:24px 18px 28px}}
+</style>
+<!-- seo:begin -->
+<link rel="canonical" href="https://publius.law/get-started/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="Publius"/>
+<meta property="og:locale" content="en_US"/>
+<meta property="og:url" content="https://publius.law/get-started/"/>
+<meta property="og:title" content="Get Started — Create Your Publius Account | Publius"/>
+<meta property="og:description" content="Sign up for Publius. Choose a plan, enter your name and email, and add a promo code if you have one."/>
+<meta property="og:image" content="https://publius.law/assets/hero-santa-christmas.jpg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Get Started — Create Your Publius Account | Publius"/>
+<meta name="twitter:description" content="Sign up for Publius. Choose a plan, enter your name and email, and add a promo code if you have one."/>
+<meta name="twitter:image" content="https://publius.law/assets/hero-santa-christmas.jpg"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://publius.law/get-started/#webpage","url":"https://publius.law/get-started/","name":"Get Started — Create Your Publius Account | Publius","description":"Sign up for Publius. Choose a plan, enter your name and email, and add a promo code if you have one.","isPartOf":{"@id":"https://publius.law/#website"},"about":{"@id":"https://publius.law/#organization"},"inLanguage":"en-US","breadcrumb":{"@id":"https://publius.law/get-started/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://publius.law/get-started/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://publius.law/"},{"@type":"ListItem","position":2,"name":"Get Started","item":"https://publius.law/get-started/"}]}]}</script>
+<!-- seo:end -->
+</head><body>
+<header style="position:sticky;top:0;z-index:50;background:oklch(0.985 0.005 85 / 0.9);backdrop-filter:blur(4px);border-bottom:1px solid oklch(0.86 0.005 80)">
+<div style="max-width:1240px;margin:0 auto;padding:12px 24px;box-sizing:border-box;min-height:64px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 36px">
+<a href="/" aria-label="Publius — Home" style="display:flex;align-items:center"><img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="125" height="28" style="height:28px;width:auto"></a>
+<nav aria-label="Primary" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px;font-size:13px;letter-spacing:0.025em">
+<a href="/" style="color:oklch(0.42 0.005 70)">Home</a>
+<a href="/process/" style="color:oklch(0.42 0.005 70)">Our Process</a>
+<a href="/practice/" style="color:oklch(0.42 0.005 70)">Practice Areas</a>
+<a href="/about/" style="color:oklch(0.42 0.005 70)">About</a> <a href="/news/" style="color:oklch(0.42 0.005 70)">News</a>
+<a href="/contact/" style="color:oklch(0.42 0.005 70)">Contact</a>
+<a href="/demo/" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:2px;background:oklch(0.16 0.005 60);color:oklch(0.985 0.005 85);font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap">Request a Pilot</a>
+</nav>
+</div>
+</header>
+<main class="flex-1">
+<section class="gs-hero">
+<img alt="Santa Claus reading by a Christmas tree and fireplace" height="720" src="/assets/hero-santa-christmas.jpg" width="1280"/>
+<div class="gs-hero-shade"></div>
+<div class="gs-snow" id="gs-snow" aria-hidden="true"></div>
+<div class="gs-hero-copy">
+<p class="gs-season"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M12 8l-4 3M12 8l4 3M12 13l-5 3.5M12 13l5 3.5M12 18l-3 2M12 18l3 2"/></svg>Season’s greetings</p>
+<h1 class="font-serif" style="margin:0;max-width:14ch;color:#FAFAF5;font-size:clamp(48px,7vw,92px);letter-spacing:-0.03em;line-height:.96;font-weight:500">Get Started</h1>
+<p style="margin:28px 0 0;max-width:34rem;font-size:18px;line-height:1.55;color:rgba(250,250,245,.86)">Choose a plan, enter your details, and submit. A promo code is optional.</p>
+<p class="gs-promo-hero"><strong>Holiday promotion</strong><span>$0 for the next 30 days</span></p>
+<p class="gs-phone">Questions? Call <a href="tel:+18337825487">1-833-PUBLIUS (782-5487)</a></p>
+</div>
+</section>
+<section class="py-20 md:py-28">
+<div class="container-x">
+<p class="eyebrow text-muted-foreground mb-5">Plan *</p>
+<p class="gs-plan-lead">Each step up adds capacity and lowers the price per case and per document.</p>
+<form id="signup-form" novalidate>
+<div class="gs-plans" role="radiogroup" aria-label="Plan">
+<label class="gs-plan">
+<input type="radio" name="plan" value="Solo" required/>
+<div class="gs-plan-top"><p class="gs-plan-name">Solo</p><span class="gs-plan-mark">Select</span></div>
+<p class="gs-plan-audience">For one attorney with a steady caseload</p>
+<p class="gs-plan-was">$250 / month</p>
+<p class="gs-plan-price">$0 <span>/ month</span></p>
+<p class="gs-plan-promo">$0 for the next 30 days</p>
+<p class="gs-plan-seats">One attorney</p>
+<p class="gs-plan-includes">Includes:</p>
+<ul>
+<li class="gs-plan-cap">10 open cases</li>
+<li class="gs-plan-cap">30 files per case</li>
+<li class="gs-plan-cap">30 new documents a month</li>
+<li>Answers cited to the source</li>
+<li>Timeline, facts and claims</li>
+<li>Drafting from templates</li>
+</ul>
+<div class="gs-plan-units"><p><strong>$25</strong>per case</p><p><strong>$8.33</strong>per document</p></div>
+</label>
+<label class="gs-plan gs-plan-rec">
+<input type="radio" name="plan" value="Premium" required checked/>
+<div class="gs-plan-top"><p class="gs-plan-name">Premium</p><span class="gs-plan-badge">Recommended</span></div>
+<p class="gs-plan-audience">For one attorney with a heavy caseload</p>
+<p class="gs-plan-was">$400 / month</p>
+<p class="gs-plan-price">$0 <span>/ month</span></p>
+<p class="gs-plan-promo">$0 for the next 30 days</p>
+<p class="gs-plan-seats">One attorney</p>
+<p class="gs-plan-includes">Everything in Solo, plus:</p>
+<ul>
+<li class="gs-plan-cap">25 open cases</li>
+<li class="gs-plan-cap">50 files per case</li>
+<li class="gs-plan-cap">60 new documents a month</li>
+<li>Case law and cite checks</li>
+<li>Clio, Google and Outlook</li>
+<li>Playbook tasks and deadlines</li>
+</ul>
+<div class="gs-plan-units"><p><strong>$16</strong>per case</p><p><strong>$6.67</strong>per document</p></div>
+<p class="gs-plan-mark" style="margin:14px 0 0">Selected</p>
+</label>
+<label class="gs-plan">
+<input type="radio" name="plan" value="Growth" required/>
+<div class="gs-plan-top"><p class="gs-plan-name">Growth</p><span class="gs-plan-mark">Select</span></div>
+<p class="gs-plan-audience">For firms with two or more attorneys</p>
+<p class="gs-plan-was">$600 / attorney / month</p>
+<p class="gs-plan-price">$0 <span>/ attorney / month</span></p>
+<p class="gs-plan-promo">$0 for the next 30 days</p>
+<p class="gs-plan-seats">After 30 days: 2 attorneys $1,200 · 5 attorneys $3,000</p>
+<p class="gs-plan-includes">Everything in Premium, plus:</p>
+<ul>
+<li class="gs-plan-cap">40 open cases per attorney</li>
+<li class="gs-plan-cap">75 files per case</li>
+<li class="gs-plan-cap">100 new documents per attorney</li>
+<li>Allowances pooled across the firm</li>
+<li>Cases handed between attorneys</li>
+<li>One bill, guided team setup</li>
+</ul>
+<div class="gs-plan-units"><p><strong>$15</strong>per case</p><p><strong>$6.00</strong>per document</p></div>
+</label>
+</div>
+<p class="gs-error" id="plan-error" hidden>Choose a plan to continue.</p>
+<p class="eyebrow text-muted-foreground" style="margin:36px 0 12px">More options</p>
+<p class="gs-plan-lead">Need more capacity, or a different deployment? These options can be added to any plan.</p>
+<div class="gs-options">
+<label class="gs-option">
+<input type="checkbox" name="addonDocuments" value="10 documents for $75 a month"/>
+<span>
+<h3>10 documents</h3>
+<p class="gs-plan-price">$75 <span>/ month</span></p>
+<p>Any plan can add 10 documents for $75 a month. A document is a new draft, memo, letter or review; revisions do not count.</p>
+</span>
+</label>
+<label class="gs-option">
+<input type="checkbox" name="addonCases" value="10 open cases for $150 a month"/>
+<span>
+<h3>10 open cases</h3>
+<p class="gs-plan-price">$150 <span>/ month</span></p>
+<p>Any plan can add 10 open cases for $150 a month.</p>
+</span>
+</label>
+<label class="gs-option">
+<input type="checkbox" name="privateCloud" value="Private Cloud"/>
+<span>
+<h3>Private Cloud</h3>
+<p class="gs-plan-price">$1,500 <span>/ month per firm</span></p>
+<p class="gs-plan-seats">Plus $600 per attorney · 5 attorneys $4,500</p>
+<p>Private Cloud is $1,500 a month per firm, plus $600 per attorney. 5 attorneys $4,500.</p>
+</span>
+</label>
+<label class="gs-option">
+<input type="checkbox" name="onPremise" value="On-Premise"/>
+<span>
+<h3>On-Premise</h3>
+<p class="gs-plan-price">Custom <span>priced</span></p>
+<p>On-Premise is custom priced.</p>
+</span>
+</label>
+</div>
+<p class="gs-footnote">Proposed plans. Per-case and per-document prices assume the full allowance is used. A document is a new draft, memo, letter or review; revisions do not count. For On-Premise pricing, email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
+<div class="grid md:grid-cols-12 gap-16" style="margin-top:56px">
+<div class="md:col-span-7">
+<div class="gs-form-card">
+<p class="eyebrow text-muted-foreground mb-6">Your details</p>
+<div class="gs-fields">
+<div id="attorney-wrap" hidden>
+<label class="eyebrow text-muted-foreground" for="attorneys">Number of attorneys *</label>
+<input class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="attorneys" name="attorneys" type="number" min="2" step="1" inputmode="numeric"/>
+<p class="gs-error" id="attorneys-error" hidden>Enter the number of attorneys for this plan.</p>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="eyebrow text-muted-foreground" for="firstName">First name *</label>
+<input class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="firstName" name="firstName" required type="text" autocomplete="given-name"/>
+<p class="gs-error" id="firstName-error" hidden>Enter your first name.</p>
+</div>
+<div>
+<label class="eyebrow text-muted-foreground" for="lastName">Last name *</label>
+<input class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="lastName" name="lastName" required type="text" autocomplete="family-name"/>
+<p class="gs-error" id="lastName-error" hidden>Enter your last name.</p>
+</div>
+</div>
+<div>
+<label class="eyebrow text-muted-foreground" for="email">Email address *</label>
+<input class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="email" name="email" required type="email" autocomplete="email"/>
+<p class="gs-error" id="email-error" hidden>Enter a valid email address.</p>
+</div>
+<div>
+<label class="eyebrow text-muted-foreground" for="promoCode">Promo code</label>
+<input class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="promoCode" name="promoCode" type="text" autocomplete="off"/>
+<p class="mt-2 text-[13px] text-muted-foreground">Optional. Leave this blank if you do not have a code.</p>
+</div>
+<div>
+<label class="gs-check" for="terms">
+<input id="terms" name="terms" type="checkbox" required value="agreed"/>
+<span class="text-[14px] text-muted-foreground leading-relaxed">I agree to the <a class="text-foreground underline underline-offset-2" href="/terms-of-service/">Terms of Service</a> and <a class="text-foreground underline underline-offset-2" href="/legal-terms/">Legal Terms</a>. *</span>
+</label>
+<p class="gs-error" id="terms-error" hidden>Agree to the Terms of Service and Legal Terms to continue.</p>
+</div>
+<div class="pt-2">
+<button class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#0A0A0A] text-[#FAFAF5] hover:opacity-85" type="submit"><span>Get started</span><span aria-hidden="true" class="ml-1">→</span></button>
+</div>
+<p class="text-xs text-muted-foreground leading-relaxed max-w-md">Required fields are marked with an asterisk. After you submit, the Publius team will follow up at the email you provide.</p>
+</div>
+</div>
+</div>
+<aside class="md:col-span-5 md:pl-4">
+<p class="eyebrow text-muted-foreground mb-6">What happens next</p>
+<ol class="space-y-10">
+<li class="flex gap-6"><span class="font-serif text-foreground/40 leading-none shrink-0" style="font-size:44px;letter-spacing:-0.02em">01</span><div><h2 class="font-serif text-2xl tracking-tight">Submit your details</h2><p class="mt-3 text-[15px] text-muted-foreground leading-relaxed">Choose a plan and enter your first name, last name, and email. Add a promo code if you have one.</p></div></li>
+<li class="flex gap-6"><span class="font-serif text-foreground/40 leading-none shrink-0" style="font-size:44px;letter-spacing:-0.02em">02</span><div><h2 class="font-serif text-2xl tracking-tight">Confirm the plan</h2><p class="mt-3 text-[15px] text-muted-foreground leading-relaxed">The Publius team follows up to confirm the plan, any promo code, and the next step for your firm.</p></div></li>
+<li class="flex gap-6"><span class="font-serif text-foreground/40 leading-none shrink-0" style="font-size:44px;letter-spacing:-0.02em">03</span><div><h2 class="font-serif text-2xl tracking-tight">Open the first matter</h2><p class="mt-3 text-[15px] text-muted-foreground leading-relaxed">Upload the case files. Publius connects the record so you can find the facts, see the connections, and prepare with confidence.</p></div></li>
+</ol>
+<div class="mt-12 pt-10 border-t border-[var(--hairline)]">
+<p class="eyebrow text-muted-foreground mb-5">How case data is handled</p>
+<ul class="space-y-3 text-[14px] text-muted-foreground leading-relaxed">
+<li>Client data is encrypted in transit and at rest.</li>
+<li>Each client workspace is isolated.</li>
+<li>Case data is never used to train models.</li>
+<li>SOC 2 is in progress.</li>
+</ul>
+<p class="mt-5 text-[14px]"><a class="text-foreground underline underline-offset-2" href="/security/">Read the security page</a></p>
+</div>
+<p class="gs-note">Season’s greetings from Publius. Prefer to start with one matter first? <a class="text-foreground underline underline-offset-2" href="/demo/">Request a pilot</a>, or email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
+</aside>
+</div>
+</form>
+</div>
+</section>
+<section class="container-x py-28 border-t border-[var(--hairline)]">
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<p class="eyebrow text-muted-foreground mb-5">Common Questions</p>
+<h2 class="font-serif" style="font-size:clamp(32px, 3.8vw, 52px);letter-spacing:-0.025em;line-height:1.05">Frequently asked</h2>
+</div>
+<div class="md:col-span-8">
+<div class="border-t border-[var(--hairline)]">
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which fields are required?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">First name, last name, email address, a plan, and agreement to the terms are required. The promo code is optional.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday promotion?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Do I need a promo code?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">No. Leave the promo code blank if you do not have one. You can still submit the form.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Who is Publius for?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo practitioners and small litigation firms handling document-heavy matters.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens after I submit?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">The Publius team follows up at the email you provide to confirm the plan and the next step.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can I add capacity or choose Private Cloud?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Any plan can add 10 documents for $75 a month, or 10 open cases for $150 a month. Private Cloud is $1,500 a month per firm, plus $600 per attorney. On-Premise is custom priced.</p></div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5;border-top:1px solid rgba(255,255,255,0.1)">
+<div style="max-width:1240px;margin:0 auto;padding:80px 24px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:48px 64px;justify-content:space-between">
+<div style="flex:1 1 280px;min-width:0;max-width:340px">
+<a href="/" aria-label="Publius — Home" style="display:inline-flex"><img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="161" height="36" style="height:36px;width:auto;filter:invert(1)"></a>
+<p style="margin:20px 0 0;max-width:300px;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.6)">Case intelligence for lean litigation teams.</p>
+<p style="margin:12px 0 0;font-size:13px;letter-spacing:.08em;color:rgba(215,196,163,.8)">Season’s greetings</p>
+<a href="mailto:info@publius.law" style="margin-top:16px;display:inline-block;padding-bottom:1px;font-size:14px;color:rgba(255,255,255,0.8);border-bottom:1px solid rgba(255,255,255,0.2)">info@publius.law</a>
+</div>
+<div style="flex:2 1 360px;min-width:0;display:flex;flex-wrap:wrap;gap:32px 56px">
+<div style="min-width:120px">
+<p style="margin:0 0 16px;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Product</p>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,0.8)">
+<a href="/process/">Our Process</a>
+<a href="/features/case-chronology/">Case Chronology</a>
+<a href="/practice/">Practice Areas</a>
+<a href="/security/">Security</a>
+<a href="/pricing/">Pricing</a>
+<a href="/demo/">Request a Pilot</a>
+</div>
+</div>
+<div style="min-width:120px">
+<p style="margin:0 0 16px;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Company</p>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,0.8)">
+<a href="/about/">About</a> <a href="/news/">News</a>
+<a href="/contact/">Contact</a>
+<a href="https://www.linkedin.com/company/publiuslegal/">LinkedIn</a>
+<a href="https://x.com/PubliusNews">X</a>
+</div>
+</div>
+<div style="min-width:120px">
+<p style="margin:0 0 16px;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Legal</p>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,0.8)">
+<a href="/legal-terms/">Legal Terms</a>
+<a href="/terms-of-service/">Terms of Service</a>
+</div>
+</div>
+</div>
+<div style="flex:1 1 280px;min-width:0;max-width:360px">
+<p style="margin:0;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Early Access</p>
+<p style="margin:12px 0 0;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.8)">Subscribe to receive early access when we go live.</p>
+<form id="ea-form" action="https://7f9e7916.sibforms.com/serve/MUIFAPZRWBTufYeaMiseC6GamVvUNwZmOoilO8_335uVHxzDG4Vjhzf0HrWmUmyDRCiZCVeloTqFESOfK2t_xO0lx4cb0y-L7MggPXe80OG4hwcnrCs_pJ7xeRRNtA32oNAk4K71p2-GweejjrKslB2cvwPmOkte0yNTbb7qmyJsMvDkGIxz72kbr0Fjg9veAb1M7-szY3f05iuGrw==" method="POST" target="brevo-subscribe-frame" style="margin-top:20px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,0.3)">
+<input type="email" required name="EMAIL" aria-label="Email address" placeholder="you@firm.com" style="flex:1;min-width:0;background:transparent;border:0;padding:12px 0;font:inherit;font-size:14px;color:#FAFAF5">
+<input type="text" tabindex="-1" autocomplete="off" aria-hidden="true" name="email_address_check" value="" style="display:none">
+<input type="hidden" name="locale" value="en">
+<button type="submit" style="background:transparent;border:0;padding:0 0 0 16px;font:inherit;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.8);cursor:pointer;white-space:nowrap">Get Early Access →</button>
+</form>
+<iframe name="brevo-subscribe-frame" title="Newsletter signup" hidden></iframe>
+<p id="ea-msg" role="status" style="margin:12px 0 0;font-size:12px;color:rgba(255,255,255,0.6)"></p>
+<script>document.getElementById("ea-form").addEventListener("submit",function(e){var v=(new FormData(e.currentTarget).get("EMAIL")||"").toString().trim();if(!v){e.preventDefault();return}document.getElementById("ea-msg").textContent="Thank you — we\u2019ll be in touch."});</script>
+</div>
+</div>
+<p style="margin:64px 0 0;padding-top:32px;border-top:1px solid rgba(255,255,255,0.1);max-width:768px;font-size:12px;line-height:1.625;color:rgba(255,255,255,0.5)">Publius is an AI-powered legal technology platform designed to assist attorneys with discovery, research, and trial preparation. Publius does not provide legal advice and should not be relied upon as a substitute for independent professional judgment. Use of the platform does not create an attorney-client relationship. All users remain solely responsible for their legal work, ethical obligations, and compliance with applicable laws and professional rules.</p>
+<p style="margin:40px 0 0;font-size:12px;color:rgba(255,255,255,0.4)">© Publius 2026</p>
+</div>
+</footer>
+<script>
+(function(){
+var snow=document.getElementById("gs-snow");
+if(snow && !window.matchMedia("(prefers-reduced-motion: reduce)").matches){
+ for(var i=0;i<24;i++){
+  var flake=document.createElement("i");
+  var size=2+Math.random()*3;
+  flake.style.left=(Math.random()*100)+"%";
+  flake.style.width=flake.style.height=size+"px";
+  flake.style.opacity=String(0.28+Math.random()*0.5);
+  flake.style.animationDuration=(9+Math.random()*11)+"s";
+  flake.style.animationDelay=(-Math.random()*14)+"s";
+  snow.appendChild(flake);
+ }
+}
+var form=document.getElementById("signup-form");
+var attorneyWrap=document.getElementById("attorney-wrap");
+var attorneys=document.getElementById("attorneys");
+var F="https://formspree.io/f/xlgbkyzz";
+function selectedPlan(){
+ var el=form.querySelector('input[name="plan"]:checked');
+ return el?el.value:"";
+}
+function show(id, on){
+ var n=document.getElementById(id);
+ if(n) n.hidden=!on;
+}
+function wantsPrivateCloud(){
+ return !!(form.privateCloud && form.privateCloud.checked);
+}
+function syncPlan(){
+ var growth=selectedPlan()==="Growth";
+ var cloud=wantsPrivateCloud();
+ var needAttorneys=growth||cloud;
+ attorneyWrap.hidden=!needAttorneys;
+ attorneys.required=needAttorneys;
+ attorneys.min=growth?"2":"1";
+ if(!needAttorneys){attorneys.value=""; show("attorneys-error", false);}
+ form.querySelectorAll(".gs-plan").forEach(function(card){
+  var mark=card.querySelector(".gs-plan-mark");
+  var input=card.querySelector('input[name="plan"]');
+  if(mark&&input) mark.textContent=input.checked?"Selected":"Select";
+ });
+}
+form.querySelectorAll('input[name="plan"]').forEach(function(r){r.addEventListener("change", syncPlan);});
+if(form.privateCloud) form.privateCloud.addEventListener("change", syncPlan);
+syncPlan();
+form.addEventListener("submit", function(e){
+ e.preventDefault();
+ var first=form.firstName.value.trim();
+ var last=form.lastName.value.trim();
+ var email=form.email.value.trim();
+ var plan=selectedPlan();
+ var terms=form.terms.checked;
+ var emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+ var growth=plan==="Growth";
+ var cloud=wantsPrivateCloud();
+ var attorneyCount=parseInt(attorneys.value,10);
+ var attorneysOk=growth?attorneyCount>=2:(cloud?attorneyCount>=1:true);
+ show("firstName-error", !first);
+ show("lastName-error", !last);
+ show("email-error", !emailOk);
+ show("plan-error", !plan);
+ show("terms-error", !terms);
+ show("attorneys-error", !attorneysOk);
+ if(!first||!last||!emailOk||!plan||!terms||!attorneysOk) return;
+ var btn=form.querySelector('button[type="submit"]');
+ btn.disabled=true;
+ var fd=new FormData(form);
+ fd.set("firstName", first);
+ fd.set("lastName", last);
+ fd.set("email", email);
+ fd.set("promoCode", form.promoCode.value.trim());
+ fd.append("_subject","Publius get started signup");
+ var done=function(){
+  var t=document.createElement("div");
+  t.className="gs-thanks";
+  t.setAttribute("role","status");
+  t.innerHTML='<p class="eyebrow text-muted-foreground mb-3">Request received</p><p class="font-serif text-2xl">Thank you.</p><p class="mt-3 text-muted-foreground">The Publius team will follow up at the email you provided. Season’s greetings.</p>';
+  form.querySelector(".gs-form-card").replaceWith(t);
+ };
+ fetch(F,{method:"POST",body:fd,mode:"no-cors"}).then(done, done);
+});
+})();
+</script>
+</body></html>
