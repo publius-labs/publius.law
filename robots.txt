@@ -21,8 +21,4 @@ User-agent: Applebot-Extended
 User-agent: CCBot
 Allow: /
 
-# NOTE: internal pages (/pitch/, /PitchDeck_HTML/, /demo/publius_competition.html) are
-# deliberately NOT disallowed here. A Disallow stops crawlers from seeing the
-# "noindex" meta tag on those pages, which can leave the bare URL in results.
-
 Sitemap: https://publius.law/sitemap.xml

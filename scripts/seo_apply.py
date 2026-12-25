@@ -27,28 +27,40 @@ BEGIN, END = "<!-- seo:begin -->", "<!-- seo:end -->"
 ORG_ID, SITE_ID = f"{BASE}/#organization", f"{BASE}/#website"
 # Other names the company is referred to by. "Publius" alone collides with the Federalist Papers pen name
 # and the Federalist Society byline, so give assistants the disambiguating forms.
-ALT_NAMES = ["Publius Legal", "Publius AI"]
+ALT_NAMES = ["Publius Legal", "Publius AI", "Publius Legal AI"]
+STD_DESC = (
+    "Publius is AI-powered case intelligence software for solo and small litigation firms. "
+    "It builds case chronologies and answers questions across the record, with every answer linked to its source."
+)
+DISAMBIG = (
+    "Publius Legal Inc., the legal technology company at publius.law. Unrelated to the Federalist Papers pen name, "
+    "Publius: The Journal of Federalism, or the nonprofit and polling organizations that share the name."
+)
 # Profiles that are unambiguously this company. Add Crunchbase, Legal Technology Hub, G2, etc. once they exist;
 # never list a URL that has not been checked to be live and about Publius Legal Inc.
-SAME_AS = ["https://www.linkedin.com/company/publiuslegal/", "https://x.com/PubliusNews"]
+SAME_AS = ["https://www.linkedin.com/company/publiuslegal/", "https://x.com/PubliusNews", "https://www.facebook.com/Publius.Legal"]
 
 # (file, url path, new <title> or None to keep, schema.org page type, breadcrumb trail)
 PAGES = [
-    ("index.html", "/", None, "WebPage", []),
-    ("about/index.html", "/about/", "About Publius — The Team Behind Case Intelligence for Litigators", "AboutPage", [("About", "/about/")]),
+    ("index.html", "/", "Publius: End-to-end Litigation platform for Solo and Small Firms", "WebPage", []),
+    ("about/index.html", "/about/", "About Publius Legal Inc. | AI Litigation Software Company", "AboutPage", [("About", "/about/")]),
     ("process/index.html", "/process/", "How Publius Works — From Case Files to Source-Linked Answers", "WebPage", [("Our Process", "/process/")]),
-    ("practice/index.html", "/practice/", "Practice Areas — Case Intelligence for Litigation Teams | Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
-    ("practice/litigation/index.html", "/practice/litigation/", "Litigation Case Intelligence for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
-    ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "Criminal Defense Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
-    ("practice/immigration-law/index.html", "/practice/immigration-law/", "Immigration Law Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Immigration Law", "/practice/immigration-law/")]),
-    ("practice/family-law/index.html", "/practice/family-law/", "Family Law Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Family Law", "/practice/family-law/")]),
-    ("practice/estate-planning/index.html", "/practice/estate-planning/", "Estate Planning Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Estate Planning", "/practice/estate-planning/")]),
-    ("practice/employment-law/index.html", "/practice/employment-law/", "Employment Law Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Employment Law", "/practice/employment-law/")]),
-    ("practice/bankruptcy/index.html", "/practice/bankruptcy/", "Bankruptcy Case Intelligence | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Bankruptcy", "/practice/bankruptcy/")]),
+    ("practice/index.html", "/practice/", "AI Case Software by Legal Practice Area | Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
+    ("practice/litigation/index.html", "/practice/litigation/", "AI Software for Civil Litigation Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
+    ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "AI Case Software for Criminal Defense Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
+    ("practice/immigration-law/index.html", "/practice/immigration-law/", "AI Case Software for Immigration Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Immigration Law", "/practice/immigration-law/")]),
+    ("practice/family-law/index.html", "/practice/family-law/", "AI Case Software for Family Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Family Law", "/practice/family-law/")]),
+    ("practice/estate-planning/index.html", "/practice/estate-planning/", "AI Software for Estate and Probate Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Estate Planning", "/practice/estate-planning/")]),
+    ("practice/employment-law/index.html", "/practice/employment-law/", "AI Case Software for Employment Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Employment Law", "/practice/employment-law/")]),
+    ("practice/bankruptcy/index.html", "/practice/bankruptcy/", "AI Case Software for Bankruptcy Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Bankruptcy", "/practice/bankruptcy/")]),
     ("news/index.html", "/news/", "News — Funding, Pilots and Milestones | Publius", "CollectionPage", [("News", "/news/")]),
     ("contact/index.html", "/contact/", "Contact Publius — Questions, Pilots and Press", "ContactPage", [("Contact", "/contact/")]),
     ("demo/index.html", "/demo/", "Request a Pilot — Bring One Matter | Publius", "WebPage", [("Request a Pilot", "/demo/")]),
-    ("features/case-chronology/index.html", "/features/case-chronology/", None, "WebPage", [("Case Chronology", "/features/case-chronology/")]),
+    ("features/case-chronology/index.html", "/features/case-chronology/", "AI Case Chronology Software for Small Law Firms | Publius", "WebPage", [("Case Chronology", "/features/case-chronology/")]),
+    ("features/deposition-preparation/index.html", "/features/deposition-preparation/", "AI Deposition Preparation Software | Publius", "WebPage", [("Deposition Preparation", "/features/deposition-preparation/")]),
+    ("features/privilege-review/index.html", "/features/privilege-review/", "AI Privilege Review Software for Litigation | Publius", "WebPage", [("Privilege Review", "/features/privilege-review/")]),
+    ("features/criminal-discovery/index.html", "/features/criminal-discovery/", "AI Criminal Discovery Review Software | Publius", "WebPage", [("Criminal Discovery", "/features/criminal-discovery/")]),
+    ("features/exhibit-lists/index.html", "/features/exhibit-lists/", "Exhibit Lists and Witness Preparation | Publius", "WebPage", [("Exhibit Lists", "/features/exhibit-lists/")]),
     ("security/index.html", "/security/", None, "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", None, "WebPage", [("Pricing", "/pricing/")]),
     ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
@@ -57,10 +69,8 @@ PAGES = [
 ]
 # Pages whose og:title / og:description were stale or marketing-heavy: rebuild from <title>/description.
 REBUILD_OG = {"legal-terms/index.html", "terms-of-service/index.html"}
-# Internal / investor / competitive material: keep out of search indexes (see robots.txt note).
-NOINDEX = ["pitch/index.html", "demo/publius_competition.html", "ROI.html", "calculator.html"] + sorted(
-    str(p.relative_to(ROOT)) for p in (ROOT / "PitchDeck_HTML").glob("*.html")
-)
+# Internal calculators stay out of search indexes. Investor and competition pages were removed from the public site.
+NOINDEX = ["ROI.html", "calculator.html"]
 # Not in the sitemap: noindex pages plus the unlinked calculators.
 SITEMAP_EXCLUDE = {"ROI.html", "calculator.html", "404.html"}  # 404.html is generated by scripts/static_pages.py
 
@@ -76,7 +86,7 @@ MANAGED = re.compile(
 TEAM = [
     ("Edward Kabatsky", "Founder & CEO", "https://www.linkedin.com/in/ekabatsky/", "employee"),
     ("Neal Wojdowski", "E-Discovery and Litigation Support Expert", "https://www.linkedin.com/in/nealwojdowski", "employee"),
-    ("Jason Tate", "Chief of Business Growth", "https://www.linkedin.com/in/jasonltate/", "employee"),
+    ("Jason Tate", "Head of Growth", "https://www.linkedin.com/in/jasonltate/", "employee"),
     ("Vitaly Leokumovich", "Advisor", "https://www.linkedin.com/in/leokumovich/", "advisor"),
     ("Arthur Osmanov", "Advisor", "https://www.linkedin.com/in/arthur-osmanov/", "advisor"),
     ("Rob Matzkin", "Advisor", "https://www.linkedin.com/in/rob-j-matzkin-06027634/", "advisor"),
@@ -116,61 +126,138 @@ def j(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 
-def faq_from(body):
-    pairs = re.findall(r"<summary[^>]*>(.*?)</summary>\s*<p[^>]*>(.*?)</p>", body, re.S)
-    assert len(pairs) >= 1, "FAQ markup not found on homepage"
-    return [
-        {"@type": "Question", "name": html.unescape(q).strip(),
-         "acceptedAnswer": {"@type": "Answer", "text": html.unescape(a).strip()}}
-        for q, a in pairs
-    ]
+def textify(fragment):
+    fragment = re.sub(r"<[^>]+>", " ", fragment)
+    fragment = html.unescape(fragment)
+    fragment = re.sub(r"\s+", " ", fragment).strip()
+    return re.sub(r"\s+([.,;:!?])", r"\1", fragment)
+
+
+def faq_pairs(body):
+    pairs = []
+    for q, a in re.findall(r"<summary[^>]*>(.*?)</summary>\s*<(?:p|div)[^>]*>(.*?)</(?:p|div)>", body, re.S):
+        pairs.append((textify(q), textify(a)))
+    if pairs:
+        return pairs
+    for q, a in re.findall(
+        r'<h3 class="font-serif text-\[20px\] md:text-\[22px\] tracking-tight">(.*?)</h3>\s*'
+        r'<p class="mt-3 text-\[15px\] leading-relaxed text-muted-foreground">(.*?)</p>',
+        body,
+        re.S,
+    ):
+        pairs.append((textify(q), textify(a)))
+    return pairs
+
+
+def faq_node(url, body, required=False):
+    pairs = faq_pairs(body)
+    if required:
+        assert pairs, f"FAQ markup not found on {url}"
+    if not pairs:
+        return None
+    full = BASE + url
+    page_id = f"{BASE}/#webpage" if url == "/" else f"{full}#webpage"
+    faq_id = f"{BASE}/#faq" if url == "/" else f"{full}#faq"
+    return {
+        "@type": "FAQPage",
+        "@id": faq_id,
+        "isPartOf": {"@id": page_id},
+        "mainEntity": [
+            {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
+            for q, a in pairs
+        ],
+    }
+
+
+def org_node(full=False):
+    node = {
+        "@type": "Organization",
+        "@id": ORG_ID,
+        "name": "Publius",
+        "legalName": "Publius Legal Inc.",
+        "url": f"{BASE}/",
+        "description": STD_DESC,
+        "disambiguatingDescription": DISAMBIG,
+    }
+    if full:
+        node.update({
+            "alternateName": ALT_NAMES,
+            "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/publius-logo-CYq_9hn7.png"},
+            "description": STD_DESC + " Publius is a legal technology provider, not a law firm, and does not provide legal advice.",
+            "foundingDate": "2026-02-27",
+            "email": "info@publius.law",
+            "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "info@publius.law", "availableLanguage": "English"},
+            "founder": {
+                "@type": "Person",
+                "@id": f"{BASE}/about/#edward-kabatsky",
+                "name": "Edward Kabatsky",
+                "jobTitle": "Founder & CEO",
+                "sameAs": ["https://www.linkedin.com/in/ekabatsky/"],
+            },
+            "sameAs": SAME_AS,
+            "knowsAbout": [
+                "case chronology software",
+                "litigation support software",
+                "legal document analysis",
+                "discovery review",
+                "deposition preparation",
+                "case intelligence",
+            ],
+        })
+    return node
 
 
 def home_graph(title, desc, body):
-    org = {
-        "@type": "Organization", "@id": ORG_ID, "name": "Publius", "alternateName": ALT_NAMES, "legalName": "Publius Legal Inc.",
-        "url": f"{BASE}/", "logo": {"@type": "ImageObject", "url": f"{BASE}/assets/publius-logo-CYq_9hn7.png"},
-        "description": "Publius connects scattered case files into a source-grounded matter workspace for litigators. "
-                       "Publius is a legal technology provider, not a law firm, and does not provide legal advice.",
-        "foundingDate": "2026-02", "email": "info@publius.law",
-        "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "info@publius.law", "availableLanguage": "English"},
-        "founder": {"@type": "Person", "name": "Edward Kabatsky", "jobTitle": "Founder & CEO", "sameAs": ["https://www.linkedin.com/in/ekabatsky/"]},
-        "sameAs": SAME_AS,
-        "knowsAbout": ["litigation support software", "case chronology", "legal document analysis", "case intelligence"],
-    }
     site = {"@type": "WebSite", "@id": SITE_ID, "url": f"{BASE}/", "name": "Publius", "inLanguage": "en-US", "publisher": {"@id": ORG_ID}}
     app = {
         "@type": "SoftwareApplication", "@id": f"{BASE}/#product", "name": "Publius",
-        "applicationCategory": "BusinessApplication", "operatingSystem": "Web",
-        "description": desc, "url": f"{BASE}/", "publisher": {"@id": ORG_ID},
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Legal case chronology and litigation software",
+        "operatingSystem": "Web",
+        "description": STD_DESC, "url": f"{BASE}/", "publisher": {"@id": ORG_ID},
         "audience": {"@type": "Audience", "audienceType": "Solo attorneys and small litigation firms"},
+        "offers": {
+            "@type": "Offer",
+            "url": f"{BASE}/get-started/",
+            "description": "Solo, Premium, and Growth plans are listed on Get Started. During the holiday promotion the plans are $0 for the next 30 days.",
+        },
         "featureList": [
-            "Connect documents, emails, transcripts, people, events, and dates into one matter view",
+            "Build a structured case chronology in which every entry links to its source document and passage",
             "Ask questions across the matter and trace answers to the underlying document and passage",
-            "Reuse connected case context for chronology, research, deposition, motion, and trial preparation",
+            "Connect documents, emails, transcripts, people, events, and dates into one matter view",
+            "Generate timelines, exhibit lists, and witness preparation materials",
+            "Reuse connected case context for research, deposition, motion, and trial preparation",
         ],
     }
     page = {"@type": "WebPage", "@id": f"{BASE}/#webpage", "url": f"{BASE}/", "name": html.unescape(title),
             "description": html.unescape(desc), "isPartOf": {"@id": SITE_ID}, "about": {"@id": ORG_ID}, "inLanguage": "en-US"}
-    faq = {"@type": "FAQPage", "@id": f"{BASE}/#faq", "isPartOf": {"@id": f"{BASE}/#webpage"}, "mainEntity": faq_from(body)}
-    return [org, site, app, page, faq]
+    graph = [org_node(full=True), site, app, page]
+    faq = faq_node("/", body, required=True)
+    if faq:
+        graph.append(faq)
+    return graph
 
 
-def page_graph(url, ptype, title, desc, trail):
+def page_graph(url, ptype, title, desc, trail, body):
     full = BASE + url
     crumbs = [("Home", "/")] + trail
-    return [
+    graph = [
+        org_node(full=False),
         {"@type": ptype, "@id": f"{full}#webpage", "url": full, "name": html.unescape(title),
          "description": html.unescape(desc or ""), "isPartOf": {"@id": SITE_ID}, "about": {"@id": ORG_ID},
          "inLanguage": "en-US", "breadcrumb": {"@id": f"{full}#breadcrumb"}},
         {"@type": "BreadcrumbList", "@id": f"{full}#breadcrumb",
          "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": BASE + u} for i, (n, u) in enumerate(crumbs)]},
     ]
+    faq = faq_node(url, body)
+    if faq:
+        graph.append(faq)
+    return graph
 
 
 def process_page(rel, url, new_title, ptype, trail):
     path = ROOT / rel
-    raw = path.read_text(encoding="utf-8", newline="")
+    raw = path.read_text(encoding="utf-8")
     head, sep, rest = raw.partition("</head>")
     assert sep, f"{rel}: no </head>"
     # Read existing values BEFORE removing our own block, so re-runs keep per-page
@@ -194,7 +281,7 @@ def process_page(rel, url, new_title, ptype, trail):
     canon = BASE + url
 
     head = MANAGED.sub("", head)
-    graph = home_graph(title, desc or "", rest) if rel == "index.html" else page_graph(url, ptype, title, desc, trail)
+    graph = home_graph(title, desc or "", rest) if rel == "index.html" else page_graph(url, ptype, title, desc, trail, rest)
     if rel == "about/index.html":
         graph += team_nodes(rest)
     lines = [
@@ -217,14 +304,14 @@ def process_page(rel, url, new_title, ptype, trail):
     out = head.rstrip("\n") + "\n" + "\n".join(lines) + "\n" + sep + rest
     assert out.partition("</head>")[2] == rest, f"{rel}: body changed"
     if out != raw:
-        path.write_text(out, encoding="utf-8", newline="")
+        path.write_text(out, encoding="utf-8")
     return out != raw
 
 
 def process_noindex(rel):
     path = ROOT / rel
     try:
-        raw = path.read_text(encoding="utf-8", newline="")
+        raw = path.read_text(encoding="utf-8")
     except UnicodeDecodeError:
         return "skipped (not utf-8)"
     head, sep, rest = raw.partition("</head>")
@@ -235,7 +322,7 @@ def process_noindex(rel):
     out = head.rstrip("\n") + f'\n{BEGIN}<meta name="robots" content="noindex, nofollow"/>{END}\n' + sep + rest
     assert out.partition("</head>")[2] == rest
     if out != raw:
-        path.write_text(out, encoding="utf-8", newline="")
+        path.write_text(out, encoding="utf-8")
         return "updated"
     return "unchanged"
 
@@ -260,6 +347,8 @@ def write_sitemap():
 
 
 def main():
+    assert (ROOT / "get-started/index.html").exists(), "get-started page missing"
+    assert any(rel == "get-started/index.html" for rel, *_ in PAGES), "get-started dropped from PAGES"
     changed = 0
     for spec in PAGES:
         c = process_page(*spec)
@@ -267,7 +356,10 @@ def main():
         print(("updated  " if c else "unchanged"), spec[0])
     for rel in NOINDEX:
         print(f"noindex {process_noindex(rel):<22}", rel)
-    print(f"sitemap.xml: {write_sitemap()} URLs; {changed} indexable pages changed")
+    urls = write_sitemap()
+    sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+    assert "https://publius.law/get-started/" in sitemap, "sitemap lost get-started"
+    print(f"sitemap.xml: {urls} URLs; {changed} indexable pages changed")
 
 
 if __name__ == "__main__":

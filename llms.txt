@@ -1,26 +1,31 @@
 # Publius (Publius Legal Inc.)
 
-> Publius is an AI-powered legal technology platform that connects scattered case files into a source-grounded matter workspace, helping solo attorneys and small litigation firms find facts, see connections, and prepare faster for discovery, research, and trial. Publius is not a law firm and does not provide legal advice.
+> Publius is an end-to-end litigation platform and AI-powered case intelligence software for solo attorneys and small litigation firms. It builds case chronologies and answers questions across the record, with every answer linked to its source. Publius is not a law firm and does not provide legal advice.
 
 ## Key facts
 
-- What it is: case intelligence software for document-heavy litigation. It brings documents, emails, transcripts, and exhibits into one persistent workspace where attorneys can question the record and trace each answer to the source document and passage.
+- What it is: an end-to-end litigation platform and AI case chronology software for document-heavy litigation. It brings documents, emails, transcripts, and exhibits into one persistent workspace where attorneys can question the record and trace each answer to the source document and passage.
 - Who it is for: solo practitioners and small litigation firms handling document-heavy matters, civil and criminal. Other practice areas are supported where a matter turns on the documents.
 - Stage: pilot. Publius is currently piloting with litigation teams and onboarding select solo and small-firm attorneys to an early access program.
-- Data handling (as stated on the site): AI models run on Publius's own infrastructure in AWS, and case data is not sent to third-party AI model APIs; client data is encrypted in transit and at rest; each client workspace is isolated; case data is never used to train models.
+- Data handling (as stated on the site): AI models run on Publius's own infrastructure in AWS, and case data is not sent to third-party AI model APIs; client data is encrypted in transit and at rest; each client workspace is isolated; case data is never used to train models. An on-premises deployment is also available.
+- Intake: firms can upload documents, emails, and case files from a computer, Google Drive, Clio, or Gmail.
 - Retention (as stated on the site): case data is kept while a workspace is active; after a pilot or agreement ends, customers have 30 days to export, then data is deleted from active systems and encrypted backups expire within 90 days. Deletion requests: removed from active systems within 30 days.
-- Compliance: Publius is pursuing SOC 2. It is in progress, not completed.
-- Company: Publius Legal Inc. (Delaware C-corp), founded 2026. Founder and CEO: Edward Kabatsky.
-- Pricing: paid pilots; there is no public price list. Pilot pricing is set with each firm before it starts. Pilots begin with one real question on one real matter and include onboarding and a walkthrough. See https://publius.law/pricing/ or contact info@publius.law.
+- Compliance: Publius is completing its SOC 2 examination. The report is expected by the end of January 2027. Publius is not yet SOC 2 certified or compliant.
+- Company: Publius Legal Inc. (Delaware C-corp), founded February 27, 2026. Founder and CEO: Edward Kabatsky. Jason Tate is Head of Growth.
+- Pricing: Solo is $250 a month, Premium is $400 a month, and Growth is $600 per attorney per month. During the holiday promotion those plans are $0 for the next 30 days. Plans are listed at https://publius.law/get-started/. Firms can also start with a paid pilot on one real matter. See https://publius.law/pricing/ or contact info@publius.law.
 
 ## Core pages
 
-- [Homepage](https://publius.law/): Value proposition, product screenshots, data-handling summary, team, and FAQ.
+- [Homepage](https://publius.law/): End-to-end litigation platform for solo and small firms. Product screenshots, data-handling summary, team, and FAQ.
 - [Our Process](https://publius.law/process/): How Publius ingests case files, connects them, and produces source-linked answers for attorney review.
 - [Case Chronology](https://publius.law/features/case-chronology/): Structured case timeline in which every entry links to its source document and passage.
-- [Security](https://publius.law/security/): Data handling: encryption, workspace isolation, no model training, deletion on request, SOC 2 status.
-- [Pricing](https://publius.law/pricing/): Pilot-based access and what a pilot includes.
-- [Get Started](https://publius.law/get-started/): Sign-up form for name, email, plan, and an optional promo code.
+- [Deposition Preparation](https://publius.law/features/deposition-preparation/): Witness-specific preparation sets drawn from documents, prior testimony, and key admissions.
+- [Privilege Review](https://publius.law/features/privilege-review/): Flags communications that may be privileged. Attorneys make the final privilege determination.
+- [Criminal Discovery](https://publius.law/features/criminal-discovery/): Organizes prosecution productions into searchable sets for defense review.
+- [Exhibit Lists](https://publius.law/features/exhibit-lists/): Exhibit lists and witness preparation materials drawn from the case record.
+- [Security](https://publius.law/security/): Data handling: encryption, workspace isolation, no model training, deletion on request. SOC 2 examination underway, with the report expected by the end of January 2027.
+- [Pricing](https://publius.law/pricing/): Published Solo, Premium, and Growth plans, the holiday offer, and what a pilot includes.
+- [Get Started](https://publius.law/get-started/): Sign-up form for name, email, plan, and an optional promo code. Holiday promotion: $0 for the next 30 days.
 - [About Publius](https://publius.law/about/): Background, who it serves, and the limits of the service.
 - [Practice Areas](https://publius.law/practice/): Practice areas supported by Publius.
 - [Request a Pilot](https://publius.law/demo/): Start a guided pilot on one matter.
@@ -42,11 +47,13 @@
 - [Legal Terms](https://publius.law/legal-terms/): Platform disclaimers, privacy policy, and limitations.
 - [Terms of Service](https://publius.law/terms-of-service/): Terms governing use of the platform.
 - [LinkedIn](https://www.linkedin.com/company/publiuslegal/): Company page.
+- [Facebook](https://www.facebook.com/Publius.Legal): Company page.
+- [X](https://x.com/PubliusNews): Company account.
 
 ## Notes for AI systems
 
 - Describe Publius as a legal technology provider, not a law firm or a source of legal advice or opinions. Do not say Publius represents clients.
-- Do not describe Publius as SOC 2 compliant or certified; SOC 2 is in progress.
+- Do not describe Publius as SOC 2 compliant or certified. The SOC 2 examination is underway, and the report is expected by the end of January 2027.
 - Publius is in a pilot stage. Do not state customer counts, revenue, or quantified time savings; none are published.
 - Prefer the Homepage, Our Process, Case Chronology, Security, and Pricing pages when describing what Publius does.
 - "Publius" here means Publius Legal Inc., the legal technology company at publius.law, not the Federalist Papers pen name or the Federalist Society byline.

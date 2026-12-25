@@ -95,11 +95,11 @@ LINK = lambda href, text: f'<a class="text-foreground underline underline-offset
 PAGES = {
     "security/index.html": dict(
         title="Security and Data Handling | Publius",
-        desc="How Publius handles case data: its own AI infrastructure on AWS, encryption, isolated workspaces, no model training, 30-day export and deletion after a pilot ends. SOC 2 is in progress.",
+        desc="Publius case-data handling: AWS infrastructure, encryption, isolated workspaces, no model training, deletion on request. SOC 2 report expected January 2027.",
         sections=[
             hero(None, "Security", "Your case record stays yours.",
                  "Publius holds the documents, emails, transcripts, and exhibits that make up a client matter. "
-                 "This page states how that data is handled today, what is still in progress, and how to get answers for your firm’s own review."),
+                 "This page explains how Publius protects client matters today, the SOC 2 work underway, and how to get answers for your firm’s review."),
             cards("How case data is handled", [
                 ("Encrypted", "Client data is encrypted in transit and at rest."),
                 ("Isolated workspaces", "Each client workspace is isolated from every other workspace."),
@@ -108,17 +108,17 @@ PAGES = {
                 ("Limited service providers", "Data is shared only with service providers acting as processors (such as hosting, storage, and infrastructure providers), strictly as needed to run the service and under contractual confidentiality and security obligations. They may not use it for their own purposes."),
                 ("Retention and deletion", f"Your case data is kept while your workspace is active, and you can ask us to delete it at any time by emailing {MAIL}. Deleted data is removed from active systems within 30 days, and from encrypted backups within 90 days."),
             ]),
-            listing("Where things stand", "What is and isn’t in place.", [
-                "SOC 2: in progress. Publius is not yet SOC 2 certified or attested.",
-                "Hosting: Publius runs on its own infrastructure in AWS, including the AI models that process your case data.",
+            listing("Where things stand", "What is in place.", [
+                "SOC 2: examination underway. The report is expected by the end of January 2027. Encryption, isolated workspaces, and no model training are already in place.",
+                "Hosting: Publius runs on its own infrastructure in AWS, including the AI models that process your case data. An on-premises deployment is also available.",
                 "Retention: case data is kept while your workspace is active. When a pilot or agreement ends, you have 30 days to export it; it is then deleted, and backup copies expire within 90 days.",
                 "Stage: pilot, with select solo and small-firm litigation teams.",
                 "Every answer links back to the document and passage it came from, so attorneys can verify it.",
                 "Publius is a technology provider, not a law firm, and does not provide legal advice.",
             ]),
             faq([
-                ("Is Publius SOC 2 certified?",
-                 "No. Publius is pursuing SOC 2 compliance; it is in progress and not yet complete. We will update this page when that changes."),
+                ("When will Publius complete SOC 2?",
+                 f"Publius is completing SOC 2 now. The report is expected by the end of January 2027. Until then, firms can review the protections on this page and send a security questionnaire to {MAIL}."),
                 ("Is my case data used to train AI models?",
                  "No. Publius never uses your case data to train models."),
                 ("Where do the AI models run?",
@@ -130,7 +130,7 @@ PAGES = {
                 ("Can I delete my data sooner?",
                  f"Yes. Email {MAIL} to request deletion at any time. Deleted data is removed from active systems within 30 days and from backups within 90 days. See also our {LINK('/legal-terms/', 'Legal Terms')}."),
                 ("Can you answer our firm’s security questionnaire?",
-                 f"Send it to {MAIL}. Attorneys remain responsible for their own confidentiality obligations, so we would rather answer your specific questions directly than have you rely on a summary page."),
+                 f"Send it to {MAIL}. We will answer your firm’s questions directly and walk through the protections on this page."),
             ]),
             related("Related", [("Our Process", "/process/"), ("Pricing", "/pricing/"), ("Case Chronology", "/features/case-chronology/"), ("Legal Terms", "/legal-terms/")]),
             cta("Have a security questionnaire?", "Send it to info@publius.law, or get in touch and we will set up a call.", "Contact Us", "/contact/"),
@@ -138,11 +138,17 @@ PAGES = {
     ),
     "pricing/index.html": dict(
         title="Pricing — Pilot-Based Access | Publius",
-        desc="Publius is in a pilot stage with no public price list. Paid pilots start with one real matter and include onboarding and a walkthrough; pricing is set directly with each firm.",
+        desc="Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter.",
         sections=[
-            hero(None, "Pricing", "Pricing starts with one matter.",
-                 "Publius is in a pilot stage. There is no self-serve plan or public price list yet. "
-                 "Each firm starts with a paid pilot on one real case, and pilot pricing is set directly with your firm before it begins."),
+            hero(None, "Pricing", "Plans, pilots, and the holiday offer.",
+                 f"Solo, Premium, and Growth plans are listed on {LINK('/get-started/', 'Get Started')}. "
+                 "During the holiday promotion, the regular monthly price is crossed out and the plan is $0 for the next 30 days. "
+                 "Firms that want to start with one matter can still request a pilot."),
+            cards("Published plans", [
+                ("Solo", "For one attorney with a steady caseload. Regular price $250 / month. Holiday promotion: $0 / month for the next 30 days."),
+                ("Premium", "For one attorney with a heavy caseload. Regular price $400 / month. Holiday promotion: $0 / month for the next 30 days."),
+                ("Growth", "For firms with two or more attorneys. Regular price $600 / attorney / month. Holiday promotion: $0 / attorney / month for the next 30 days."),
+            ]),
             cards("How a pilot works", [
                 ("1. Request a pilot", f"Tell us about your firm and the kind of matter you want to bring. {LINK('/demo/', 'Request a pilot')} or email {MAIL}."),
                 ("2. Bring one matter", "Start with one real question on one real case. You upload your case files, and Publius handles ingestion, normalization, and workspace setup with minimal configuration."),
@@ -157,8 +163,10 @@ PAGES = {
             faq([
                 ("Is the pilot paid?",
                  f"Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email {MAIL}."),
-                ("Why isn’t pricing published?",
-                 "Publius is in a pilot stage, and pricing is set directly with each firm."),
+                ("Where are the plan prices?",
+                 f"Solo is $250 a month, Premium is $400 a month, and Growth is $600 per attorney per month. During the holiday promotion those plans are $0 for the next 30 days. See {LINK('/get-started/', 'Get Started')}."),
+                ("What is the holiday promotion?",
+                 "Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days."),
                 ("Who are pilots for?",
                  "Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."),
                 ("How long does it take to get started?",
@@ -171,10 +179,10 @@ PAGES = {
         ],
     ),
     "features/case-chronology/index.html": dict(
-        title="Case Chronology from Your Case Files | Publius",
-        desc="Publius builds a structured case chronology from a matter's documents, emails, transcripts, and exhibits. Every entry links to the document and passage it came from.",
+        title="AI Case Chronology Software for Small Law Firms | Publius",
+        desc="AI case chronology software for solo and small litigation firms. Every timeline entry links to the document, email, transcript or exhibit it came from.",
         sections=[
-            hero(("/process/", "Our Process"), "Case Chronology", "A chronology built from the record.",
+            hero(("/process/", "Our Process"), "AI case chronology software", "A chronology built from the record.",
                  "Publius surfaces the people, dates, and events across a matter’s documents, emails, transcripts, and exhibits, "
                  "and organizes them into a structured timeline. Every entry links to the document and passage it came from, so attorneys spend their time checking the chronology, not assembling it by hand."),
             cards("How it works", [
