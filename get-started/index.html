@@ -15,6 +15,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-promo-hero{margin:28px 0 0;display:inline-block;max-width:34rem;padding:16px 18px;border:1px solid rgba(201,164,92,.85);background:rgba(20,17,11,.55)}
 .gs-promo-hero strong{display:block;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#c9a45c}
 .gs-promo-hero span{display:block;margin-top:8px;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(28px,4vw,40px);line-height:1.05;color:#f4f1ea}
+.gs-promo-hero small{display:block;margin-top:10px;font-size:14px;line-height:1.45;color:rgba(250,250,245,.86)}
+.gs-billing{margin:28px 0 0;padding:0;border:0}
+.gs-billing legend{padding:0;margin:0 0 12px}
+.gs-billing label{display:flex;gap:12px;align-items:flex-start;padding:6px 0;font-size:15px;line-height:1.5;cursor:pointer}
+.gs-billing input{margin-top:4px;width:16px;height:16px;accent-color:#14110b;flex:none}
+.gs-terms{margin:16px 0 0;padding:0 0 0 18px;list-style:disc;font-size:14px;line-height:1.6;color:#5c574d}
 .gs-phone{margin:16px 0 0;font-size:15px;line-height:1.5;color:rgba(250,250,245,.86)}
 .gs-phone a{color:#f4f1ea;text-decoration:none;border-bottom:1px solid rgba(201,164,92,.8)}
 .gs-phone a:hover{border-bottom-color:#f4f1ea}
@@ -23,7 +29,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-plan-rec .gs-plan-was{color:#f4f1ea;text-decoration-color:#c9a45c}
 .gs-plan-rec .gs-plan-promo{color:#c9a45c}
 .gs-plans{display:grid;gap:16px}
-@media (min-width:900px){.gs-plans{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
+@media (min-width:900px){.gs-plans{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
 .gs-plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #dcd6ca;border-radius:10px;padding:28px 26px 24px;cursor:pointer;min-height:100%;color:#1a1408}
 .gs-plan input{position:absolute;opacity:0;pointer-events:none}
 .gs-plan:hover{border-color:#1a1408}
@@ -49,7 +55,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-plan-rec:hover{border-color:#c9a45c}
 .gs-plan-rec:has(input:checked){box-shadow:inset 0 0 0 2px #c9a45c}
 .gs-plan-rec:has(input:focus-visible){outline-color:#c9a45c}
-.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec li{color:#b3ac9f}
+.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec .gs-plan-units p,.gs-plan-rec li{color:#b3ac9f}
 .gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before,.gs-plan-rec .gs-plan-units strong{color:#c9a45c}
 .gs-plan-rec .gs-plan-includes,.gs-plan-rec li.gs-plan-cap{color:#f4f1ea}
 .gs-plan-rec .gs-plan-includes,.gs-plan-rec .gs-plan-units{border-top-color:#3d3527}
@@ -116,76 +122,75 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <p class="gs-season"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M12 8l-4 3M12 8l4 3M12 13l-5 3.5M12 13l5 3.5M12 18l-3 2M12 18l3 2"/></svg>Season’s greetings</p>
 <h1 class="font-serif" style="margin:0;max-width:14ch;color:#FAFAF5;font-size:clamp(48px,7vw,92px);letter-spacing:-0.03em;line-height:.96;font-weight:500">Get Started</h1>
 <p style="margin:28px 0 0;max-width:34rem;font-size:18px;line-height:1.55;color:rgba(250,250,245,.86)">Choose a plan, enter your details, and submit. A promo code is optional.</p>
-<p class="gs-promo-hero"><strong>Holiday promotion</strong><span>$0 for the next 30 days</span></p>
+<p class="gs-promo-hero"><strong>Holiday promotion</strong><span>$0 for your first 30 days</span><small>Sign up by January 15, 2027. No automatic charge.</small></p>
 <p class="gs-phone">Questions? Call <a href="tel:+18337825487">1-833-PUBLIUS (782-5487)</a></p>
 </div>
 </section>
 <section class="py-20 md:py-28">
 <div class="container-x">
 <p class="eyebrow text-muted-foreground mb-5">Plan *</p>
-<p class="gs-plan-lead">Each step up adds capacity and lowers the price per case and per document.</p>
+<p class="gs-plan-lead">Both plans include the full workflow. Growth adds capacity, staff logins and a lower price per case and per document.</p>
 <form id="signup-form" novalidate>
 <div class="gs-plans" role="radiogroup" aria-label="Plan">
-<label class="gs-plan">
-<input type="radio" name="plan" value="Solo" required/>
-<div class="gs-plan-top"><p class="gs-plan-name">Solo</p><span class="gs-plan-mark">Select</span></div>
-<p class="gs-plan-audience">For one attorney with a steady caseload</p>
-<p class="gs-plan-was">$250 / month</p>
-<p class="gs-plan-price">$0 <span>/ month</span></p>
-<p class="gs-plan-promo">$0 for the next 30 days</p>
-<p class="gs-plan-seats">One attorney</p>
-<p class="gs-plan-includes">Includes:</p>
-<ul>
-<li class="gs-plan-cap">10 open cases</li>
-<li class="gs-plan-cap">30 files per case</li>
-<li class="gs-plan-cap">30 new documents a month</li>
-<li>Answers cited to the source</li>
-<li>Timeline, facts and claims</li>
-<li>Drafting from templates</li>
-</ul>
-<div class="gs-plan-units"><p><strong>$25</strong>per case</p><p><strong>$8.33</strong>per document</p></div>
-</label>
 <label class="gs-plan gs-plan-rec">
-<input type="radio" name="plan" value="Premium" required checked/>
-<div class="gs-plan-top"><p class="gs-plan-name">Premium</p><span class="gs-plan-badge">Recommended</span></div>
-<p class="gs-plan-audience">For one attorney with a heavy caseload</p>
-<p class="gs-plan-was">$400 / month</p>
+<input type="radio" name="plan" value="Solo" required checked/>
+<div class="gs-plan-top"><p class="gs-plan-name">Solo</p><span class="gs-plan-mark">Select</span></div>
+<p class="gs-plan-audience">The full case workflow for one attorney</p>
+<p class="gs-plan-was">$249 / month</p>
 <p class="gs-plan-price">$0 <span>/ month</span></p>
-<p class="gs-plan-promo">$0 for the next 30 days</p>
-<p class="gs-plan-seats">One attorney</p>
-<p class="gs-plan-includes">Everything in Solo, plus:</p>
+<p class="gs-plan-promo">$0 for your first 30 days</p>
+<p class="gs-plan-seats">After 30 days: $249 a month, billed annually ($2,988 a year), or $299 month to month</p>
+<p class="gs-plan-includes">Includes:</p>
 <ul>
 <li class="gs-plan-cap">25 open cases</li>
 <li class="gs-plan-cap">50 files per case</li>
 <li class="gs-plan-cap">60 new documents a month</li>
+<li>Answers cited to the source</li>
+<li>Timeline, facts and claims</li>
 <li>Case law and cite checks</li>
+<li>Drafting from templates</li>
 <li>Clio, Google and Outlook</li>
 <li>Playbook tasks and deadlines</li>
+<li>MCP connector with annual billing</li>
 </ul>
-<div class="gs-plan-units"><p><strong>$16</strong>per case</p><p><strong>$6.67</strong>per document</p></div>
-<p class="gs-plan-mark" style="margin:14px 0 0">Selected</p>
+<div class="gs-plan-units"><p><strong>$9.96</strong>per case</p><p><strong>$4.15</strong>per document</p></div>
 </label>
 <label class="gs-plan">
 <input type="radio" name="plan" value="Growth" required/>
 <div class="gs-plan-top"><p class="gs-plan-name">Growth</p><span class="gs-plan-mark">Select</span></div>
 <p class="gs-plan-audience">For firms with two or more attorneys</p>
-<p class="gs-plan-was">$600 / attorney / month</p>
+<p class="gs-plan-was">$299 / attorney / month</p>
 <p class="gs-plan-price">$0 <span>/ attorney / month</span></p>
-<p class="gs-plan-promo">$0 for the next 30 days</p>
-<p class="gs-plan-seats">After 30 days: 2 attorneys $1,200 · 5 attorneys $3,000</p>
-<p class="gs-plan-includes">Everything in Premium, plus:</p>
+<p class="gs-plan-promo">$0 for your first 30 days</p>
+<p class="gs-plan-seats">After 30 days: $299 per attorney a month, billed annually ($3,588 a year), or $359 month to month. Billed annually, 2 attorneys $598 a month · 5 attorneys $1,495 a month</p>
+<p class="gs-plan-includes">Everything in Solo, plus:</p>
 <ul>
 <li class="gs-plan-cap">40 open cases per attorney</li>
 <li class="gs-plan-cap">75 files per case</li>
 <li class="gs-plan-cap">100 new documents per attorney</li>
+<li>One staff login included per attorney</li>
 <li>Allowances pooled across the firm</li>
 <li>Cases handed between attorneys</li>
 <li>One bill, guided team setup</li>
 </ul>
-<div class="gs-plan-units"><p><strong>$15</strong>per case</p><p><strong>$6.00</strong>per document</p></div>
+<div class="gs-plan-units"><p><strong>$7.48</strong>per case</p><p><strong>$2.99</strong>per document</p></div>
 </label>
 </div>
 <p class="gs-error" id="plan-error" hidden>Choose a plan to continue.</p>
+<fieldset class="gs-billing">
+<legend class="eyebrow text-muted-foreground">Billing after the 30 days</legend>
+<label><input type="radio" name="billing" value="Annual" checked/><span>Annual. Includes the MCP connector. Saves $600 a year on Solo, or $720 per attorney a year on Growth.</span></label>
+<label><input type="radio" name="billing" value="Month to month"/><span>Month to month. $299 for Solo, or $359 per attorney for Growth. MCP connector not included.</span></label>
+</fieldset>
+<p class="eyebrow text-muted-foreground" style="margin:36px 0 0">30-day offer terms</p>
+<ul class="gs-terms">
+<li>Sign up by January 15, 2027. Your 30 days start when your account opens.</li>
+<li>Plan limits apply. Add-ons are charged at the regular price.</li>
+<li>Choose annual billing to use the MCP connector during the 30 days.</li>
+<li>We do not charge you automatically. We will contact you before the 30 days end, and you pay only if you decide to continue.</li>
+<li>Data export is not included in the free 30 days. Keep your original files.</li>
+<li>One offer per attorney, for new customers only.</li>
+</ul>
 <p class="eyebrow text-muted-foreground" style="margin:36px 0 12px">More options</p>
 <p class="gs-plan-lead">Need more capacity, or a different deployment? These options can be added to any plan.</p>
 <div class="gs-options">
@@ -223,7 +228,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </span>
 </label>
 </div>
-<p class="gs-footnote">Proposed plans. Per-case and per-document prices assume the full allowance is used. A document is a new draft, memo, letter or review; revisions do not count. For On-Premise pricing, email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
+<p class="gs-footnote">Prices and plan limits are subject to change. We confirm your price before you start. An annual price is fixed for the term you have paid for. Per-case and per-document prices assume annual billing and the full allowance. A document is a new draft, memo, letter or review; revisions do not count. For On-Premise pricing, email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
 <div class="grid md:grid-cols-12 gap-16" style="margin-top:56px">
 <div class="md:col-span-7">
 <div class="gs-form-card">
@@ -263,6 +268,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </label>
 <p class="gs-error" id="terms-error" hidden>Agree to the Terms of Service and Legal Terms to continue.</p>
 </div>
+<div>
+<p class="text-[14px] leading-relaxed" style="margin:0 0 12px">Data export is available on paid plans. It is not included in the free 30 days. Keep your original files.</p>
+<label class="gs-check" for="exportNotice">
+<input id="exportNotice" name="exportNotice" type="checkbox" required value="understood"/>
+<span class="text-[14px] text-muted-foreground leading-relaxed">I understand that the free 30 days do not include data export. *</span>
+</label>
+<p class="gs-error" id="exportNotice-error" hidden>Confirm that you understand the data export limit to continue.</p>
+</div>
 <div class="pt-2">
 <button class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#0A0A0A] text-[#FAFAF5] hover:opacity-85" type="submit"><span>Get started</span><span aria-hidden="true" class="ml-1">→</span></button>
 </div>
@@ -301,8 +314,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </div>
 <div class="md:col-span-8">
 <div class="border-t border-[var(--hairline)]">
-<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which fields are required?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">First name, last name, email address, a plan, and agreement to the terms are required. The promo code is optional.</p></div>
-<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday promotion?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which fields are required?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">First name, last name, email address, a plan, agreement to the terms, and the data export confirmation are required. Growth also needs the number of attorneys. The promo code is optional.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday promotion?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">New customers who sign up by January 15, 2027 pay $0 for their first 30 days. We do not charge you automatically. We will contact you before the 30 days end, and you pay only if you decide to continue.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Do I need a promo code?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">No. Leave the promo code blank if you do not have one. You can still submit the form.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Who is Publius for?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo practitioners and small litigation firms handling document-heavy matters.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens after I submit?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">The Publius team follows up at the email you provide to confirm the plan and the next step.</p></div>
@@ -422,6 +435,7 @@ form.addEventListener("submit", function(e){
  var email=form.email.value.trim();
  var plan=selectedPlan();
  var terms=form.terms.checked;
+ var exportOk=form.exportNotice.checked;
  var emailOk=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
  var growth=plan==="Growth";
  var cloud=wantsPrivateCloud();
@@ -432,8 +446,9 @@ form.addEventListener("submit", function(e){
  show("email-error", !emailOk);
  show("plan-error", !plan);
  show("terms-error", !terms);
+ show("exportNotice-error", !exportOk);
  show("attorneys-error", !attorneysOk);
- if(!first||!last||!emailOk||!plan||!terms||!attorneysOk) return;
+ if(!first||!last||!emailOk||!plan||!terms||!exportOk||!attorneysOk) return;
  var btn=form.querySelector('button[type="submit"]');
  btn.disabled=true;
  var fd=new FormData(form);
