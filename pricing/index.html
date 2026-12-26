@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link as="image" href="/assets/publius-logo-CYq_9hn7.png" rel="preload"/><link data-precedence="default" href="/assets/styles-CP-vRe7j.css" rel="stylesheet"/><link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><title>Pricing — Pilot-Based Access | Publius</title><meta content="Publius" name="author"/><meta content="Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><link href="/images/favicon.ico" rel="icon" type="image/x-icon"/><link href="/images/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/images/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="/images/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><link as="image" href="/assets/publius-logo-CYq_9hn7.png" rel="preload"/><link data-precedence="default" href="/assets/styles-CP-vRe7j.css" rel="stylesheet"/><link data-precedence="default" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><title>Publius Pricing | Plans for Solo and Small Law Firms</title><meta content="Publius" name="author"/><meta content="Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/><link href="/images/favicon.ico" rel="icon" type="image/x-icon"/><link href="/images/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/images/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="/images/favicon-180x180.png" rel="apple-touch-icon" sizes="180x180"/>
 <style>
 body{margin:0;font-family:"Inter",ui-sans-serif,system-ui,sans-serif}
 header[style*="sticky"]{position:sticky;top:0;z-index:50}
@@ -8,6 +8,46 @@ details.v2-faq>summary::after{content:"+";font-family:Inter,sans-serif;font-size
 details.v2-faq[open]>summary::after{content:"–"}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .v2-thanks{margin-top:2.5rem;border:1px solid var(--hairline);padding:2rem}
+
+.gs-plan-was{margin:18px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;letter-spacing:-0.025em;line-height:1.05;font-weight:500;color:#1a1408;text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:#6d2b2b}
+.gs-plan-promo{margin:8px 0 0;font-size:13px;font-weight:700;letter-spacing:.04em;color:#7e5e22}
+.gs-plan-rec .gs-plan-was{color:#f4f1ea;text-decoration-color:#c9a45c}
+.gs-plan-rec .gs-plan-promo{color:#c9a45c}
+.gs-plans{display:grid;gap:16px}
+@media (min-width:900px){.gs-plans{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+.gs-plan{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #dcd6ca;border-radius:10px;padding:28px 26px 24px;min-height:100%;color:#1a1408;text-decoration:none}
+.gs-plan:hover{border-color:#1a1408}
+.gs-plan-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gs-plan-name{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;letter-spacing:-0.02em;line-height:1;font-weight:500}
+.gs-plan-audience{margin:10px 0 0;font-size:14px;line-height:1.45;color:#5c574d}
+.gs-plan-price{margin:6px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:42px;letter-spacing:-0.03em;line-height:1;font-weight:500}
+.gs-plan-price span{font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:15px;letter-spacing:0;color:#5c574d}
+.gs-plan-seats{margin:12px 0 0;font-size:13px;font-weight:600;color:#7e5e22}
+.gs-plan-includes{margin:18px 0 0;padding:16px 0 0;border-top:1px solid #dcd6ca;font-size:14px;font-weight:600}
+.gs-plan ul{margin:12px 0 0;padding:0;list-style:none;flex:1}
+.gs-plan li{position:relative;padding:0 0 8px 16px;font-size:14px;line-height:1.45;color:#5c574d}
+.gs-plan li.gs-plan-cap{font-weight:600;color:#1a1408}
+.gs-plan li:before{content:"–";position:absolute;left:0;top:0;color:#7e5e22}
+.gs-plan-units{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid #dcd6ca}
+.gs-plan-units p{margin:0;font-size:13px;color:#5c574d}
+.gs-plan-units strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:500;color:#7e5e22;margin-right:6px}
+.gs-plan-rec{background:#14110b;border-color:#14110b;color:#f4f1ea}
+.gs-plan-rec:hover{border-color:#c9a45c}
+.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec li{color:#b3ac9f}
+.gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before,.gs-plan-rec .gs-plan-units strong{color:#c9a45c}
+.gs-plan-rec .gs-plan-includes,.gs-plan-rec li.gs-plan-cap{color:#f4f1ea}
+.gs-plan-rec .gs-plan-includes,.gs-plan-rec .gs-plan-units{border-top-color:#3d3527}
+.gs-plan-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:#c9a45c;color:#14110b;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.gs-plan-lead{margin:0 0 22px;max-width:40rem;font-size:15px;line-height:1.55;color:#5c574d}
+.gs-options{display:grid;gap:16px;margin-top:16px}
+@media (min-width:900px){.gs-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.gs-option{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #dcd6ca;border-radius:10px;padding:22px 22px 20px;color:#1a1408}
+.gs-option h3{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;letter-spacing:-0.02em;font-weight:500}
+.gs-option p{margin:8px 0 0;font-size:14px;line-height:1.5;color:#5c574d}
+.gs-option .gs-plan-price{margin:12px 0 0;font-size:32px}
+.gs-footnote{margin:16px 0 0;font-size:13px;line-height:1.55;color:#5c574d}
+.gs-choose{margin-top:28px}
+
 </style>
 <!-- seo:begin -->
 <link rel="canonical" href="https://publius.law/pricing/"/>
@@ -15,14 +55,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <meta property="og:site_name" content="Publius"/>
 <meta property="og:locale" content="en_US"/>
 <meta property="og:url" content="https://publius.law/pricing/"/>
-<meta property="og:title" content="Pricing — Pilot-Based Access | Publius"/>
-<meta property="og:description" content="Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter."/>
+<meta property="og:title" content="Publius Pricing | Plans for Solo and Small Law Firms"/>
+<meta property="og:description" content="Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm."/>
 <meta property="og:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Pricing — Pilot-Based Access | Publius"/>
-<meta name="twitter:description" content="Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter."/>
+<meta name="twitter:title" content="Publius Pricing | Plans for Solo and Small Law Firms"/>
+<meta name="twitter:description" content="Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm."/>
 <meta name="twitter:image" content="https://publius.law/assets/og/hero-attorney-BgfVu0lT.jpg"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://publius.law/#organization","name":"Publius","legalName":"Publius Legal Inc.","url":"https://publius.law/","description":"Publius is AI-powered case intelligence software for solo and small litigation firms. It builds case chronologies and answers questions across the record, with every answer linked to its source.","disambiguatingDescription":"Publius Legal Inc., the legal technology company at publius.law. Unrelated to the Federalist Papers pen name, Publius: The Journal of Federalism, or the nonprofit and polling organizations that share the name."},{"@type":"WebPage","@id":"https://publius.law/pricing/#webpage","url":"https://publius.law/pricing/","name":"Pricing — Pilot-Based Access | Publius","description":"Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter.","isPartOf":{"@id":"https://publius.law/#website"},"about":{"@id":"https://publius.law/#organization"},"inLanguage":"en-US","breadcrumb":{"@id":"https://publius.law/pricing/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://publius.law/pricing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://publius.law/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://publius.law/pricing/"}]},{"@type":"FAQPage","@id":"https://publius.law/pricing/#faq","isPartOf":{"@id":"https://publius.law/pricing/#webpage"},"mainEntity":[{"@type":"Question","name":"Is the pilot paid?","acceptedAnswer":{"@type":"Answer","text":"Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email info@publius.law."}},{"@type":"Question","name":"Where are the plan prices?","acceptedAnswer":{"@type":"Answer","text":"Solo is $250 a month, Premium is $400 a month, and Growth is $600 per attorney per month. During the holiday promotion those plans are $0 for the next 30 days. See Get Started."}},{"@type":"Question","name":"What is the holiday promotion?","acceptedAnswer":{"@type":"Answer","text":"Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days."}},{"@type":"Question","name":"Who are pilots for?","acceptedAnswer":{"@type":"Answer","text":"Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."}},{"@type":"Question","name":"How long does it take to get started?","acceptedAnswer":{"@type":"Answer","text":"Most firms are up and running within a week."}},{"@type":"Question","name":"What happens to my data if I don’t continue?","acceptedAnswer":{"@type":"Answer","text":"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing info@publius.law. See our Security page."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://publius.law/#organization","name":"Publius","legalName":"Publius Legal Inc.","url":"https://publius.law/","description":"Publius is AI-powered case intelligence software for solo and small litigation firms. It builds case chronologies and answers questions across the record, with every answer linked to its source.","disambiguatingDescription":"Publius Legal Inc., the legal technology company at publius.law. Unrelated to the Federalist Papers pen name, Publius: The Journal of Federalism, or the nonprofit and polling organizations that share the name."},{"@type":"WebPage","@id":"https://publius.law/pricing/#webpage","url":"https://publius.law/pricing/","name":"Publius Pricing | Plans for Solo and Small Law Firms","description":"Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm.","isPartOf":{"@id":"https://publius.law/#website"},"about":{"@id":"https://publius.law/#organization"},"inLanguage":"en-US","breadcrumb":{"@id":"https://publius.law/pricing/#breadcrumb"}},{"@type":"BreadcrumbList","@id":"https://publius.law/pricing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://publius.law/"},{"@type":"ListItem","position":2,"name":"Pricing","item":"https://publius.law/pricing/"}]},{"@type":"FAQPage","@id":"https://publius.law/pricing/#faq","isPartOf":{"@id":"https://publius.law/pricing/#webpage"},"mainEntity":[{"@type":"Question","name":"Which plan includes the full workflow?","acceptedAnswer":{"@type":"Answer","text":"Solo and Growth both include the full case workflow. Solo is for one attorney. Growth is for two or more attorneys, with one staff login for each attorney."}},{"@type":"Question","name":"Which plans include the MCP connector?","acceptedAnswer":{"@type":"Answer","text":"The MCP connector comes with annual billing. Contact us to set it up."}},{"@type":"Question","name":"Can we add capacity without changing plans?","acceptedAnswer":{"@type":"Answer","text":"Yes. Any plan can add documents or open cases."}},{"@type":"Question","name":"What is the holiday offer?","acceptedAnswer":{"@type":"Answer","text":"New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included."}},{"@type":"Question","name":"What happens to our data if we stop?","acceptedAnswer":{"@type":"Answer","text":"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing info@publius.law. See our Security page."}}]}]}</script>
 <!-- seo:end -->
 </head><body>
 <header style="position:sticky;top:0;z-index:50;background:oklch(0.985 0.005 85 / 0.9);backdrop-filter:blur(4px);border-bottom:1px solid oklch(0.86 0.005 80)">
@@ -30,36 +70,106 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <a href="/" aria-label="Publius — Home" style="display:flex;align-items:center"><img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="125" height="28" style="height:28px;width:auto"></a>
 <nav aria-label="Primary" style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px;font-size:13px;letter-spacing:0.025em">
 <a href="/" style="color:oklch(0.42 0.005 70)">Home</a>
-<a href="/process/" style="color:oklch(0.42 0.005 70)">Our Process</a>
-<a href="/features/case-chronology/" style="color:oklch(0.42 0.005 70)">Case Chronology</a>
+<a href="/process/" style="color:oklch(0.42 0.005 70)">How It Works</a>
 <a href="/practice/" style="color:oklch(0.42 0.005 70)">Practice Areas</a>
-<a href="/about/" style="color:oklch(0.42 0.005 70)">About</a> <a href="/news/" style="color:oklch(0.42 0.005 70)">News</a>
+<a href="/hosting/" style="color:oklch(0.42 0.005 70)">Hosting</a>
+<a href="/pricing/" style="color:oklch(0.16 0.005 60)">Pricing</a>
+<a href="/about/" style="color:oklch(0.42 0.005 70)">About</a>
 <a href="/contact/" style="color:oklch(0.42 0.005 70)">Contact</a>
 <a href="/demo/" style="display:inline-flex;align-items:center;padding:10px 18px;border-radius:2px;background:oklch(0.16 0.005 60);color:oklch(0.985 0.005 85);font-size:12px;font-weight:500;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap">Request a Pilot</a>
 </nav>
 </div>
 </header>
-<main class="flex-1"><section class="container-x pt-24 pb-20 border-b border-[var(--hairline)]"><p class="eyebrow text-muted-foreground">Pricing</p><h1 class="font-serif mt-6 text-[clamp(44px,6.5vw,84px)] leading-[0.98] tracking-[-0.03em] max-w-4xl">Plans, pilots, and the holiday offer.</h1><p class="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">Solo, Premium, and Growth plans are listed on <a class="text-foreground underline underline-offset-2" href="/get-started/">Get Started</a>. During the holiday promotion, the regular monthly price is crossed out and the plan is $0 for the next 30 days. Firms that want to start with one matter can still request a pilot.</p></section><section class="container-x py-24"><p class="eyebrow text-muted-foreground">Published plans</p><div class="mt-12 grid gap-px bg-[var(--hairline)] md:grid-cols-3 border border-[var(--hairline)]"><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">Solo</h3><p class="mt-4 text-muted-foreground leading-relaxed">For one attorney with a steady caseload. Regular price $250 / month. Holiday promotion: $0 / month for the next 30 days.</p></div><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">Premium</h3><p class="mt-4 text-muted-foreground leading-relaxed">For one attorney with a heavy caseload. Regular price $400 / month. Holiday promotion: $0 / month for the next 30 days.</p></div><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">Growth</h3><p class="mt-4 text-muted-foreground leading-relaxed">For firms with two or more attorneys. Regular price $600 / attorney / month. Holiday promotion: $0 / attorney / month for the next 30 days.</p></div></div><p class="mt-8 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">These are the proposed plans shown on Get Started. Any plan can add 10 documents for $75 a month, or 10 open cases for $150 a month. Private Cloud is $1,500 a month per firm, plus $600 per attorney. On-Premise is custom priced. Choose a plan on <a class="text-foreground underline underline-offset-2" href="/get-started/">Get Started</a>.</p></section><section class="container-x py-24"><p class="eyebrow text-muted-foreground">How a pilot works</p><div class="mt-12 grid gap-px bg-[var(--hairline)] md:grid-cols-3 border border-[var(--hairline)]"><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">1. Request a pilot</h3><p class="mt-4 text-muted-foreground leading-relaxed">Tell us about your firm and the kind of matter you want to bring. <a class="text-foreground underline underline-offset-2" href="/demo/">Request a pilot</a> or email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p></div><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">2. Bring one matter</h3><p class="mt-4 text-muted-foreground leading-relaxed">Start with one real question on one real case. You upload your case files, and Publius handles ingestion, normalization, and workspace setup with minimal configuration.</p></div><div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">3. Decide on next steps</h3><p class="mt-4 text-muted-foreground leading-relaxed">After the pilot, we discuss ongoing pricing, implementation, and rolling Publius out across your matters.</p></div></div></section><section class="container-x pb-32"><div class="grid md:grid-cols-12 gap-12 border-t border-[var(--hairline)] pt-16"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground">What a pilot includes</p><h2 class="font-serif mt-6 text-4xl tracking-[-0.02em]">Included in every pilot.</h2></div><ul class="md:col-span-8 divide-y divide-[var(--hairline)]"><li class="py-6 text-xl leading-snug">Onboarding and a walkthrough of your first matter</li><li class="py-6 text-xl leading-snug">Direct access to the Publius team for questions along the way</li><li class="py-6 text-xl leading-snug">The same data handling as every workspace: encryption, isolation, and no model training</li><li class="py-6 text-xl leading-snug">Most firms are up and running within a week</li></ul></div></section><section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p><h2 class="font-serif" style="font-size:clamp(32px, 3.8vw, 52px);letter-spacing:-0.025em;line-height:1.05">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is the pilot paid?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Where are the plan prices?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo is $250 a month, Premium is $400 a month, and Growth is $600 per attorney per month. During the holiday promotion those plans are $0 for the next 30 days. See <a class="text-foreground underline underline-offset-2" href="/get-started/">Get Started</a>.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday promotion?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Who are pilots for?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">How long does it take to get started?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Most firms are up and running within a week.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens to my data if I don’t continue?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>. See our <a class="text-foreground underline underline-offset-2" href="/security/">Security</a> page.</p></div></div></div></div></section><section class="container-x pb-32"><p class="eyebrow text-muted-foreground">Related</p><div class="mt-8 flex flex-wrap gap-x-8 gap-y-3"><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/security/">Security</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/process/">Our Process</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/features/case-chronology/">Case Chronology</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/practice/">Practice Areas</a></div></section><section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="font-serif text-[#FAFAF5]" style="font-size:clamp(34px, 4.4vw, 60px);letter-spacing:-0.025em;line-height:1.05">See Publius on your matter.</h2><p class="mt-5 text-[17px] text-white/70 leading-relaxed max-w-xl">We start every pilot with one real question on one real case.</p></div><div class="md:col-span-4 md:text-right"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" href="/demo/"><span>Request a Pilot</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section></main>
+<main class="flex-1"><section class="container-x pt-24 pb-20 border-b border-[var(--hairline)]"><p class="eyebrow text-muted-foreground">Pricing</p><h1 class="font-serif mt-6 text-[clamp(44px,6.5vw,84px)] leading-[0.98] tracking-[-0.03em] max-w-4xl">The full case workflow at a published price.</h1><p class="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">Solo is for one attorney. Growth is for two or more attorneys, with one staff login for each attorney. Annual billing is the published price. Add capacity or a different hosting option when you need it.</p></section>
+<section class="container-x py-20 md:py-28">
+<p class="eyebrow text-muted-foreground mb-5">Plans</p>
+<p class="gs-plan-lead">Annual prices are shown first. During the holiday offer, the annual monthly price is crossed out and the plan is $0 for the first 30 days. New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included.</p>
+<div class="gs-plans">
+<a class="gs-plan" href="/get-started/">
+<div class="gs-plan-top"><p class="gs-plan-name">Solo</p></div>
+<p class="gs-plan-audience">For one attorney</p>
+<p class="gs-plan-was">$249 / month</p>
+<p class="gs-plan-price">$0 <span>/ month</span></p>
+<p class="gs-plan-promo">$0 for the first 30 days</p>
+<p class="gs-plan-seats">Billed annually: $249 a month, $2,988 a year</p>
+<p class="gs-plan-seats">Month to month: $299</p>
+<p class="gs-plan-includes">Includes:</p>
+<ul>
+<li>The full case workflow</li>
+<li>Answers cited to the source</li>
+<li>Timeline, facts and claims</li>
+<li>Case law and cite checks</li>
+<li>Clio, Google and Outlook</li>
+<li>Drafting from templates</li>
+<li>Playbook tasks and deadlines</li>
+</ul>
+</a>
+<a class="gs-plan" href="/get-started/">
+<div class="gs-plan-top"><p class="gs-plan-name">Growth</p></div>
+<p class="gs-plan-audience">For firms with two or more attorneys</p>
+<p class="gs-plan-was">$299 / attorney / month</p>
+<p class="gs-plan-price">$0 <span>/ attorney / month</span></p>
+<p class="gs-plan-promo">$0 for the first 30 days</p>
+<p class="gs-plan-seats">Billed annually: $299 per attorney a month, $3,588 a year</p>
+<p class="gs-plan-seats">Month to month: $359 per attorney</p>
+<p class="gs-plan-seats">2 attorneys: $7,176 a year · 3 attorneys: $10,764 a year</p>
+<p class="gs-plan-includes">Includes:</p>
+<ul>
+<li>Everything in Solo</li>
+<li>One staff login for each attorney</li>
+<li>Support staff included</li>
+<li>Cases handed between attorneys</li>
+<li>One bill for the firm</li>
+</ul>
+</a>
+</div>
+<p class="gs-footnote">Prices are subject to change. We confirm your price before you start. The MCP connector comes with annual billing.</p>
+<p class="gs-choose"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#0A0A0A] text-[#FAFAF5] hover:opacity-85" href="/get-started/"><span>Choose a Plan</span><span aria-hidden="true" class="ml-1">→</span></a></p>
+<p class="eyebrow text-muted-foreground" style="margin:48px 0 12px">Add capacity</p>
+<p class="gs-plan-lead">Need more capacity, or a different deployment? These options can be added to any plan.</p>
+<div class="gs-options">
+<div class="gs-option"><span>
+<h3>10 documents</h3>
+<p class="gs-plan-price">$75 <span>/ month</span></p>
+<p>Any plan can add 10 documents for $75 a month. A document is a new draft, memo, letter or review; revisions do not count.</p>
+</span></div>
+<div class="gs-option"><span>
+<h3>10 open cases</h3>
+<p class="gs-plan-price">$150 <span>/ month</span></p>
+<p>Any plan can add 10 open cases for $150 a month.</p>
+</span></div>
+<div class="gs-option"><span>
+<h3>Private Cloud</h3>
+<p class="gs-plan-price">$1,500 <span>/ month per firm</span></p>
+<p class="gs-plan-seats">Plus $600 per attorney · 5 attorneys $4,500</p>
+<p>A dedicated environment for your firm, managed by Publius. $1,500 per month per firm, plus $600 per attorney. Five attorneys: $4,500. Private Cloud is not offered with annual billing.</p>
+</span></div>
+<div class="gs-option"><span>
+<h3>On-Premise</h3>
+<p class="gs-plan-price">Custom <span>priced</span></p>
+<p>Publius on your firm’s own servers. Custom priced. First installation planned for Q2 2027.</p>
+</span></div>
+</div>
+<p class="gs-footnote">In-Cloud is included in every plan. <a class="text-foreground underline underline-offset-2" href="/hosting/">See which option fits your firm</a>.</p>
+</section>
+<section class="container-x pb-32"><div class="grid md:grid-cols-12 gap-12 border-t border-[var(--hairline)] pt-16"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground">MCP connector</p><h2 class="font-serif mt-6 text-4xl tracking-[-0.02em]">Included with annual billing.</h2></div><ul class="md:col-span-8 divide-y divide-[var(--hairline)]"><li class="py-6 text-xl leading-snug">Available now. Ask about a Publius case from your own AI assistant, with read-only access.</li><li class="py-6 text-xl leading-snug">The MCP connector comes with annual billing.</li><li class="py-6 text-xl leading-snug"><a class="text-foreground underline underline-offset-2" href="/contact/">Contact us</a> to set it up.</li></ul></div></section><section class="container-x pb-32"><div class="grid md:grid-cols-12 gap-12 border-t border-[var(--hairline)] pt-16"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground">Prefer to start with one matter?</p><h2 class="font-serif mt-6 text-4xl tracking-[-0.02em]">A pilot begins with one real case.</h2></div><ul class="md:col-span-8 divide-y divide-[var(--hairline)]"><li class="py-6 text-xl leading-snug">A pilot begins with one real case and one real question.</li><li class="py-6 text-xl leading-snug">It includes onboarding, a walkthrough of your first matter and direct access to our team.</li><li class="py-6 text-xl leading-snug">Pilots are paid, and we agree on the price before starting.</li></ul></div></section><section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p><h2 class="font-serif" style="font-size:clamp(32px, 3.8vw, 52px);letter-spacing:-0.025em;line-height:1.05">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which plan includes the full workflow?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo and Growth both include the full case workflow. Solo is for one attorney. Growth is for two or more attorneys, with one staff login for each attorney.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which plans include the MCP connector?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">The MCP connector comes with annual billing. <a class="text-foreground underline underline-offset-2" href="/contact/">Contact us</a> to set it up.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can we add capacity without changing plans?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Any plan can add documents or open cases.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday offer?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens to our data if we stop?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>. See our <a class="text-foreground underline underline-offset-2" href="/security/">Security</a> page.</p></div></div></div></div></section><section class="container-x pb-32"><p class="eyebrow text-muted-foreground">Related</p><div class="mt-8 flex flex-wrap gap-x-8 gap-y-3"><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/hosting/">Hosting</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/get-started/">Get Started</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/security/">Security</a><a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="/process/">How It Works</a></div></section><section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="font-serif text-[#FAFAF5]" style="font-size:clamp(34px, 4.4vw, 60px);letter-spacing:-0.025em;line-height:1.05">See Publius on your matter.</h2><p class="mt-5 text-[17px] text-white/70 leading-relaxed max-w-xl">We start every pilot with one real question on one real case.</p></div><div class="md:col-span-4 md:text-right"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" href="/demo/"><span>Request a Pilot</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section></main>
 <!-- Footer with link columns (R4) -->
 <footer class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5;border-top:1px solid rgba(255,255,255,0.1)">
 <div style="max-width:1240px;margin:0 auto;padding:80px 24px;box-sizing:border-box">
 <div style="display:flex;flex-wrap:wrap;gap:48px 64px;justify-content:space-between">
 <div style="flex:1 1 280px;min-width:0;max-width:340px">
 <a href="/" aria-label="Publius — Home" style="display:inline-flex"><img src="/assets/publius-logo-CYq_9hn7.png" alt="Publius" width="161" height="36" style="height:36px;width:auto;filter:invert(1)"></a>
-<p style="margin:20px 0 0;max-width:300px;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.6)">Case intelligence for lean litigation teams.</p>
+<p style="margin:20px 0 0;max-width:300px;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.6)">From raw client data to court-ready work.</p>
 <a href="mailto:info@publius.law" style="margin-top:16px;display:inline-block;padding-bottom:1px;font-size:14px;color:rgba(255,255,255,0.8);border-bottom:1px solid rgba(255,255,255,0.2)">info@publius.law</a>
 </div>
 <div style="flex:2 1 360px;min-width:0;display:flex;flex-wrap:wrap;gap:32px 56px">
 <div style="min-width:120px">
 <p style="margin:0 0 16px;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Product</p>
 <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,0.8)">
-<a href="/process/">Our Process</a>
+<a href="/process/">How It Works</a>
 <a href="/features/case-chronology/">Case Chronology</a>
-<a href="/features/deposition-preparation/">Deposition Preparation</a>
-<a href="/features/privilege-review/">Privilege Review</a>
-<a href="/features/criminal-discovery/">Criminal Discovery</a>
-<a href="/features/exhibit-lists/">Exhibit Lists</a>
 <a href="/practice/">Practice Areas</a>
+<a href="/hosting/">Hosting</a>
 <a href="/security/">Security</a>
 <a href="/pricing/">Pricing</a>
 <a href="/demo/">Request a Pilot</a>
@@ -68,7 +178,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <div style="min-width:120px">
 <p style="margin:0 0 16px;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Company</p>
 <div style="display:flex;flex-direction:column;gap:10px;font-size:14px;color:rgba(255,255,255,0.8)">
-<a href="/about/">About</a> <a href="/news/">News</a>
+<a href="/about/">About</a>
+<a href="/news/">News</a>
 <a href="/contact/">Contact</a>
 <a href="https://www.linkedin.com/company/publiuslegal/">LinkedIn</a>
 <a href="https://x.com/PubliusNews">X</a>
@@ -84,13 +195,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </div>
 </div>
 <div style="flex:1 1 280px;min-width:0;max-width:360px">
-<p style="margin:0;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Early Access</p>
-<p style="margin:12px 0 0;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.8)">Subscribe to receive early access when we go live.</p>
+<p style="margin:0;font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:rgba(255,255,255,0.6)">Product updates</p>
+<p style="margin:12px 0 0;font-size:14px;line-height:1.625;color:rgba(255,255,255,0.8)">Get occasional news about Publius features and events.</p>
 <form id="ea-form" action="https://7f9e7916.sibforms.com/serve/MUIFAPZRWBTufYeaMiseC6GamVvUNwZmOoilO8_335uVHxzDG4Vjhzf0HrWmUmyDRCiZCVeloTqFESOfK2t_xO0lx4cb0y-L7MggPXe80OG4hwcnrCs_pJ7xeRRNtA32oNAk4K71p2-GweejjrKslB2cvwPmOkte0yNTbb7qmyJsMvDkGIxz72kbr0Fjg9veAb1M7-szY3f05iuGrw==" method="POST" target="brevo-subscribe-frame" style="margin-top:20px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,0.3)">
 <input type="email" required name="EMAIL" aria-label="Email address" placeholder="you@firm.com" style="flex:1;min-width:0;background:transparent;border:0;padding:12px 0;font:inherit;font-size:14px;color:#FAFAF5">
 <input type="text" tabindex="-1" autocomplete="off" aria-hidden="true" name="email_address_check" value="" style="display:none">
 <input type="hidden" name="locale" value="en">
-<button type="submit" style="background:transparent;border:0;padding:0 0 0 16px;font:inherit;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.8);cursor:pointer;white-space:nowrap">Get Early Access →</button>
+<button type="submit" style="background:transparent;border:0;padding:0 0 0 16px;font:inherit;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.8);cursor:pointer;white-space:nowrap">Get Updates →</button>
 </form>
 <iframe name="brevo-subscribe-frame" title="Newsletter signup" hidden></iframe>
 <p id="ea-msg" role="status" style="margin:12px 0 0;font-size:12px;color:rgba(255,255,255,0.6)"></p>

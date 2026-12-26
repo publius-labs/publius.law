@@ -94,51 +94,47 @@ LINK = lambda href, text: f'<a class="text-foreground underline underline-offset
 
 PAGES = {
     "security/index.html": dict(
-        title="Security and Data Handling | Publius",
-        desc="Publius case-data handling: AWS infrastructure, encryption, isolated workspaces, no model training, deletion on request. SOC 2 report expected January 2027.",
+        title="Security and Data Handling for Law Firms | Publius",
+        desc="How Publius handles case data today: encryption, isolated workspaces, AI processing, hosting, retention and deletion, and what is still in progress.",
         sections=[
             hero(None, "Security", "Your case record stays yours.",
-                 "Publius holds the documents, emails, transcripts, and exhibits that make up a client matter. "
-                 "This page explains how Publius protects client matters today, the SOC 2 work underway, and how to get answers for your firm’s review."),
-            cards("How case data is handled", [
+                 "Here is how Publius handles case data today, what is still in progress and how to get answers for your firm’s review."),
+            cards("What is in place", [
                 ("Encrypted", "Client data is encrypted in transit and at rest."),
-                ("Isolated workspaces", "Each client workspace is isolated from every other workspace."),
-                ("Our own AI infrastructure", "Publius runs its models on its own infrastructure in AWS. Your case data is not sent to third-party AI model APIs, and it is never used to train models."),
-                ("Least-privilege access", "Stored data is protected by access controls based on least privilege, with logging and monitoring appropriate for sensitive legal and client documents."),
-                ("Limited service providers", "Data is shared only with service providers acting as processors (such as hosting, storage, and infrastructure providers), strictly as needed to run the service and under contractual confidentiality and security obligations. They may not use it for their own purposes."),
-                ("Retention and deletion", f"Your case data is kept while your workspace is active, and you can ask us to delete it at any time by emailing {MAIL}. Deleted data is removed from active systems within 30 days, and from encrypted backups within 90 days."),
+                ("Stored on AWS", "Case files are stored in Amazon S3, the storage service from Amazon Web Services."),
+                ("Isolated workspaces", "Each client workspace is isolated from other workspaces."),
+                ("No model training", "Your case data is never used to train models."),
+                ("Limited access", "Access follows least privilege, with logging and monitoring."),
+                ("Independent assessment", "Publius completed the Google CASA security assessment in December 2026."),
             ]),
-            listing("Where things stand", "What is in place.", [
-                "SOC 2: examination underway. The report is expected by the end of January 2027. Encryption, isolated workspaces, and no model training are already in place.",
-                "Hosting: Publius runs on its own infrastructure in AWS, including the AI models that process your case data. An on-premises deployment is also available.",
-                "Retention: case data is kept while your workspace is active. When a pilot or agreement ends, you have 30 days to export it; it is then deleted, and backup copies expire within 90 days.",
-                "Stage: pilot, with select solo and small-firm litigation teams.",
-                "Every answer links back to the document and passage it came from, so attorneys can verify it.",
-                "Publius is a technology provider, not a law firm, and does not provide legal advice.",
+            listing("What is in progress", "Plans, with dates that may change.", [
+                "SOC 2. Publius is not yet SOC 2 certified or attested. The Type I audit is planned for Q1 2027.",
+                "AWS. Case files are stored on AWS today. Other parts of the service are still moving there, with that work planned for Q1 2027.",
+                "Health records. Work on agreements covering health data is planned for Q1 2027. Contact us before uploading medical records.",
+                "Publius does not send your case data to outside AI providers unless your firm asks us to. For example, your firm may choose to connect its own AI assistant.",
             ]),
             faq([
-                ("When will Publius complete SOC 2?",
-                 f"Publius is completing SOC 2 now. The report is expected by the end of January 2027. Until then, firms can review the protections on this page and send a security questionnaire to {MAIL}."),
-                ("Is my case data used to train AI models?",
-                 "No. Publius never uses your case data to train models."),
-                ("Where do the AI models run?",
-                 "On Publius’s own infrastructure in AWS. Case data is not sent to third-party AI model APIs to generate answers."),
+                ("Is Publius SOC 2 certified?", "No. SOC 2 is in progress. We will update this page when that changes."),
+                ("Is case data sent to outside AI providers?", "Only when your firm asks for it, for example by connecting its own AI assistant."),
+                ("Is case data used to train AI models?", "No. Publius does not use it for training. If you connect your own AI assistant, that provider’s terms apply."),
                 ("Who can see my data?",
                  "Each client workspace is isolated. Outside your workspace, data is available only to the service providers needed to operate the platform, under confidentiality and security obligations, and they may not use it for their own purposes."),
                 ("How long do you keep my data?",
                  "For as long as your workspace is active. When a pilot or agreement ends, you have 30 days to export your data. After that it is deleted from active systems, and encrypted backup copies expire within 90 days, unless the law requires us to keep something longer."),
                 ("Can I delete my data sooner?",
                  f"Yes. Email {MAIL} to request deletion at any time. Deleted data is removed from active systems within 30 days and from backups within 90 days. See also our {LINK('/legal-terms/', 'Legal Terms')}."),
-                ("Can you answer our firm’s security questionnaire?",
-                 f"Send it to {MAIL}. We will answer your firm’s questions directly and walk through the protections on this page."),
+                ("Can you answer our security questionnaire?",
+                 f"Yes. Send it to {MAIL}. Attorneys remain responsible for their own confidentiality obligations, so we would rather answer your specific questions directly."),
             ]),
-            related("Related", [("Our Process", "/process/"), ("Pricing", "/pricing/"), ("Case Chronology", "/features/case-chronology/"), ("Legal Terms", "/legal-terms/")]),
+            related("Related", [("Hosting", "/hosting/"), ("How It Works", "/process/"), ("Pricing", "/pricing/"), ("Legal Terms", "/legal-terms/")]),
             cta("Have a security questionnaire?", "Send it to info@publius.law, or get in touch and we will set up a call.", "Contact Us", "/contact/"),
         ],
     ),
+    # Pricing is maintained by hand so it can keep the Get Started plan-card design.
     "pricing/index.html": dict(
-        title="Pricing — Pilot-Based Access | Publius",
-        desc="Publius Solo, Premium, and Growth plans are listed on Get Started. Holiday promotion: $0 for the next 30 days. Pilots start with one matter.",
+        skip=True,
+        title="Publius Pricing | Plans for Solo and Small Law Firms",
+        desc="Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm.",
         sections=[
             hero(None, "Pricing", "Plans, pilots, and the holiday offer.",
                  f"Solo, Premium, and Growth plans are listed on {LINK('/get-started/', 'Get Started')}. "
@@ -179,33 +175,25 @@ PAGES = {
         ],
     ),
     "features/case-chronology/index.html": dict(
-        title="AI Case Chronology Software for Small Law Firms | Publius",
-        desc="AI case chronology software for solo and small litigation firms. Every timeline entry links to the document, email, transcript or exhibit it came from.",
+        title="Case Chronology Software with Cited Sources | Publius",
+        desc="Build a case chronology from emails, transcripts, scans and exhibits. Each event in Publius carries its exact quote and page, so you can check it fast.",
         sections=[
-            hero(("/process/", "Our Process"), "AI case chronology software", "A chronology built from the record.",
-                 "Publius surfaces the people, dates, and events across a matter’s documents, emails, transcripts, and exhibits, "
-                 "and organizes them into a structured timeline. Every entry links to the document and passage it came from, so attorneys spend their time checking the chronology, not assembling it by hand."),
+            hero(("/process/", "How It Works"), "Case chronology", "A case chronology you can check.",
+                 "The timeline is where a pile of files starts to become a case. Publius finds the events in the record, puts them in order and ties each one to its exact quote and page."),
             cards("How it works", [
-                ("Connect the record", "Upload the matter’s documents, emails, transcripts, and exhibits. Publius connects people, events, and dates across them into one matter view."),
-                ("Every entry cites its source", "Each timeline entry links to the document and passage it came from, and so does every answer when you ask about an event or a witness in plain language. Verify before you rely on it."),
-                ("Carry it into preparation", "Reuse the connected case context for research, deposition preparation, motion work, and trial preparation, alongside review-ready document sets and exhibit lists."),
+                ("Bring in the record", "Upload emails, transcripts, scans and exhibits, or connect the tools where they are stored."),
+                ("See each event once", "When several documents describe the same event, Publius merges them into one entry."),
+                ("Open the source", "Go from the timeline to the page that supports it. Check the original before you rely on it."),
             ]),
-            listing("Attorney review", "Built for verification.", [
-                "Publius organizes the record; the attorney decides what it means",
-                "Every timeline entry and every answer cites the underlying document and passage",
-                "Outputs support your workflow and should be independently reviewed before you rely on them",
+            listing("Attorney review", "The attorney decides what matters.", [
+                "Publius organizes the events. You decide which ones are reliable, relevant and important to your theory of the case.",
             ]),
             faq([
-                ("What goes into a chronology?",
-                 "The materials in the matter workspace: documents, emails, transcripts, and exhibits you upload. Publius surfaces the people, dates, and events across them."),
-                ("How do I check where a timeline entry came from?",
-                 "Follow its source link. Every entry links to the document and passage it came from, so you can read the original in context."),
-                ("Does it replace attorney judgment?",
-                 f"No. Publius is a technology provider, not a law firm, and its outputs should be independently reviewed. See our {LINK('/legal-terms/', 'Legal Terms')}."),
-                ("What kinds of matters is this for?",
-                 f"Document-heavy litigation, civil and criminal, where the facts are spread across many files. See {LINK('/practice/litigation/', 'Litigation')} and {LINK('/practice/criminal-defense/', 'Criminal Defense')}."),
+                ("What goes into a chronology?", "The people, dates and events found in the files you add to the matter."),
+                ("Can it miss something?", "Yes. Unclear scans, handwriting and vague dates are harder to read. Review the timeline against the key documents."),
+                ("Is it included in every plan?", f"Yes. {LINK('/pricing/', 'See plans')}."),
             ]),
-            related("Related", [("Our Process", "/process/"), ("Litigation", "/practice/litigation/"), ("Criminal Defense", "/practice/criminal-defense/"), ("Security", "/security/"), ("Pricing", "/pricing/")]),
+            related("Related", [("How It Works", "/process/"), ("Litigation", "/practice/litigation/"), ("Criminal Defense", "/practice/criminal-defense/"), ("Security", "/security/"), ("Pricing", "/pricing/")]),
             cta("See a chronology from your own matter.", "Bring one case. We start every pilot with one real question.", "Request a Pilot", "/demo/"),
         ],
     ),
@@ -216,8 +204,8 @@ PAGES = {
         sections=[
             hero(None, "404", "This page doesn’t exist.",
                  "The link may be out of date. Publius is case intelligence for solo attorneys and small litigation firms — start from one of the pages below."),
-            related("Where to go", [("Home", "/"), ("Our Process", "/process/"), ("Case Chronology", "/features/case-chronology/"),
-                                    ("Practice Areas", "/practice/"), ("Security", "/security/"), ("Pricing", "/pricing/"),
+            related("Where to go", [("Home", "/"), ("How It Works", "/process/"), ("Case Chronology", "/features/case-chronology/"),
+                                    ("Practice Areas", "/practice/"), ("Hosting", "/hosting/"), ("Security", "/security/"), ("Pricing", "/pricing/"),
                                     ("About", "/about/"), ("Contact", "/contact/")]),
         ],
     ),
@@ -227,6 +215,9 @@ PAGES = {
 def main():
     head, header, footer = shell()
     for rel, p in PAGES.items():
+        if p.get("skip"):
+            print("skipped", rel)
+            continue
         h = head.replace("@@TITLE@@", E(p["title"])).replace("@@DESC@@", E(p["desc"], quote=True))
         if p.get("noindex"):
             h = h.rstrip("\n") + '\n<meta name="robots" content="noindex"/>\n'

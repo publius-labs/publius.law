@@ -42,33 +42,39 @@ SAME_AS = ["https://www.linkedin.com/company/publiuslegal/", "https://x.com/Publ
 
 # (file, url path, new <title> or None to keep, schema.org page type, breadcrumb trail)
 PAGES = [
-    ("index.html", "/", "Publius: End-to-end Litigation platform for Solo and Small Firms", "WebPage", []),
-    ("about/index.html", "/about/", "About Publius Legal Inc. | AI Litigation Software Company", "AboutPage", [("About", "/about/")]),
-    ("process/index.html", "/process/", "How Publius Works — From Case Files to Source-Linked Answers", "WebPage", [("Our Process", "/process/")]),
-    ("practice/index.html", "/practice/", "AI Case Software by Legal Practice Area | Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
-    ("practice/litigation/index.html", "/practice/litigation/", "AI Software for Civil Litigation Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
-    ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "AI Case Software for Criminal Defense Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
-    ("practice/immigration-law/index.html", "/practice/immigration-law/", "AI Case Software for Immigration Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Immigration Law", "/practice/immigration-law/")]),
-    ("practice/family-law/index.html", "/practice/family-law/", "AI Case Software for Family Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Family Law", "/practice/family-law/")]),
-    ("practice/estate-planning/index.html", "/practice/estate-planning/", "AI Software for Estate and Probate Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Estate Planning", "/practice/estate-planning/")]),
-    ("practice/employment-law/index.html", "/practice/employment-law/", "AI Case Software for Employment Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Employment Law", "/practice/employment-law/")]),
-    ("practice/bankruptcy/index.html", "/practice/bankruptcy/", "AI Case Software for Bankruptcy Lawyers | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Bankruptcy", "/practice/bankruptcy/")]),
-    ("news/index.html", "/news/", "News — Funding, Pilots and Milestones | Publius", "CollectionPage", [("News", "/news/")]),
-    ("contact/index.html", "/contact/", "Contact Publius — Questions, Pilots and Press", "ContactPage", [("Contact", "/contact/")]),
-    ("demo/index.html", "/demo/", "Request a Pilot — Bring One Matter | Publius", "WebPage", [("Request a Pilot", "/demo/")]),
-    ("features/case-chronology/index.html", "/features/case-chronology/", "AI Case Chronology Software for Small Law Firms | Publius", "WebPage", [("Case Chronology", "/features/case-chronology/")]),
-    ("features/deposition-preparation/index.html", "/features/deposition-preparation/", "AI Deposition Preparation Software | Publius", "WebPage", [("Deposition Preparation", "/features/deposition-preparation/")]),
-    ("features/privilege-review/index.html", "/features/privilege-review/", "AI Privilege Review Software for Litigation | Publius", "WebPage", [("Privilege Review", "/features/privilege-review/")]),
-    ("features/criminal-discovery/index.html", "/features/criminal-discovery/", "AI Criminal Discovery Review Software | Publius", "WebPage", [("Criminal Discovery", "/features/criminal-discovery/")]),
-    ("features/exhibit-lists/index.html", "/features/exhibit-lists/", "Exhibit Lists and Witness Preparation | Publius", "WebPage", [("Exhibit Lists", "/features/exhibit-lists/")]),
-    ("security/index.html", "/security/", None, "WebPage", [("Security", "/security/")]),
-    ("pricing/index.html", "/pricing/", None, "WebPage", [("Pricing", "/pricing/")]),
-    ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
+    ("index.html", "/", "Publius | Case Intelligence for Small Litigation Firms", "WebPage", []),
+    ("about/index.html", "/about/", "About Publius | Case Intelligence for Small Firms", "AboutPage", [("About", "/about/")]),
+    ("process/index.html", "/process/", "How Publius Works | From Case Files to Court-Ready Work", "WebPage", [("How It Works", "/process/")]),
+    ("practice/index.html", "/practice/", "Practice Areas | Case Intelligence by Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
+    ("practice/litigation/index.html", "/practice/litigation/", "Litigation Software for Small Law Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
+    ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "Criminal Defense Case Software for Discovery | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
+    ("practice/immigration-law/index.html", "/practice/immigration-law/", "Immigration Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Immigration Law", "/practice/immigration-law/")]),
+    ("practice/family-law/index.html", "/practice/family-law/", "Family Law Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Family Law", "/practice/family-law/")]),
+    ("practice/estate-planning/index.html", "/practice/estate-planning/", "Probate and Estate Case Software | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Estate Planning", "/practice/estate-planning/")]),
+    ("practice/employment-law/index.html", "/practice/employment-law/", "Employment Law Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Employment Law", "/practice/employment-law/")]),
+    ("practice/bankruptcy/index.html", "/practice/bankruptcy/", "Bankruptcy Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Bankruptcy", "/practice/bankruptcy/")]),
+    ("news/index.html", "/news/", "Publius News | Product, Funding and Milestones", "CollectionPage", [("News", "/news/")]),
+    ("contact/index.html", "/contact/", "Contact Publius | Questions, Hosting and Support", "ContactPage", [("Contact", "/contact/")]),
+    ("demo/index.html", "/demo/", "Request a Publius Pilot | Bring One Matter", "WebPage", [("Request a Pilot", "/demo/")]),
+    ("features/case-chronology/index.html", "/features/case-chronology/", "Case Chronology Software with Cited Sources | Publius", "WebPage", [("Case Chronology", "/features/case-chronology/")]),
+    ("hosting/index.html", "/hosting/", "Hosting Options for Law Firms | Cloud, Private, On-Premise", "WebPage", [("Hosting", "/hosting/")]),
+    ("security/index.html", "/security/", "Security and Data Handling for Law Firms | Publius", "WebPage", [("Security", "/security/")]),
+    ("pricing/index.html", "/pricing/", "Publius Pricing | Plans for Solo and Small Law Firms", "WebPage", [("Pricing", "/pricing/")]),
+    ("get-started/index.html", "/get-started/", "Get Started with Publius | Choose Your Plan", "WebPage", [("Get Started", "/get-started/")]),
     ("legal-terms/index.html", "/legal-terms/", None, "WebPage", [("Legal Terms", "/legal-terms/")]),
     ("terms-of-service/index.html", "/terms-of-service/", None, "WebPage", [("Terms of Service", "/terms-of-service/")]),
 ]
 # Pages whose og:title / og:description were stale or marketing-heavy: rebuild from <title>/description.
-REBUILD_OG = {"legal-terms/index.html", "terms-of-service/index.html"}
+REBUILD_OG = {
+    "legal-terms/index.html", "terms-of-service/index.html", "index.html", "about/index.html",
+    "process/index.html", "practice/index.html", "practice/litigation/index.html",
+    "practice/criminal-defense/index.html", "practice/immigration-law/index.html",
+    "practice/family-law/index.html", "practice/estate-planning/index.html",
+    "practice/employment-law/index.html", "practice/bankruptcy/index.html",
+    "news/index.html", "contact/index.html", "demo/index.html",
+    "features/case-chronology/index.html", "hosting/index.html", "security/index.html",
+    "pricing/index.html", "get-started/index.html",
+}
 # Internal calculators stay out of search indexes. Investor and competition pages were removed from the public site.
 NOINDEX = ["ROI.html", "calculator.html"]
 # Not in the sitemap: noindex pages plus the unlinked calculators.
@@ -219,14 +225,15 @@ def home_graph(title, desc, body):
         "offers": {
             "@type": "Offer",
             "url": f"{BASE}/get-started/",
-            "description": "Solo, Premium, and Growth plans are listed on Get Started. During the holiday promotion the plans are $0 for the next 30 days.",
+            "description": "Solo and Growth plans are listed on Get Started. New customers who sign up by January 15, 2027 get the first 30 days at $0.",
         },
         "featureList": [
             "Build a structured case chronology in which every entry links to its source document and passage",
             "Ask questions across the matter and trace answers to the underlying document and passage",
             "Connect documents, emails, transcripts, people, events, and dates into one matter view",
-            "Generate timelines, exhibit lists, and witness preparation materials",
-            "Reuse connected case context for research, deposition, motion, and trial preparation",
+            "Build a cited timeline from the case record",
+            "Research case law and draft from templates beside the record",
+            "Track playbook tasks and deadlines",
         ],
     }
     page = {"@type": "WebPage", "@id": f"{BASE}/#webpage", "url": f"{BASE}/", "name": html.unescape(title),
