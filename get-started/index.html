@@ -150,6 +150,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <div class="gs-form-card">
 <h2 class="font-serif gs-title">Apply for your account</h2>
 <div class="gs-fields">
+<div class="gs-problem" data-publius-problem role="alert" hidden>
+<p data-publius-problem-text>We can’t take applications here right now. Please try again later.</p>
+<p>Need help? Call <a class="text-foreground underline underline-offset-2" href="tel:+18337825487">1-833-PUBLIUS (782-5487)</a> or email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
+</div>
+<noscript><div class="gs-problem"><p>This form needs JavaScript. Turn it on, or call 1-833-PUBLIUS (782-5487) or email info@publius.law.</p></div></noscript>
 <p class="gs-chosen">Plan: <strong><span data-chosen-plan>Premium</span>, <span data-chosen-billing>annual</span></strong> <a class="text-foreground underline underline-offset-2" href="#plans">Compare or change</a></p>
 <div class="grid md:grid-cols-2 gap-6">
 <div>
@@ -172,7 +177,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <div class="grid md:grid-cols-2 gap-6">
 <div>
 <label class="eyebrow text-muted-foreground" for="barState">License state <span class="gs-optional">(optional)</span></label>
-<select class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="barState" name="state" aria-describedby="license-note"></select>
+<select class="mt-2 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] focus:outline-none focus:border-foreground" id="barState" name="state" aria-describedby="license-note"><option value="">Choose a state</option></select>
 <p class="gs-error" data-publius-error-for="state" hidden></p>
 </div>
 <div>
@@ -195,12 +200,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </label>
 <p class="gs-error" data-publius-error-for="terms" hidden></p>
 </div>
-<div class="gs-problem" data-publius-problem role="alert" hidden>
-<p data-publius-problem-text>The form didn’t load. Refresh the page and try again.</p>
-<p>Need help? Call <a class="text-foreground underline underline-offset-2" href="tel:+18337825487">1-833-PUBLIUS (782-5487)</a> or email <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p>
-</div>
-<noscript><div class="gs-problem"><p>This form needs JavaScript. Turn it on, or call 1-833-PUBLIUS (782-5487) or email info@publius.law.</p></div></noscript>
-<div class="pt-2">
+<div class="pt-2" id="send">
 <button class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#0A0A0A] text-[#FAFAF5] hover:opacity-85" type="submit" disabled><span>Send application</span><span aria-hidden="true" class="ml-1">→</span></button>
 </div>
 <p class="text-xs text-muted-foreground leading-relaxed max-w-md">Fields marked with an asterisk are required. We review your application, then email you our answer.</p>
@@ -427,7 +427,10 @@ window.addEventListener("pageshow", syncPlan);
 // One check only this page can make: the agreement. It waits until the other fields are filled, so an empty form shows all its errors
 // at once. On window, so this runs before the script that sends the form.
 window.addEventListener("submit", function(e){
- if(e.target!==form||terms.checked) return;
+ if(e.target!==form) return;
+ // Before a try this block is at the top, so nobody fills in a form that can't be sent. After a try it belongs at the button.
+ document.getElementById("send").before(document.querySelector("[data-publius-problem]"));
+ if(terms.checked) return;
  if(!Array.prototype.every.call(form.elements, function(el){return el===terms||el.checkValidity();})) return;
  e.preventDefault();
  e.stopImmediatePropagation();
