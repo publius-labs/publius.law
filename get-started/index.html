@@ -52,13 +52,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-plan-rec:hover{border-color:#c9a45c}
 .gs-plan-rec:has(input:checked){box-shadow:inset 0 0 0 2px #c9a45c}
 .gs-plan-rec:has(input:focus-visible){outline-color:#c9a45c}
-.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec .gs-plan-units p,.gs-plan-rec li{color:#b3ac9f}
+.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec .gs-plan-units p,.gs-plan-rec .gs-plan-billed,.gs-plan-rec li{color:#b3ac9f}
 .gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before,.gs-plan-rec .gs-plan-units strong{color:#c9a45c}
 .gs-plan-rec .gs-plan-includes,.gs-plan-rec li.gs-plan-cap{color:#f4f1ea}
 .gs-plan-rec .gs-plan-includes,.gs-plan-rec .gs-plan-units{border-top-color:#3d3527}
 .gs-plan-rec .gs-plan-mark,.gs-plan-rec:has(input:checked) .gs-plan-mark{color:#f4f1ea}
 .gs-plan-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:#c9a45c;color:#14110b;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .gs-plan-lead{margin:0 0 22px;max-width:40rem;font-size:15px;line-height:1.55;color:#5c574d}
+.gs-billing{display:inline-flex;box-sizing:border-box;margin:0 0 20px;padding:4px;border:1px solid #dcd6ca;border-radius:4px;background:#fff}
+.gs-billing label{position:relative;display:flex;align-items:center;justify-content:center;min-width:128px;min-height:44px;padding:0 20px;box-sizing:border-box;border-radius:2px;font-size:14px;font-weight:600;color:#5c574d;cursor:pointer}
+.gs-billing input{position:absolute;opacity:0;pointer-events:none}
+.gs-billing label:hover{color:#1a1408}
+.gs-billing label:has(input:checked){background:#14110b;color:#f4f1ea}
+.gs-billing label:has(input:focus-visible){outline:2px solid #1a1408;outline-offset:3px}
+.gs-plan-billed{margin:6px 0 12px;font-size:13px;line-height:1.45;color:#5c574d}
 .gs-footnote{margin:16px 0 0;font-size:13px;line-height:1.55;color:#5c574d}
 .gs-apply{padding:48px 0 112px}
 .gs-title{margin:0;font-size:clamp(30px,3.2vw,40px);letter-spacing:-0.025em;line-height:1.05}
@@ -90,7 +97,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-copy{margin-top:16px;padding:10px 16px;border:1px solid currentColor;border-radius:2px;background:transparent;font:inherit;font-size:13px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.gs-snow{display:none}}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
-@media (max-width:767px){.gs-hero,.gs-hero-copy{min-height:56vh}.gs-hero img{object-position:82% 22%}.gs-hero-copy{padding:32px 24px 36px}.gs-cta{align-self:stretch}.gs-apply{padding:32px 0 80px}.gs-form-card{padding:24px 18px 28px}}
+@media (max-width:767px){.gs-hero,.gs-hero-copy{min-height:56vh}.gs-hero img{object-position:82% 22%}.gs-hero-copy{padding:32px 24px 36px}.gs-cta{align-self:stretch}.gs-billing{display:flex}.gs-billing label{flex:1;min-width:0}.gs-apply{padding:32px 0 80px}.gs-form-card{padding:24px 18px 28px}}
 </style>
 <!-- seo:begin -->
 <link rel="canonical" href="https://publius.law/get-started/"/>
@@ -143,7 +150,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <div class="gs-form-card">
 <h2 class="font-serif gs-title">Apply for your account</h2>
 <div class="gs-fields">
-<p class="gs-chosen">Plan: <strong data-chosen-plan>Premium</strong> <a class="text-foreground underline underline-offset-2" href="#plans">Compare or change</a></p>
+<p class="gs-chosen">Plan: <strong><span data-chosen-plan>Premium</span>, <span data-chosen-billing>annual</span></strong> <a class="text-foreground underline underline-offset-2" href="#plans">Compare or change</a></p>
 <div class="grid md:grid-cols-2 gap-6">
 <div>
 <label class="eyebrow text-muted-foreground" for="firstName">First name *</label>
@@ -224,12 +231,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <h2 class="font-serif gs-title" style="margin-bottom:12px">Choose your plan</h2>
 <p class="gs-plan-lead">Premium adds capacity and lowers the price per case and per document.</p>
 </div>
+<div class="gs-billing" role="radiogroup" aria-label="Billing">
+<label><input type="radio" name="billing" data-question="billing" value="Annual" required checked/>Annual</label>
+<label><input type="radio" name="billing" data-question="billing" value="Monthly" required/>Monthly</label>
+</div>
+<p class="gs-error" data-publius-error-for="billing" hidden></p>
 <div class="gs-plans" role="radiogroup" aria-label="Plan">
 <label class="gs-plan">
 <input type="radio" name="plan" data-question="plan" value="Solo" required/>
 <div class="gs-plan-top"><p class="gs-plan-name">Solo</p><span class="gs-plan-mark">Select</span></div>
 <p class="gs-plan-audience">For one attorney with a steady caseload</p>
-<p class="gs-plan-was">$250 / month</p>
+<p class="gs-plan-was"><span data-annual="$249" data-monthly="$299">$249</span> / month</p>
+<p class="gs-plan-billed"><span data-annual="Billed annually, $2,988 a year" data-monthly="Billed monthly">Billed annually, $2,988 a year</span></p>
 <p class="gs-plan-price">$0 <span>/ month</span></p>
 <p class="gs-plan-promo">$0 for the next 30 days</p>
 <p class="gs-plan-seats">One attorney</p>
@@ -242,13 +255,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <li>Timeline, facts and claims</li>
 <li>Drafting from templates</li>
 </ul>
-<div class="gs-plan-units"><p><strong>$25</strong>per case</p><p><strong>$8.33</strong>per document</p></div>
+<div class="gs-plan-units"><p><strong><span data-annual="$24.90" data-monthly="$29.90">$24.90</span></strong>per case</p><p><strong><span data-annual="$8.30" data-monthly="$9.97">$8.30</span></strong>per document</p></div>
 </label>
 <label class="gs-plan gs-plan-rec">
 <input type="radio" name="plan" data-question="plan" value="Premium" required checked/>
 <div class="gs-plan-top"><p class="gs-plan-name">Premium</p><span class="gs-plan-badge">Recommended</span></div>
 <p class="gs-plan-audience">For one attorney with a heavy caseload</p>
-<p class="gs-plan-was">$400 / month</p>
+<p class="gs-plan-was"><span data-annual="$349" data-monthly="$399">$349</span> / month</p>
+<p class="gs-plan-billed"><span data-annual="Billed annually, $4,188 a year" data-monthly="Billed monthly">Billed annually, $4,188 a year</span></p>
 <p class="gs-plan-price">$0 <span>/ month</span></p>
 <p class="gs-plan-promo">$0 for the next 30 days</p>
 <p class="gs-plan-seats">One attorney</p>
@@ -261,7 +275,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <li>Clio, Google and Outlook</li>
 <li>Playbook tasks and deadlines</li>
 </ul>
-<div class="gs-plan-units"><p><strong>$16</strong>per case</p><p><strong>$6.67</strong>per document</p></div>
+<div class="gs-plan-units"><p><strong><span data-annual="$13.96" data-monthly="$15.96">$13.96</span></strong>per case</p><p><strong><span data-annual="$5.82" data-monthly="$6.65">$5.82</span></strong>per document</p></div>
 <p class="gs-plan-mark" style="margin:14px 0 0">Selected</p>
 </label>
 </div>
@@ -287,7 +301,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 </div>
 <div class="md:col-span-8">
 <div class="border-t border-[var(--hairline)]">
-<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which fields are required?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">First name, last name, email address, a plan, and agreement to the terms are required. The license state, bar number, and promo code are optional.</p></div>
+<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Which fields are required?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">First name, last name, email address, a plan, annual or monthly billing, and agreement to the terms are required. The license state, bar number, and promo code are optional.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What is the holiday promotion?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Who is Publius for?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Solo practitioners and small litigation firms handling document-heavy matters.</p></div>
 <div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens after I submit?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">We review your application, then email you our answer. If you’re approved, the email has a personal link to create your account. You also get a page that shows where your application stands.</p></div>
@@ -371,10 +385,12 @@ var form=document.getElementById("signup-form");
 // The ids of these questions in the application form in Publius: Admin > Applications > Forms > Links > Link details > Copy all ids.
 // A question without its id is not sent. The form there needs these questions, with these words:
 //  plan: one choice, required (Solo, Premium)
+//  billing: one choice, required (Annual, Monthly)
 //  promoCode: short text, not required
 //  terms: yes or no, required
 var QUESTION_IDS={
  plan:"f1547121-6979-4e0c-b254-81a1f1c91d8f",
+ billing:"",
  promoCode:"890c5699-83b1-4354-9f2f-4f8888e6a2a9",
  terms:"adeeba1a-e0f8-4596-beca-aacd19eabf8b"
 };
@@ -385,6 +401,7 @@ Object.keys(QUESTION_IDS).forEach(function(key){
  form.querySelectorAll('[data-publius-error-for="'+key+'"]').forEach(function(slot){slot.dataset.publiusErrorFor=id;});
 });
 var plans=form.querySelectorAll('[data-question="plan"]');
+var billings=form.querySelectorAll('[data-question="billing"]');
 var terms=document.getElementById("terms");
 function syncPlan(){
  var plan="";
@@ -394,8 +411,16 @@ function syncPlan(){
   if(mark) mark.textContent=input.checked?"Selected":"Select";
  });
  form.querySelectorAll("[data-chosen-plan]").forEach(function(name){name.textContent=plan;});
+ billings.forEach(function(input){
+  if(!input.checked) return;
+  var billing=input.value.toLowerCase();
+  form.querySelector("[data-chosen-billing]").textContent=billing;
+  // Every price on the cards is written for both billings: data-annual and data-monthly.
+  form.querySelectorAll("[data-"+billing+"]").forEach(function(price){price.textContent=price.getAttribute("data-"+billing);});
+ });
 }
 plans.forEach(function(input){input.addEventListener("change", syncPlan);});
+billings.forEach(function(input){input.addEventListener("change", syncPlan);});
 syncPlan();
 // The browser can put a visitor's choices back after this script has run.
 window.addEventListener("pageshow", syncPlan);
