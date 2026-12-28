@@ -12,7 +12,7 @@
 - Intake: firms can upload emails, photos, archives and scans, and connect Clio, Google and Outlook.
 - Compliance: Publius is not yet SOC 2 certified or attested. The Type I audit is planned for Q1 2027. Publius completed the Google CASA security assessment in December 2026.
 - Company: Publius Legal Inc. (Delaware C-corp), founded February 27, 2026. Founder and CEO: Edward Kabatsky. Jason Tate is Head of Growth.
-- Pricing: Solo is $250 a month billed annually ($3,000 a year) for one attorney, or $299 month to month. Growth is $299 per attorney a month billed annually ($3,588 a year) for two or more attorneys, with one staff login for each attorney, or $359 per attorney month to month. New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included. Prices are subject to change. Plans are listed at https://publius.law/pricing/ and https://publius.law/get-started/.
+- Pricing: Solo is $249 a month billed annually ($2,988 a year), or $299 month to month. Premium is $349 a month billed annually ($4,188 a year), or $399 month to month. Both are for one attorney; larger firms contact Publius. New customers who sign up by January 15, 2027 get the first 30 days at $0. You add a card when you create your account. Cancel before the 30 days end and you pay nothing. After that you pay the regular price of your plan. Data export is not included. Prices are subject to change. Plans are listed at https://publius.law/pricing/ and https://publius.law/get-started/.
 
 ## Core pages
 
@@ -20,7 +20,7 @@
 - [How It Works](https://publius.law/process/): How a case moves through Publius, from files to a playbook.
 - [Hosting](https://publius.law/hosting/): In-Cloud, Private Cloud and On-Premise options.
 - [Security](https://publius.law/security/): Encryption, isolated workspaces, AI processing, hosting, retention and deletion. SOC 2 Type I audit planned for Q1 2027.
-- [Pricing](https://publius.law/pricing/): Solo and Growth plans, add-on capacity, Private Cloud and On-Premise.
+- [Pricing](https://publius.law/pricing/): Solo and Premium plans, add-on capacity, Private Cloud and On-Premise.
 - [Get Started](https://publius.law/get-started/): Application form for name, email, Solo or Premium, annual or monthly billing, and an optional promo code. Holiday promotion: $0 for the next 30 days.
 - [About Publius](https://publius.law/about/): Mission, team, and why the product was built for small firms.
 - [Practice Areas](https://publius.law/practice/): Practice areas supported by Publius.

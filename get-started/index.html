@@ -519,24 +519,5 @@ window.addEventListener("load", function(){
 });
 })();
 </script>
-<script>
-(function(){
- var CLOSED="Publius isn’t taking applications right now.";
- function hideClosed(){
-  var box=document.querySelector("[data-publius-problem]");
-  var text=document.querySelector("[data-publius-problem-text]");
-  if(!box||!text) return;
-  if((text.textContent||"").trim()===CLOSED){
-   box.hidden=true;
-   box.style.display="none";
-  }
- }
- var text=document.querySelector("[data-publius-problem-text]");
- var box=document.querySelector("[data-publius-problem]");
- if(text) new MutationObserver(hideClosed).observe(text,{childList:true,characterData:true,subtree:true});
- if(box) new MutationObserver(hideClosed).observe(box,{attributes:true,attributeFilter:["hidden","style"]});
- hideClosed();
-})();
-</script>
 <script src="https://app.publius.law/get-started.mjs" defer onerror="document.querySelector('[data-publius-problem]').hidden = false"></script>
 </body></html>
