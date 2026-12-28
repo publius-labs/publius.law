@@ -136,14 +136,19 @@ PAGES = {
         title="Publius Pricing | Plans for Solo and Small Law Firms",
         desc="Publius Solo is $250 a month billed annually. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise.",
         sections=[
-            hero(None, "Pricing", "Plans, pilots, and the holiday offer.",
-                 f"Solo, Premium, and Growth plans are listed on {LINK('/get-started/', 'Get Started')}. "
-                 "During the holiday promotion, the regular monthly price is crossed out and the plan is $0 for the next 30 days. "
-                 "Firms that want to start with one matter can still request a pilot."),
+            hero(None, "Pricing", "The full case workflow at a published price.",
+                 "Solo is for one attorney. Growth is for two or more attorneys, with one staff login for each attorney. "
+                 "Annual billing is the published price. "
+                 f"Plans are listed on {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
             cards("Published plans", [
-                ("Solo", "For one attorney with a steady caseload. Regular price $250 / month. Holiday promotion: $0 / month for the next 30 days."),
-                ("Premium", "For one attorney with a heavy caseload. Regular price $400 / month. Holiday promotion: $0 / month for the next 30 days."),
-                ("Growth", "For firms with two or more attorneys. Regular price $600 / attorney / month. Holiday promotion: $0 / attorney / month for the next 30 days."),
+                ("Solo", "For one attorney. Billed annually: $250 a month, $3,000 a year. Month to month: $299."),
+                ("Growth", "For firms with two or more attorneys, with one staff login for each attorney. Billed annually: $299 per attorney a month, $3,588 a year. Month to month: $359 per attorney. 2 attorneys: $7,176 a year. 3 attorneys: $10,764 a year."),
+            ]),
+            cards("Add capacity", [
+                ("10 documents", "Any plan can add 10 documents for $75 a month. A document is a new draft, memo, letter or review; revisions do not count."),
+                ("10 open cases", "Any plan can add 10 open cases for $150 a month."),
+                ("Private Cloud", "A dedicated environment for your firm, managed by Publius. $1,500 per month per firm, plus $600 per attorney. Five attorneys: $4,500. Private Cloud is not offered with annual billing."),
+                ("On-Premise", "Publius on your firm’s own servers. Custom priced. First installation planned for Q2 2027."),
             ]),
             cards("How a pilot works", [
                 ("1. Request a pilot", f"Tell us about your firm and the kind of matter you want to bring. {LINK('/demo/', 'Request a pilot')} or email {MAIL}."),
@@ -160,9 +165,9 @@ PAGES = {
                 ("Is the pilot paid?",
                  f"Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email {MAIL}."),
                 ("Where are the plan prices?",
-                 f"Solo is $250 a month, Premium is $400 a month, and Growth is $600 per attorney per month. During the holiday promotion those plans are $0 for the next 30 days. See {LINK('/get-started/', 'Get Started')}."),
-                ("What is the holiday promotion?",
-                 "Holiday promotion: the regular monthly price is crossed out, and the plan is $0 for the next 30 days."),
+                 f"Solo is $250 a month billed annually, or $299 month to month. Growth is $299 per attorney a month billed annually, or $359 per attorney month to month. See {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
+                ("What is the holiday offer?",
+                 "New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included."),
                 ("Who are pilots for?",
                  "Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."),
                 ("How long does it take to get started?",
