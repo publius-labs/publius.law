@@ -134,15 +134,15 @@ PAGES = {
     "pricing/index.html": dict(
         skip=True,
         title="Publius Pricing | Plans for Solo and Small Law Firms",
-        desc="Publius Solo is $250 a month billed annually. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise.",
+        desc="Publius Solo is $249 a month and Premium is $349 a month, billed annually. Compare plans, Private Cloud and On-Premise.",
         sections=[
             hero(None, "Pricing", "The full case workflow at a published price.",
-                 "Solo is for one attorney. Growth is for two or more attorneys, with one staff login for each attorney. "
+                 "Solo and Premium are both for one attorney. Firms with two or more attorneys contact us. "
                  "Annual billing is the published price. "
                  f"Plans are listed on {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
             cards("Published plans", [
-                ("Solo", "For one attorney. Billed annually: $250 a month, $3,000 a year. Month to month: $299."),
-                ("Growth", "For firms with two or more attorneys, with one staff login for each attorney. Billed annually: $299 per attorney a month, $3,588 a year. Month to month: $359 per attorney. 2 attorneys: $7,176 a year. 3 attorneys: $10,764 a year."),
+                ("Solo", "For one attorney with a steady caseload. Billed annually: $249 a month, $2,988 a year. Month to month: $299."),
+                ("Premium", "For one attorney with a heavy caseload. Billed annually: $349 a month, $4,188 a year. Month to month: $399."),
             ]),
             cards("Add capacity", [
                 ("10 documents", "Any plan can add 10 documents for $75 a month. A document is a new draft, memo, letter or review; revisions do not count."),
@@ -165,9 +165,9 @@ PAGES = {
                 ("Is the pilot paid?",
                  f"Yes. Pilots are paid, and the price is agreed with your firm before the pilot starts. To ask about cost first, email {MAIL}."),
                 ("Where are the plan prices?",
-                 f"Solo is $250 a month billed annually, or $299 month to month. Growth is $299 per attorney a month billed annually, or $359 per attorney month to month. See {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
+                 f"Solo is $249 a month billed annually, or $299 month to month. Premium is $349 a month billed annually, or $399 month to month. See {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
                 ("What is the holiday offer?",
-                 "New customers who sign up by January 15, 2027 get the first 30 days at $0. There is no automatic charge. Data export is not included."),
+                 "New customers who sign up by January 15, 2027 get the first 30 days at $0. You add a card when you create your account. Cancel before the 30 days end and you pay nothing. After that you pay the regular price of your plan. Data export is not included."),
                 ("Who are pilots for?",
                  "Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."),
                 ("How long does it take to get started?",

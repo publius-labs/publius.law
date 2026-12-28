@@ -158,23 +158,18 @@
               <div>
                 <p class="eyebrow text-muted-foreground mb-4">Publius plan</p>
                 <div class="grid grid-cols-2 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
-                  <button type="button" class="tier-btn active p-5 text-center" data-tier="solo" data-price="250">
+                  <button type="button" class="tier-btn active p-5 text-center" data-tier="solo" data-price="249">
                     <span class="block text-[12px] uppercase tracking-[0.1em]">Solo</span>
-                    <span class="tier-price block font-serif text-2xl mt-1">$250</span>
+                    <span class="tier-price block font-serif text-2xl mt-1">$249</span>
                     <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
                   </button>
-                  <button type="button" class="tier-btn p-5 text-center" data-tier="growth" data-price="299">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Growth</span>
-                    <span class="tier-price block font-serif text-2xl mt-1">$299</span>
-                    <span class="block text-[12px] mt-1 opacity-70">per attorney a month, billed annually</span>
+                  <button type="button" class="tier-btn p-5 text-center" data-tier="premium" data-price="349">
+                    <span class="block text-[12px] uppercase tracking-[0.1em]">Premium</span>
+                    <span class="tier-price block font-serif text-2xl mt-1">$349</span>
+                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
                   </button>
                 </div>
-                <div id="attorney-count-wrap" class="mt-6 hidden">
-                  <label for="attorney-count" class="eyebrow text-muted-foreground">Number of attorneys</label>
-                  <input type="number" id="attorney-count" value="2" min="2" step="1"
-                    class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
-                </div>
-                <p class="mt-4 text-[13px] text-muted-foreground leading-relaxed">Solo is for one attorney. Growth is for two or more attorneys. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
+                <p class="mt-4 text-[13px] text-muted-foreground leading-relaxed">Both plans are for one attorney. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
               </div>
 
               <button type="button" id="reset-button"
@@ -211,7 +206,7 @@
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
                   <dt class="text-[14px] text-muted-foreground">Monthly Publius subscription</dt>
-                  <dd id="monthly-cost" class="font-serif text-xl">$250</dd>
+                  <dd id="monthly-cost" class="font-serif text-xl">$249</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-6">
                   <dt class="text-[14px] uppercase tracking-[0.1em] text-foreground">Return on investment</dt>
@@ -300,7 +295,7 @@
       var WORKING_DAYS_PER_MONTH = 22;
       var DOCUMENTS_PER_HOUR_VALUES = [1, 5, 10, 15, 20, 30, 50, 100];
       var selectedPlan = 'solo';
-      var selectedTierPrice = 250;
+      var selectedTierPrice = 249;
 
       var currencyFormatter = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 0 });
       var costPerDocFormatter = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -310,8 +305,6 @@
       var dailyHoursSlider = document.getElementById('daily-hours');
       var hourlyRateInput = document.getElementById('hourly-rate');
       var documentsPerHourSlider = document.getElementById('documents-per-hour');
-      var attorneyCountWrap = document.getElementById('attorney-count-wrap');
-      var attorneyCountInput = document.getElementById('attorney-count');
       var tierButtons = document.querySelectorAll('.tier-btn');
       var resetButton = document.getElementById('reset-button');
       var dailyHoursValue = document.getElementById('daily-hours-value');
@@ -325,12 +318,7 @@
       var roiEl = document.getElementById('roi');
 
       function monthlyCost() {
-        if (selectedPlan === 'growth') {
-          var attorneys = Math.max(2, parseInt(attorneyCountInput.value, 10) || 2);
-          attorneyCountInput.value = attorneys;
-          return 299 * attorneys;
-        }
-        return 250;
+        return selectedPlan === 'premium' ? 349 : 249;
       }
 
       function updateSliderDisplays() {
@@ -348,7 +336,6 @@
         var sliderIndex = parseInt(documentsPerHourSlider.value, 10);
         var documentsPerHour = DOCUMENTS_PER_HOUR_VALUES[sliderIndex];
         selectedTierPrice = monthlyCost();
-        attorneyCountWrap.classList.toggle('hidden', selectedPlan !== 'growth');
         var monthlyCostValue = selectedTierPrice;
         var revenueIncrease = billableStaff * dailyHours * hourlyRate * WORKING_DAYS_PER_MONTH;
         var adminHoursSaved = dailyHours * WORKING_DAYS_PER_MONTH;
@@ -373,8 +360,7 @@
         hourlyRateInput.value = 70;
         documentsPerHourSlider.value = 0;
         selectedPlan = 'solo';
-        selectedTierPrice = 250;
-        attorneyCountInput.value = 2;
+        selectedTierPrice = 249;
         tierButtons.forEach(function (btn) {
           btn.classList.toggle('active', btn.dataset.tier === 'solo');
         });
@@ -386,9 +372,6 @@
           tierButtons.forEach(function (btn) { btn.classList.remove('active'); });
           button.classList.add('active');
           selectedPlan = button.dataset.tier;
-          if (selectedPlan === 'growth' && (parseInt(attorneyCountInput.value, 10) || 0) < 2) {
-            attorneyCountInput.value = 2;
-          }
           calculateROI();
         });
       });
@@ -397,7 +380,6 @@
       dailyHoursSlider.addEventListener('input', calculateROI);
       hourlyRateInput.addEventListener('input', calculateROI);
       documentsPerHourSlider.addEventListener('input', calculateROI);
-      attorneyCountInput.addEventListener('input', calculateROI);
       resetButton.addEventListener('click', resetCalculator);
       resetCalculator();
     })();
