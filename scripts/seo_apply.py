@@ -57,7 +57,7 @@ SAME_AS = ["https://www.linkedin.com/company/publiuslegal/", "https://x.com/Publ
 PAGES = [
     ("index.html", "/", "Publius | Case Intelligence for Small Litigation Firms", "WebPage", []),
     ("about/index.html", "/about/", "About Publius | Case Intelligence for Small Firms", "AboutPage", [("About", "/about/")]),
-    ("process/index.html", "/process/", "How Publius Works | From Case Files to Court-Ready Work", "WebPage", [("How It Works", "/process/")]),
+    ("process/index.html", "/process/", "How Publius Works | From Case File to Checked Draft", "WebPage", [("How It Works", "/process/")]),
     ("practice/index.html", "/practice/", "Practice Areas | Case Intelligence by Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
     ("practice/litigation/index.html", "/practice/litigation/", "Litigation Software for Small Law Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
     ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "Criminal Defense Case Software for Discovery | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
@@ -69,7 +69,6 @@ PAGES = [
     ("news/index.html", "/news/", "Publius News | Product, Funding and Milestones", "CollectionPage", [("News", "/news/")]),
     ("contact/index.html", "/contact/", "Contact Publius | Questions, Hosting and Support", "ContactPage", [("Contact", "/contact/")]),
     ("demo/index.html", "/demo/", "Request a Publius Pilot | Bring One Matter", "WebPage", [("Request a Pilot", "/demo/")]),
-    ("features/case-chronology/index.html", "/features/case-chronology/", "Case Chronology Software with Cited Sources | Publius", "WebPage", [("Case Chronology", "/features/case-chronology/")]),
     ("hosting/index.html", "/hosting/", "Hosting Options for Law Firms | Cloud, Private, On-Premise", "WebPage", [("Hosting", "/hosting/")]),
     ("security/index.html", "/security/", "Security and Data Handling for Law Firms | Publius", "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", "Publius Pricing | Plans for Solo and Small Law Firms", "WebPage", [("Pricing", "/pricing/")]),
@@ -85,7 +84,7 @@ REBUILD_OG = {
     "practice/family-law/index.html", "practice/estate-planning/index.html",
     "practice/employment-law/index.html", "practice/bankruptcy/index.html",
     "news/index.html", "contact/index.html", "demo/index.html",
-    "features/case-chronology/index.html", "hosting/index.html", "security/index.html",
+    "hosting/index.html", "security/index.html",
     "pricing/index.html", "get-started/index.html",
 }
 # Internal calculators stay out of search indexes. Investor and competition pages were removed from the public site.

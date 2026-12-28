@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate the hand-written static pages that have no compiled source:
 
-    404.html, security/, pricing/, features/case-chronology/
+    404.html, security/, pricing/
 
 They reuse the shell (head assets, header, footer) of an existing compiled page so
 every Tailwind class they use already exists in the shipped stylesheet. Re-run after
@@ -147,7 +147,7 @@ PAGES = {
             cards("Add capacity", [
                 ("10 documents", "Any plan can add 10 documents for $75 a month. A document is a new draft, memo, letter or review; revisions do not count."),
                 ("10 open cases", "Any plan can add 10 open cases for $150 a month."),
-                ("Private Cloud", "A dedicated environment for your firm, managed by Publius. $1,500 per month per firm, plus $600 per attorney. Five attorneys: $4,500. Private Cloud is not offered with annual billing."),
+                ("Private Cloud", "A dedicated environment for your firm, managed by Publius. $1,500 per month per firm, plus $299 per attorney, with a three-attorney minimum. Smaller firms can choose it at the three-attorney price of $2,397. Five attorneys: $2,995. Private Cloud is not offered with annual billing."),
                 ("On-Premise", "Publius on your firm’s own servers. Custom priced. First installation planned for Q2 2027."),
             ]),
             cards("How a pilot works", [
@@ -175,31 +175,8 @@ PAGES = {
                 ("What happens to my data if I don’t continue?",
                  f"You have 30 days after the pilot ends to export it. After that it is deleted from active systems, and backup copies expire within 90 days. You can also ask for deletion sooner by emailing {MAIL}. See our {LINK('/security/', 'Security')} page."),
             ]),
-            related("Related", [("Security", "/security/"), ("Our Process", "/process/"), ("Case Chronology", "/features/case-chronology/"), ("Practice Areas", "/practice/")]),
+            related("Related", [("Security", "/security/"), ("Our Process", "/process/"), ("Practice Areas", "/practice/")]),
             cta("See Publius on your matter.", "We start every pilot with one real question on one real case.", "Request a Pilot", "/demo/"),
-        ],
-    ),
-    "features/case-chronology/index.html": dict(
-        title="Case Chronology Software with Cited Sources | Publius",
-        desc="Build a case chronology from emails, transcripts, scans and exhibits. Each event in Publius carries its exact quote and page, so you can check it fast.",
-        sections=[
-            hero(("/process/", "How It Works"), "Case chronology", "A case chronology you can check.",
-                 "The timeline is where a pile of files starts to become a case. Publius finds the events in the record, puts them in order and ties each one to its exact quote and page."),
-            cards("How it works", [
-                ("Bring in the record", "Upload emails, transcripts, scans and exhibits, or connect the tools where they are stored."),
-                ("See each event once", "When several documents describe the same event, Publius merges them into one entry."),
-                ("Open the source", "Go from the timeline to the page that supports it. Check the original before you rely on it."),
-            ]),
-            listing("Attorney review", "The attorney decides what matters.", [
-                "Publius organizes the events. You decide which ones are reliable, relevant and important to your theory of the case.",
-            ]),
-            faq([
-                ("What goes into a chronology?", "The people, dates and events found in the files you add to the matter."),
-                ("Can it miss something?", "Yes. Unclear scans, handwriting and vague dates are harder to read. Review the timeline against the key documents."),
-                ("Is it included in every plan?", f"Yes. {LINK('/pricing/', 'See plans')}."),
-            ]),
-            related("Related", [("How It Works", "/process/"), ("Litigation", "/practice/litigation/"), ("Criminal Defense", "/practice/criminal-defense/"), ("Security", "/security/"), ("Pricing", "/pricing/")]),
-            cta("See a chronology from your own matter.", "Bring one case. We start every pilot with one real question.", "Request a Pilot", "/demo/"),
         ],
     ),
     "404.html": dict(
@@ -209,7 +186,7 @@ PAGES = {
         sections=[
             hero(None, "404", "This page doesn’t exist.",
                  "The link may be out of date. Publius is case intelligence for solo attorneys and small litigation firms — start from one of the pages below."),
-            related("Where to go", [("Home", "/"), ("How It Works", "/process/"), ("Case Chronology", "/features/case-chronology/"),
+            related("Where to go", [("Home", "/"), ("How It Works", "/process/"),
                                     ("Practice Areas", "/practice/"), ("Hosting", "/hosting/"), ("Security", "/security/"), ("Pricing", "/pricing/"),
                                     ("About", "/about/"), ("Contact", "/contact/")]),
         ],
