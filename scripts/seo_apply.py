@@ -58,6 +58,7 @@ PAGES = [
     ("index.html", "/", "Publius | Case Intelligence for Small Litigation Firms", "WebPage", []),
     ("about/index.html", "/about/", "About Publius | Case Intelligence for Small Firms", "AboutPage", [("About", "/about/")]),
     ("process/index.html", "/process/", "How Publius Works | From Case File to Checked Draft", "WebPage", [("How It Works", "/process/")]),
+    ("playbook/index.html", "/playbook/", "Playbook: Case Plans Built for the Court | Publius", "WebPage", [("Playbook", "/playbook/")]),
     ("practice/index.html", "/practice/", "Practice Areas | Case Intelligence by Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
     ("practice/litigation/index.html", "/practice/litigation/", "Litigation Software for Small Law Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
     ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "Criminal Defense Case Software for Discovery | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
@@ -79,7 +80,7 @@ PAGES = [
 # Pages whose og:title / og:description were stale or marketing-heavy: rebuild from <title>/description.
 REBUILD_OG = {
     "legal-terms/index.html", "terms-of-service/index.html", "index.html", "about/index.html",
-    "process/index.html", "practice/index.html", "practice/litigation/index.html",
+    "process/index.html", "playbook/index.html", "practice/index.html", "practice/litigation/index.html",
     "practice/criminal-defense/index.html", "practice/immigration-law/index.html",
     "practice/family-law/index.html", "practice/estate-planning/index.html",
     "practice/employment-law/index.html", "practice/bankruptcy/index.html",

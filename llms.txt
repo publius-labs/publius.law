@@ -18,6 +18,7 @@
 
 - [Homepage](https://publius.law/): From raw client data to court-ready work.
 - [How It Works](https://publius.law/process/): How a case moves through Publius, from files to a playbook.
+- [Playbook](https://publius.law/playbook/): A plan for the whole case, built for the type of case, the state and the court, with documents, dates and email for each step.
 - [Hosting](https://publius.law/hosting/): In-Cloud, Private Cloud and On-Premise options.
 - [Security](https://publius.law/security/): Encryption, isolated workspaces, AI processing, hosting, retention and deletion. SOC 2 Type I audit planned for Q1 2027.
 - [Pricing](https://publius.law/pricing/): Solo and Growth plans, add-on capacity, Private Cloud and On-Premise.
