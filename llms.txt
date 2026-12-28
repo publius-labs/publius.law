@@ -22,7 +22,7 @@
 - [Hosting](https://publius.law/hosting/): In-Cloud, Private Cloud and On-Premise options.
 - [Security](https://publius.law/security/): Encryption, isolated workspaces, AI processing, hosting, retention and deletion. SOC 2 Type I audit planned for Q1 2027.
 - [Pricing](https://publius.law/pricing/): Solo and Growth plans, add-on capacity, Private Cloud and On-Premise.
-- [Get Started](https://publius.law/get-started/): Sign-up form for name, email, plan, and an optional promo code. Holiday offer: $0 for the first 30 days for new customers who sign up by January 15, 2027.
+- [Get Started](https://publius.law/get-started/): Application form for name, email, Solo or Premium, annual or monthly billing, and an optional promo code. Holiday promotion: $0 for the next 30 days.
 - [About Publius](https://publius.law/about/): Mission, team, and why the product was built for small firms.
 - [Practice Areas](https://publius.law/practice/): Practice areas supported by Publius.
 - [Request a Pilot](https://publius.law/demo/): Start with one matter and one real question.

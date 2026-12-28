@@ -73,7 +73,7 @@ PAGES = [
     ("hosting/index.html", "/hosting/", "Hosting Options for Law Firms | Cloud, Private, On-Premise", "WebPage", [("Hosting", "/hosting/")]),
     ("security/index.html", "/security/", "Security and Data Handling for Law Firms | Publius", "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", "Publius Pricing | Plans for Solo and Small Law Firms", "WebPage", [("Pricing", "/pricing/")]),
-    ("get-started/index.html", "/get-started/", "Get Started with Publius | Choose Your Plan", "WebPage", [("Get Started", "/get-started/")]),
+    ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
     ("legal-terms/index.html", "/legal-terms/", None, "WebPage", [("Legal Terms", "/legal-terms/")]),
     ("terms-of-service/index.html", "/terms-of-service/", None, "WebPage", [("Terms of Service", "/terms-of-service/")]),
 ]
@@ -239,7 +239,7 @@ def home_graph(title, desc, body):
         "offers": {
             "@type": "Offer",
             "url": f"{BASE}/get-started/",
-            "description": "Solo and Growth plans are listed on Get Started. New customers who sign up by January 15, 2027 get the first 30 days at $0.",
+            "description": "Plans are listed on Get Started. New customers who sign up by January 15, 2027 get the first 30 days at $0.",
         },
         "featureList": [
             "Build a structured case chronology in which every entry links to its source document and passage",
