@@ -1,6 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- ga:begin -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V5FHKLDCDT"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V5FHKLDCDT');
+</script>
+<!-- ga:end -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Legal Cost Calculator — Publius</title>
@@ -147,21 +156,25 @@
               </div>
 
               <div>
-                <p class="eyebrow text-muted-foreground mb-4">Publius tier</p>
-                <div class="grid grid-cols-3 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
-                  <button type="button" class="tier-btn p-5 text-center" data-tier="solo" data-price="199" data-docs="5">
+                <p class="eyebrow text-muted-foreground mb-4">Publius plan</p>
+                <div class="grid grid-cols-2 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
+                  <button type="button" class="tier-btn active p-5 text-center" data-tier="solo" data-price="250">
                     <span class="block text-[12px] uppercase tracking-[0.1em]">Solo</span>
-                    <span class="tier-price block font-serif text-2xl mt-1">$199</span>
+                    <span class="tier-price block font-serif text-2xl mt-1">$250</span>
+                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
                   </button>
-                  <button type="button" class="tier-btn active p-5 text-center" data-tier="firm" data-price="399" data-docs="20">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Firm</span>
-                    <span class="tier-price block font-serif text-2xl mt-1">$399</span>
-                  </button>
-                  <button type="button" class="tier-btn p-5 text-center" data-tier="litigator" data-price="599" data-docs="50">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Litigator</span>
-                    <span class="tier-price block font-serif text-2xl mt-1">$599</span>
+                  <button type="button" class="tier-btn p-5 text-center" data-tier="growth" data-price="299">
+                    <span class="block text-[12px] uppercase tracking-[0.1em]">Growth</span>
+                    <span class="tier-price block font-serif text-2xl mt-1">$299</span>
+                    <span class="block text-[12px] mt-1 opacity-70">per attorney a month, billed annually</span>
                   </button>
                 </div>
+                <div id="attorney-count-wrap" class="mt-6 hidden">
+                  <label for="attorney-count" class="eyebrow text-muted-foreground">Number of attorneys</label>
+                  <input type="number" id="attorney-count" value="2" min="2" step="1"
+                    class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
+                </div>
+                <p class="mt-4 text-[13px] text-muted-foreground leading-relaxed">Solo is for one attorney. Growth is for two or more attorneys. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
               </div>
 
               <button type="button" id="reset-button"
@@ -189,20 +202,8 @@
                   <dd id="user-documents" class="font-serif text-xl">0</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Publius documents processed</dt>
-                  <dd id="publius-documents" class="font-serif text-xl">0</dd>
-                </div>
-                <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Total documents processed</dt>
-                  <dd id="total-documents" class="font-serif text-xl">0</dd>
-                </div>
-                <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
                   <dt class="text-[14px] text-muted-foreground">Cost per document (staff)</dt>
                   <dd id="labor-cost-per-doc" class="font-serif text-xl">$0.00</dd>
-                </div>
-                <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Cost per document (Publius)</dt>
-                  <dd id="cost-per-document" class="font-serif text-xl">$0.00</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
                   <dt class="text-[14px] text-muted-foreground">Total cost for staff processing</dt>
@@ -210,7 +211,7 @@
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
                   <dt class="text-[14px] text-muted-foreground">Monthly Publius subscription</dt>
-                  <dd id="monthly-cost" class="font-serif text-xl">$399</dd>
+                  <dd id="monthly-cost" class="font-serif text-xl">$250</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-6">
                   <dt class="text-[14px] uppercase tracking-[0.1em] text-foreground">Return on investment</dt>
@@ -298,8 +299,8 @@
     (function () {
       var WORKING_DAYS_PER_MONTH = 22;
       var DOCUMENTS_PER_HOUR_VALUES = [1, 5, 10, 15, 20, 30, 50, 100];
-      var selectedTierPrice = 399;
-      var publiusDocsAmount = 20;
+      var selectedPlan = 'solo';
+      var selectedTierPrice = 250;
 
       var currencyFormatter = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0, maximumFractionDigits: 0 });
       var costPerDocFormatter = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 });
@@ -309,6 +310,8 @@
       var dailyHoursSlider = document.getElementById('daily-hours');
       var hourlyRateInput = document.getElementById('hourly-rate');
       var documentsPerHourSlider = document.getElementById('documents-per-hour');
+      var attorneyCountWrap = document.getElementById('attorney-count-wrap');
+      var attorneyCountInput = document.getElementById('attorney-count');
       var tierButtons = document.querySelectorAll('.tier-btn');
       var resetButton = document.getElementById('reset-button');
       var dailyHoursValue = document.getElementById('daily-hours-value');
@@ -316,13 +319,19 @@
       var revenueIncreaseEl = document.getElementById('revenue-increase');
       var adminHoursSavedEl = document.getElementById('admin-hours-saved');
       var userDocumentsEl = document.getElementById('user-documents');
-      var publiusDocumentsEl = document.getElementById('publius-documents');
-      var totalDocumentsEl = document.getElementById('total-documents');
       var totalStaffCostEl = document.getElementById('total-staff-cost');
       var laborCostPerDocEl = document.getElementById('labor-cost-per-doc');
-      var costPerDocumentEl = document.getElementById('cost-per-document');
       var monthlyCostEl = document.getElementById('monthly-cost');
       var roiEl = document.getElementById('roi');
+
+      function monthlyCost() {
+        if (selectedPlan === 'growth') {
+          var attorneys = Math.max(2, parseInt(attorneyCountInput.value, 10) || 2);
+          attorneyCountInput.value = attorneys;
+          return 299 * attorneys;
+        }
+        return 250;
+      }
 
       function updateSliderDisplays() {
         var dailyHours = parseFloat(dailyHoursSlider.value);
@@ -338,26 +347,22 @@
         var hourlyRate = parseFloat(hourlyRateInput.value) || 0;
         var sliderIndex = parseInt(documentsPerHourSlider.value, 10);
         var documentsPerHour = DOCUMENTS_PER_HOUR_VALUES[sliderIndex];
-        var monthlyCost = selectedTierPrice;
+        selectedTierPrice = monthlyCost();
+        attorneyCountWrap.classList.toggle('hidden', selectedPlan !== 'growth');
+        var monthlyCostValue = selectedTierPrice;
         var revenueIncrease = billableStaff * dailyHours * hourlyRate * WORKING_DAYS_PER_MONTH;
         var adminHoursSaved = dailyHours * WORKING_DAYS_PER_MONTH;
         var userMonthlyDocuments = documentsPerHour * dailyHours * WORKING_DAYS_PER_MONTH;
-        var publiusMonthlyDocuments = publiusDocsAmount * 30;
-        var totalMonthlyDocuments = userMonthlyDocuments + publiusMonthlyDocuments;
         var laborCostPerDoc = documentsPerHour > 0 ? hourlyRate / documentsPerHour : 0;
         var totalStaffProcessingCost = hourlyRate * billableStaff * dailyHours * WORKING_DAYS_PER_MONTH;
-        var costPerDocument = totalMonthlyDocuments > 0 ? monthlyCost / totalMonthlyDocuments : 0;
-        var roi = monthlyCost > 0 ? revenueIncrease / monthlyCost : 0;
+        var roi = monthlyCostValue > 0 ? revenueIncrease / monthlyCostValue : 0;
 
         revenueIncreaseEl.textContent = dailyHours > 0 ? currencyFormatter.format(revenueIncrease) : '—';
         adminHoursSavedEl.textContent = dailyHours > 0 ? adminHoursSaved + ' hours' : '—';
         userDocumentsEl.textContent = dailyHours > 0 ? numberFormatter.format(userMonthlyDocuments) : '—';
-        publiusDocumentsEl.textContent = numberFormatter.format(publiusMonthlyDocuments);
-        totalDocumentsEl.textContent = numberFormatter.format(totalMonthlyDocuments);
         totalStaffCostEl.textContent = dailyHours > 0 ? currencyFormatter.format(totalStaffProcessingCost) : '—';
         laborCostPerDocEl.textContent = (dailyHours > 0 && documentsPerHour > 0) ? costPerDocFormatter.format(laborCostPerDoc) : '—';
-        costPerDocumentEl.textContent = totalMonthlyDocuments > 0 ? costPerDocFormatter.format(costPerDocument) : '—';
-        monthlyCostEl.textContent = currencyFormatter.format(monthlyCost);
+        monthlyCostEl.textContent = currencyFormatter.format(monthlyCostValue);
         roiEl.textContent = roi >= 1 ? Math.round(roi) + 'x' : roi > 0 ? roi.toFixed(1) + 'x' : '0x';
         updateSliderDisplays();
       }
@@ -367,10 +372,11 @@
         dailyHoursSlider.value = 0;
         hourlyRateInput.value = 70;
         documentsPerHourSlider.value = 0;
-        selectedTierPrice = 399;
-        publiusDocsAmount = 20;
+        selectedPlan = 'solo';
+        selectedTierPrice = 250;
+        attorneyCountInput.value = 2;
         tierButtons.forEach(function (btn) {
-          btn.classList.toggle('active', btn.dataset.tier === 'firm');
+          btn.classList.toggle('active', btn.dataset.tier === 'solo');
         });
         calculateROI();
       }
@@ -379,8 +385,10 @@
         button.addEventListener('click', function () {
           tierButtons.forEach(function (btn) { btn.classList.remove('active'); });
           button.classList.add('active');
-          selectedTierPrice = parseInt(button.dataset.price, 10);
-          publiusDocsAmount = parseInt(button.dataset.docs, 10);
+          selectedPlan = button.dataset.tier;
+          if (selectedPlan === 'growth' && (parseInt(attorneyCountInput.value, 10) || 0) < 2) {
+            attorneyCountInput.value = 2;
+          }
           calculateROI();
         });
       });
@@ -389,6 +397,7 @@
       dailyHoursSlider.addEventListener('input', calculateROI);
       hourlyRateInput.addEventListener('input', calculateROI);
       documentsPerHourSlider.addEventListener('input', calculateROI);
+      attorneyCountInput.addEventListener('input', calculateROI);
       resetButton.addEventListener('click', resetCalculator);
       resetCalculator();
     })();

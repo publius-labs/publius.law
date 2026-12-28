@@ -134,7 +134,7 @@ PAGES = {
     "pricing/index.html": dict(
         skip=True,
         title="Publius Pricing | Plans for Solo and Small Law Firms",
-        desc="Publius Solo is $249 a month billed annually for one attorney. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise options for your law firm.",
+        desc="Publius Solo is $250 a month billed annually. Growth is $299 per attorney a month billed annually. Compare Private Cloud and On-Premise.",
         sections=[
             hero(None, "Pricing", "Plans, pilots, and the holiday offer.",
                  f"Solo, Premium, and Growth plans are listed on {LINK('/get-started/', 'Get Started')}. "
