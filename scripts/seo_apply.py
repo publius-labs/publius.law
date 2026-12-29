@@ -52,6 +52,7 @@ PAGES = [
     ("security/index.html", "/security/", None, "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", None, "WebPage", [("Pricing", "/pricing/")]),
     ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
+    ("qr/index.html", "/qr/", "Scan to Get Started | Publius", "WebPage", [("QR", "/qr/")]),
     ("legal-terms/index.html", "/legal-terms/", None, "WebPage", [("Legal Terms", "/legal-terms/")]),
     ("terms-of-service/index.html", "/terms-of-service/", None, "WebPage", [("Terms of Service", "/terms-of-service/")]),
 ]
