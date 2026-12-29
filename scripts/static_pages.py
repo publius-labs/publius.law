@@ -38,27 +38,27 @@ def shell():
 
 
 def hero(back, eyebrow, h1, lead):
-    back_html = (f'<a class="text-[12px] uppercase tracking-[0.14em] text-muted-foreground hover:text-foreground" '
+    back_html = (f'<a class="t-label text-muted-foreground hover:text-foreground" '
                  f'href="{back[0]}">← {E(back[1])}</a>') if back else ""
     mt = "mt-10 " if back else ""
     return (f'<section class="container-x pt-24 pb-20 border-b border-[var(--hairline)]">{back_html}'
-            f'<p class="eyebrow {mt}text-muted-foreground">{E(eyebrow)}</p>'
+            f'<p class="t-label {mt}text-muted-foreground">{E(eyebrow)}</p>'
             f'<h1 class="t-title mt-6 max-w-4xl">{E(h1)}</h1>'
-            f'<p class="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">{lead}</p></section>')
+            f'<p class="t-lead mt-10 max-w-2xl text-muted-foreground">{lead}</p></section>')
 
 
 def cards(eyebrow, items):
     cells = "".join(
         f'<div class="bg-[var(--ivory)] p-10"><h3 class="t-card">{E(t)}</h3>'
-        f'<p class="mt-4 text-muted-foreground leading-relaxed">{d}</p></div>' for t, d in items)
-    return (f'<section class="container-x py-24"><p class="eyebrow text-muted-foreground">{E(eyebrow)}</p>'
+        f'<p class="t-body mt-4 text-muted-foreground">{d}</p></div>' for t, d in items)
+    return (f'<section class="container-x py-24"><p class="t-label text-muted-foreground">{E(eyebrow)}</p>'
             f'<div class="mt-12 grid gap-px bg-[var(--hairline)] md:grid-cols-3 border border-[var(--hairline)]">{cells}</div></section>')
 
 
 def listing(eyebrow, h2, items):
-    lis = "".join(f'<li class="py-6 text-xl leading-snug">{i}</li>' for i in items)
+    lis = "".join(f'<li class="t-lead py-6">{i}</li>' for i in items)
     return (f'<section class="container-x pb-32"><div class="grid md:grid-cols-12 gap-12 border-t border-[var(--hairline)] pt-16">'
-            f'<div class="md:col-span-4"><p class="eyebrow text-muted-foreground">{E(eyebrow)}</p>'
+            f'<div class="md:col-span-4"><p class="t-label text-muted-foreground">{E(eyebrow)}</p>'
             f'<h2 class="t-section mt-6">{E(h2)}</h2></div>'
             f'<ul class="md:col-span-8 divide-y divide-[var(--hairline)]">{lis}</ul></div></section>')
 
@@ -68,24 +68,24 @@ def faq(items):
         f'<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">{E(q)}</h3>'
         f'<p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">{a}</p></div>' for q, a in items)
     return ('<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12">'
-            '<div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p>'
+            '<div class="md:col-span-4"><p class="t-label text-muted-foreground mb-5">Common Questions</p>'
             '<h2 class="t-section">Frequently asked</h2></div>'
             f'<div class="md:col-span-8"><div class="border-t border-[var(--hairline)]">{qs}</div></div></div></section>')
 
 
 def related(eyebrow, links):
     a = "".join(
-        f'<a class="text-base text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="{h}">{E(t)}</a>'
+        f'<a class="t-body text-muted-foreground hover:text-foreground border-b border-transparent hover:border-foreground/40 pb-px" href="{h}">{E(t)}</a>'
         for t, h in links)
-    return (f'<section class="container-x pb-32"><p class="eyebrow text-muted-foreground">{E(eyebrow)}</p>'
+    return (f'<section class="container-x pb-32"><p class="t-label text-muted-foreground">{E(eyebrow)}</p>'
             f'<div class="mt-8 flex flex-wrap gap-x-8 gap-y-3">{a}</div></section>')
 
 
 def cta(h2, sub, label, href):
     return ('<section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end">'
             f'<div class="md:col-span-8"><h2 class="t-section text-[#FAFAF5]">{E(h2)}</h2>'
-            f'<p class="mt-5 text-[17px] text-white/70 leading-relaxed max-w-xl">{sub}</p></div>'
-            '<div class="md:col-span-4 md:text-right"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" '
+            f'<p class="t-lead mt-5 t-dark max-w-xl">{sub}</p></div>'
+            '<div class="md:col-span-4 md:text-right"><a class="t-button inline-flex items-center justify-center gap-2 rounded-[2px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" '
             f'href="{href}"><span>{E(label)}</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section>')
 
 

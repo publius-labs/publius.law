@@ -110,11 +110,11 @@
       <section class="relative overflow-hidden bg-[var(--ink)]">
         <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(10,10,10,0.65) 0%, rgba(10,10,10,0.55) 50%, rgba(10,10,10,0.7) 100%)"></div>
         <div class="relative container-x min-h-[40vh] py-24 flex flex-col justify-end">
-          <p class="eyebrow text-[#FAFAF5]/75 mb-6">ROI Calculator</p>
+          <p class="t-label t-dark mb-6">ROI Calculator</p>
           <h1 class="t-title text-[#FAFAF5]">
             Return on investment with Publius.
           </h1>
-          <p class="mt-6 max-w-2xl text-[17px] leading-relaxed text-[#FAFAF5]/80">
+          <p class="t-lead mt-6 max-w-2xl t-dark">
             See how hours saved with Publius AI translate into additional cases and annual revenue for your practice area.
           </p>
         </div>
@@ -124,8 +124,8 @@
         <div class="container-x space-y-16">
           <!-- Practice capacity context -->
           <div class="max-w-3xl">
-            <p class="eyebrow text-muted-foreground mb-4">Industry context</p>
-            <p class="text-[15px] text-muted-foreground leading-relaxed">
+            <p class="t-label text-muted-foreground mb-4">Industry context</p>
+            <p class="t-body text-muted-foreground">
               An attorney's active monthly capacity ranges from <strong class="text-foreground font-medium">15 to 30 active clients</strong> in highly demanding litigation fields to <strong class="text-foreground font-medium">70 to 150 active clients</strong> in transactional or document-heavy fields.
             </p>
           </div>
@@ -134,31 +134,31 @@
             <!-- Inputs -->
             <div class="bg-[var(--ivory)] p-8 md:p-12 space-y-10">
               <div>
-                <p class="eyebrow text-muted-foreground mb-4">Practice type</p>
+                <p class="t-label text-muted-foreground mb-4">Practice type</p>
                 <div class="grid sm:grid-cols-2 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
                   <button type="button" class="practice-btn active p-5" data-practice="civil-litigation">
                     <span class="block font-serif text-lg">Civil Litigation</span>
-                    <span class="practice-meta block text-[12px] text-muted-foreground mt-1">15–30 active clients</span>
+                    <span class="t-note practice-meta block text-muted-foreground mt-1">15–30 active clients</span>
                   </button>
                   <button type="button" class="practice-btn p-5" data-practice="family-law">
                     <span class="block font-serif text-lg">Family Law</span>
-                    <span class="practice-meta block text-[12px] text-muted-foreground mt-1">30–50 active clients</span>
+                    <span class="t-note practice-meta block text-muted-foreground mt-1">30–50 active clients</span>
                   </button>
                   <button type="button" class="practice-btn p-5" data-practice="criminal-defense">
                     <span class="block font-serif text-lg">Criminal Defense</span>
-                    <span class="practice-meta block text-[12px] text-muted-foreground mt-1">40–60 active clients</span>
+                    <span class="t-note practice-meta block text-muted-foreground mt-1">40–60 active clients</span>
                   </button>
                   <button type="button" class="practice-btn p-5" data-practice="immigration">
                     <span class="block font-serif text-lg">Immigration</span>
-                    <span class="practice-meta block text-[12px] text-muted-foreground mt-1">70–150 active clients</span>
+                    <span class="t-note practice-meta block text-muted-foreground mt-1">70–150 active clients</span>
                   </button>
                 </div>
-                <p id="capacity-constraint" class="mt-4 text-[14px] text-muted-foreground leading-relaxed"></p>
+                <p id="capacity-constraint" class="t-note mt-4 text-muted-foreground"></p>
               </div>
 
               <div>
                 <div class="flex justify-between items-baseline">
-                  <label for="saved-hours" class="eyebrow text-muted-foreground">Annual hours saved with Publius</label>
+                  <label for="saved-hours" class="t-label text-muted-foreground">Annual hours saved with Publius</label>
                   <span id="saved-hours-value" class="font-serif text-xl">220 hours</span>
                 </div>
                 <input type="range" id="saved-hours" min="50" max="500" step="10" value="220" class="mt-4">
@@ -166,82 +166,82 @@
 
               <div class="grid sm:grid-cols-2 gap-8">
                 <div>
-                  <label for="hours-per-case" class="eyebrow text-muted-foreground">Avg. hours per case</label>
+                  <label for="hours-per-case" class="t-label text-muted-foreground">Avg. hours per case</label>
                   <input type="number" id="hours-per-case" value="70" min="1" step="1"
                     class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
                 </div>
                 <div>
-                  <label for="price-per-case" class="eyebrow text-muted-foreground">Estimated price per case ($)</label>
+                  <label for="price-per-case" class="t-label text-muted-foreground">Estimated price per case ($)</label>
                   <input type="number" id="price-per-case" value="26250" min="0" step="250"
                     class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
                 </div>
               </div>
 
               <div>
-                <p class="eyebrow text-muted-foreground mb-4">Publius plan</p>
+                <p class="t-label text-muted-foreground mb-4">Publius plan</p>
                 <div class="grid grid-cols-2 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
                   <button type="button" class="tier-btn active p-5 text-center" data-plan="solo" data-price="249">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Solo</span>
+                    <span class="t-label block">Solo</span>
                     <span class="block font-serif text-2xl mt-1">$249</span>
-                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
+                    <span class="t-note block mt-1 opacity-70">a month, billed annually</span>
                   </button>
                   <button type="button" class="tier-btn p-5 text-center" data-plan="premium" data-price="349">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Premium</span>
+                    <span class="t-label block">Premium</span>
                     <span class="block font-serif text-2xl mt-1">$349</span>
-                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
+                    <span class="t-note block mt-1 opacity-70">a month, billed annually</span>
                   </button>
                 </div>
-                <p class="mt-4 text-[13px] text-muted-foreground leading-relaxed">Both plans are for one attorney. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
+                <p class="t-note mt-4 text-muted-foreground">Both plans are for one attorney. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
               </div>
 
               <button type="button" id="reset-button"
-                class="w-full border border-foreground/30 py-3 text-[13px] uppercase tracking-[0.12em] hover:bg-foreground hover:text-background transition-colors">
+                class="t-button w-full border border-foreground/30 py-3 hover:bg-foreground hover:text-background transition-colors">
                 Reset calculator
               </button>
             </div>
 
             <!-- Results -->
             <div class="bg-[var(--ivory)] p-8 md:p-12 flex flex-col">
-              <p class="eyebrow text-muted-foreground mb-8">Your ROI</p>
+              <p class="t-label text-muted-foreground mb-8">Your ROI</p>
 
               <div class="text-center pb-10 border-b border-[var(--hairline)]">
-                <p class="text-[13px] uppercase tracking-[0.14em] text-muted-foreground">Total financial return</p>
+                <p class="t-label text-muted-foreground">Total financial return</p>
                 <p id="total-return" class="font-serif mt-3" style="font-size:clamp(40px, 6vw, 56px);letter-spacing:-0.02em">+$78,750</p>
-                <p class="mt-2 text-[14px] text-muted-foreground">annual revenue from additional cases</p>
+                <p class="t-note mt-2 text-muted-foreground">annual revenue from additional cases</p>
               </div>
 
               <dl class="mt-8 space-y-0 flex-1">
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Annual case gain</dt>
+                  <dt class="t-note text-muted-foreground">Annual case gain</dt>
                   <dd id="case-gain" class="font-serif text-xl">+3 cases</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Hours saved annually</dt>
+                  <dt class="t-note text-muted-foreground">Hours saved annually</dt>
                   <dd id="hours-saved-display" class="font-serif text-xl">220 hours</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Max active clients (benchmark)</dt>
+                  <dt class="t-note text-muted-foreground">Max active clients (benchmark)</dt>
                   <dd id="max-clients" class="font-serif text-xl">15–30</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">New clients per month (velocity)</dt>
+                  <dt class="t-note text-muted-foreground">New clients per month (velocity)</dt>
                   <dd id="client-velocity" class="font-serif text-xl">2–4</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Annual Publius subscription</dt>
+                  <dt class="t-note text-muted-foreground">Annual Publius subscription</dt>
                   <dd id="annual-cost" class="font-serif text-xl">$2,988</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Net gain after subscription</dt>
+                  <dt class="t-note text-muted-foreground">Net gain after subscription</dt>
                   <dd id="net-gain" class="font-serif text-xl">+$75,762</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-6">
-                  <dt class="text-[14px] uppercase tracking-[0.1em] text-foreground">Return on investment</dt>
+                  <dt class="t-label text-foreground">Return on investment</dt>
                   <dd id="roi-multiple" class="font-serif text-3xl">26x</dd>
                 </div>
               </dl>
 
-              <a href="/demo/" class="mt-8 inline-flex items-center justify-center gap-2 bg-[#0A0A0A] text-[#FAFAF5] rounded-[2px] px-7 py-[14px] text-[14px] uppercase tracking-[0.04em] hover:opacity-85 transition-opacity w-full md:w-auto text-center">
+              <a href="/demo/" class="t-button mt-8 inline-flex items-center justify-center gap-2 bg-[#0A0A0A] text-[#FAFAF5] rounded-[2px] px-7 py-[14px] hover:opacity-85 transition-opacity w-full md:w-auto text-center">
                 Request a demo <span aria-hidden="true">→</span>
               </a>
             </div>
@@ -249,16 +249,16 @@
 
           <!-- Benchmark table -->
           <div>
-            <p class="eyebrow text-muted-foreground mb-6">Benchmark comparison (220 hours saved)</p>
-            <div class="overflow-x-auto border border-[var(--hairline)]">
-              <table class="w-full text-left text-[14px]">
+            <p class="t-label text-muted-foreground mb-6">Benchmark comparison (220 hours saved)</p>
+            <div style="overflow-x:auto" class="overflow-x-auto border border-[var(--hairline)]">
+              <table class="t-note w-full text-left">
                 <thead>
                   <tr class="border-b border-[var(--hairline)] bg-[var(--ivory)]">
-                    <th class="p-4 font-medium uppercase tracking-[0.08em] text-[12px] text-muted-foreground">Practice</th>
-                    <th class="p-4 font-medium uppercase tracking-[0.08em] text-[12px] text-muted-foreground">Hrs / case</th>
-                    <th class="p-4 font-medium uppercase tracking-[0.08em] text-[12px] text-muted-foreground">Case gain</th>
-                    <th class="p-4 font-medium uppercase tracking-[0.08em] text-[12px] text-muted-foreground">Price / case</th>
-                    <th class="p-4 font-medium uppercase tracking-[0.08em] text-[12px] text-muted-foreground">Return</th>
+                    <th class="t-label p-4 text-muted-foreground">Practice</th>
+                    <th class="t-label p-4 text-muted-foreground">Hrs / case</th>
+                    <th class="t-label p-4 text-muted-foreground">Case gain</th>
+                    <th class="t-label p-4 text-muted-foreground">Price / case</th>
+                    <th class="t-label p-4 text-muted-foreground">Return</th>
                   </tr>
                 </thead>
                 <tbody id="benchmark-body" class="bg-[var(--ivory)]"></tbody>

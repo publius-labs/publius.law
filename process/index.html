@@ -19,7 +19,7 @@ details.v2-faq[open]>summary::after{content:"–"}
 a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 .v2-thanks{margin-top:2.5rem;border:1px solid var(--hairline);padding:2rem}
 
-.hw{--ink:#0F0D0B;--mut:#4F4B46;--line:#D9D5CD;color:var(--ink);background:oklch(98.5% .005 85);font:16px/1.6 Inter,system-ui,sans-serif}
+.hw{--ink:#0F0D0B;--mut:#4F4D4A;--line:#D9D5CD;color:var(--ink);background:oklch(98.5% .005 85);font:16px/1.6 Inter,system-ui,sans-serif}
 .hw *{box-sizing:border-box;min-width:0}
 .hw .wrap{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:0 24px}
 .hw h1,.hw h2,.hw h3{margin:0;text-wrap:balance}
@@ -35,7 +35,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hw .hero{border:0}
 .hw .hero .bg{position:absolute;top:0;right:0;width:1440px;height:900px}
 .hw .acts{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px}
-.hw .btn{display:inline-block;background:var(--ink);color:#FAFAF5;padding:14px 28px;font-size:14px;font-weight:500;border-radius:10px;text-decoration:none}
+.hw .btn{display:inline-block;background:var(--ink);color:#FAFAF5;padding:14px 28px;border-radius:10px;text-decoration:none;font-size:14px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;line-height:1.5}
 .hw .steps{position:relative;margin:44px 0 0;display:grid;gap:28px}
 .hw .steps::before{content:"";position:absolute;background:linear-gradient(90deg,#F0E2C3 27px,#B08A3E 27px 29px,#F0E2C3 29px);width:56px;left:20px;top:40px;bottom:40px}
 .hw .steps>li{position:relative;display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center}
@@ -44,51 +44,51 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hw .steps>li>div>p{margin-top:6px;color:var(--mut)}
 .hw .split{display:grid;gap:44px 72px;align-items:center}
 .hw .txt{display:flex;flex-direction:column;gap:20px}
-.hw .txt>p{font-size:17px;color:var(--mut)}
+.hw .txt>p{font-size:16px;color:var(--mut)}
 .hw .txt>p b{color:var(--ink)}
 .hw .narrow{max-width:780px}
-.hw .txt>.eye{font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;line-height:1.4}
+.hw .txt>.eye{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;line-height:1.5}
 .hw .card{overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:16px}
 .hw .card>img{display:block;width:100%;height:auto;aspect-ratio:1080/780;object-fit:cover;background:#E4DED3}
 .hw .card>div{display:flex;flex-direction:column;gap:14px;padding:24px;border-top:1px solid var(--line)}
 .hw .row+.row{border-top:1px solid var(--line);padding-top:14px}
-.hw .top{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut);margin-bottom:6px}
-.hw .chip{background:#F0E2C3;color:var(--ink);font-size:13px;padding:3px 12px;border-radius:99px}
-.hw .src{align-self:flex-start;border:1px solid var(--line);border-radius:8px;background:#FCFAF5;padding:3px 10px;font-size:13px;line-height:1.4;color:#6F4E12}
+.hw .top{display:flex;flex-wrap:wrap;gap:6px 14px;justify-content:space-between;align-items:center;font-size:14px;color:var(--mut);margin-bottom:6px;line-height:1.5}
+.hw .chip{background:#F0E2C3;color:var(--ink);font-size:14px;padding:3px 12px;border-radius:99px;line-height:1.5}
+.hw .src{align-self:flex-start;border:1px solid var(--line);border-radius:8px;background:#FCFAF5;padding:3px 10px;font-size:14px;line-height:1.5;color:#6F4E12}
 .hw .two{display:grid;gap:14px}
 .hw .box{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px}
 .hw .box.pad{padding:28px;border-radius:16px}
-.hw .box>b{font-size:14px;color:var(--mut)}
+.hw .box>b{font-size:14px;color:var(--mut);line-height:1.5}
 .hw .box.pad>b{font-size:16px;color:var(--ink)}
 .hw .box.gold{border:2px solid #C4973F}
 .hw .box.gold>.date{color:#6F4E12}
-.hw .big{font-size:19px;font-weight:600}
-.hw .mut{color:var(--mut)}.hw .card .mut{font-size:15px}
+.hw .big{font-size:18px;font-weight:600}
+.hw .mut{color:var(--mut)}.hw .card .mut{font-size:14px;line-height:1.5}
 .hw .down{display:block;align-self:center;margin:-14px 0}
 .hw li:not(.steps>li){border-top:1px solid var(--line)}
 .hw .box li:not(.who),.hw .fld>div{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:space-between;align-items:center}
-.hw .box li:not(.who){padding:10px 0;font-size:15px}
+.hw .box li:not(.who){padding:10px 0;font-size:14px;line-height:1.5}
 .hw .warn{color:#6F4E12}.hw .bad{color:#9B2C1F}
-.hw .fld{padding:12px 0}.hw .fld>span{font-size:14px;color:var(--mut)}
-.hw .blank{flex:1;border:1px dashed #989590;border-radius:8px;padding:8px 12px;font-size:15px;color:var(--mut)}
+.hw .fld{padding:12px 0}.hw .fld>span{font-size:14px;color:var(--mut);line-height:1.5}
+.hw .blank{flex:1;border:1px dashed #989590;border-radius:8px;padding:8px 12px;font-size:14px;color:var(--mut);line-height:1.5}
 .hw .trace{margin-top:56px}
 .hw .trace>li{align-items:start}
 .hw .trace .box{border-radius:16px;padding:22px}
-.hw .trace .box>p{margin:0;color:var(--ink)}.hw .trace .box>.mut{color:var(--mut);font-size:15px}
+.hw .trace .box>p{margin:0;color:var(--ink)}.hw .trace .box>.mut{color:var(--mut);font-size:14px;line-height:1.5}
 .hw mark{background:#EBCF98;color:inherit;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .hw .link{position:relative;display:flex;flex-direction:column;align-items:center;gap:26px;margin:44px 0;padding:32px 24px;overflow:hidden;background:linear-gradient(#FCFAF5,#F8F2E4);border:1px solid var(--line);border-radius:16px}
 .hw .link::before{content:"";position:absolute;left:50%;top:60px;bottom:60px;width:56px;margin-left:-28px;background:linear-gradient(90deg,#F0E2C3 27px,#B08A3E 27px 29px,#F0E2C3 29px)}
 .hw .end,.hw .mid{position:relative;background:#fff;border:1px solid var(--line);border-radius:12px}
 .hw .end{display:flex;align-items:center;gap:14px;padding:16px 24px 16px 16px;width:100%;max-width:330px;font-size:18px}
 .hw .end svg{flex:none;width:72px;height:auto}
-.hw .mid{padding:8px 18px;border-radius:99px;font-size:15px}
+.hw .mid{padding:8px 18px;border-radius:99px;font-size:14px;line-height:1.5}
 .hw .who{display:grid;gap:4px 24px;padding:16px 0}
 .hw .who span{color:var(--mut)}
 .hw .box ul{margin-top:8px}
 .pbc{position:relative;overflow:hidden;background:linear-gradient(#FCFAF5,#F8F2E4);border-top:1px solid #D9D5CD}
 .pbc .bgl{position:absolute;right:0;top:0;overflow:visible;pointer-events:none}
 .pbc .up{display:none}
-.pbc p{color:#4F4B46}
+.pbc p{color:#4F4D4A}
 .pbc .go{position:relative;display:inline-block}
 .pbc .go a{position:relative;background:#0F0D0B;color:#FAFAF5;border-radius:10px}
 @media(min-width:560px){.hw .two{grid-template-columns:1fr 1fr}.hw .who{grid-template-columns:180px 1fr}}
@@ -106,7 +106,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .pbs .short li:first-child{border:0}
 .pbs .short li b{font-weight:600}
 @media(min-width:900px){.pbs .short{grid-template-columns:1fr 1fr}}
-.pbs{background:#F7F4EC;color:#0F0D0B;padding:88px 0;border-top:1px solid #D9D5CD;--line:#D9D5CD;font-size:16px;line-height:1.6}#playbook{scroll-margin-top:64px}.pbs h2{margin:0}.pbs p{margin:0}.pbs .lead{font-size:17px;color:#4F4B46;margin-top:20px}.pbs a{text-decoration:underline;text-underline-offset:4px}
+.pbs{background:#F7F4EC;color:#0F0D0B;padding:88px 0;border-top:1px solid #D9D5CD;--line:#D9D5CD;font-size:16px;line-height:1.6}#playbook{scroll-margin-top:64px}.pbs h2{margin:0}.pbs p{margin:0}.pbs .lead{font-size:18px;color:#4F4D4A;margin-top:20px}.pbs a{text-decoration:underline;text-underline-offset:4px}
 </style>
 <link href="/assets/headings.css" rel="stylesheet"/><!-- seo:begin -->
 <link rel="canonical" href="https://publius.law/process/"/>
@@ -168,8 +168,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <div class="hw"><section><div class="wrap"><div class="txt narrow"><p class="eye">Optional connector</p><h2 class="t-section">Ask about a case from your own AI assistant.</h2><p>Connect an assistant you choose, such as Claude, and ask it about a Publius case. The link uses MCP, a common standard for connecting AI assistants to other software. It comes with annual billing or Private Cloud.</p></div><div class="link" role="group" aria-label="The assistant can read the case but cannot change it"><div class="end"><svg viewBox="-6 -6 96 90" width="96" height="90" aria-hidden="true" focusable="false"><g fill="none" stroke="#B08A3E" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><g fill="#FFFDF8" stroke="#989590"><g transform="translate(2 8)"><path d="M0 10Q0 0 10 0H26L34 9H70Q80 9 80 19V52Q80 62 70 62H10Q0 62 0 52Z"/><path d="M0 22H80"/></g></g></g></svg><b>Your case in Publius</b></div><b class="mid">Integration</b><div class="end"><svg viewBox="-6 -6 96 90" width="96" height="90" aria-hidden="true" focusable="false"><g fill="none" stroke="#B08A3E" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><g fill="#FFFDF8" stroke="#989590"><g transform="translate(4 10.5)"><path d="M10 0H66Q76 0 76 10V34Q76 44 66 44H28L14 57V44H10Q0 44 0 34V10Q0 0 10 0Z"/><path d="M14 16H60M14 28H44"/></g></g></g></svg><b>The assistant you choose</b></div></div><div class="two wide"><div class="box pad"><b>Secure communication</b><p class="mut">The assistant can read and answer.</p></div><div class="box pad"><b>Check the provider’s terms</b><p class="mut">What you ask for goes to the assistant’s provider. Do not use the connector for cases that contain health records. <a href="/security/">Read the Security page</a>.</p></div></div></div></section>
 <section><div class="wrap split start"><div class="txt"><h2 class="t-section">Open every screen, or just ask.</h2><p><b>Full workspace.</b> Work directly in the documents, timeline, analysis and tasks.</p><p><b>Simple mode.</b> Type what you need in a chat on the case page.</p><p>Publius runs in our cloud or in a private cloud for your firm. On-premise installation is planned for Q2 2027. <a href="/hosting/">Compare hosting options</a>.</p></div><div class="box pad"><h3 class="t-card">Who does what</h3><ul><li class="who"><b>Attorney</b><span>Checks facts against sources, researches, edits drafts and decides</span></li><li class="who"><b>Paralegal</b><span>Loads files, reviews the timeline and prepares documents</span></li><li class="who"><b>Office manager</b><span>Follows tasks and deadlines, and manages the account</span></li><li class="who"><b>IT contact, if you have one</b><span>Reviews hosting and security with our team</span></li></ul></div></div></section>
 </div>
-<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p><h2 class="t-section">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What should we bring first?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">One active matter with more documents than you can hold in your head.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can Publius miss something?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Unclear scans, handwriting and vague dates are harder to read. Review the timeline against the key documents.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can we upload medical records?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Contact us first. Work on agreements covering health data is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is every feature in every plan?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Not every one. Premium adds case law and cite checks, Clio, Google and Outlook, and playbook tasks and deadlines. The MCP connector comes with annual billing or Private Cloud. <a class="text-foreground underline underline-offset-2" href="/pricing/">See plans</a>.</p></div></div></div></div></section>
-<section class="pbc"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="t-section">Bring one matter. See what Publius finds.</h2><p class="mt-5 text-[17px] leading-relaxed max-w-xl">Start with one real question. Pilots are paid, and we agree on the price before starting.</p></div><div class="md:col-span-4 md:text-right"><div class="go"><svg class="bgl" width="230" height="10" aria-hidden="true" focusable="false"><path class="up" d="M115 -900V-26Q115 24 165 24H2400" fill="none" stroke="#F0E2C3" stroke-width="68"/><path class="side" d="M-1200 24H2400" fill="none" stroke="#F0E2C3" stroke-width="68"/><g class="up" fill="none" stroke="#B08A3E" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="M115 -900V-26Q115 24 165 24H2400"/><g fill="#FFFDF8" stroke="#989590"><g transform="translate(85 -147)"><path d="M8 0H42L60 18V70Q60 78 52 78H8Q0 78 0 70V8Q0 0 8 0Z"/><path d="M42 0V12Q42 18 48 18H60M13 34H47M18 54L27 63L44 46"/></g></g></g></svg><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap hover:opacity-85" href="/demo/"><span>Request a Pilot</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></div></section></main>
+<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="t-label text-muted-foreground mb-5">Common Questions</p><h2 class="t-section">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What should we bring first?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">One active matter with more documents than you can hold in your head.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can Publius miss something?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Unclear scans, handwriting and vague dates are harder to read. Review the timeline against the key documents.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can we upload medical records?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Contact us first. Work on agreements covering health data is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is every feature in every plan?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Not every one. Premium adds case law and cite checks, Clio, Google and Outlook, and playbook tasks and deadlines. The MCP connector comes with annual billing or Private Cloud. <a class="text-foreground underline underline-offset-2" href="/pricing/">See plans</a>.</p></div></div></div></div></section>
+<section class="pbc"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="t-section">Bring one matter. See what Publius finds.</h2><p class="t-lead mt-5 max-w-xl">Start with one real question. Pilots are paid, and we agree on the price before starting.</p></div><div class="md:col-span-4 md:text-right"><div class="go"><svg class="bgl" width="230" height="10" aria-hidden="true" focusable="false"><path class="up" d="M115 -900V-26Q115 24 165 24H2400" fill="none" stroke="#F0E2C3" stroke-width="68"/><path class="side" d="M-1200 24H2400" fill="none" stroke="#F0E2C3" stroke-width="68"/><g class="up" fill="none" stroke="#B08A3E" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"><path d="M115 -900V-26Q115 24 165 24H2400"/><g fill="#FFFDF8" stroke="#989590"><g transform="translate(85 -147)"><path d="M8 0H42L60 18V70Q60 78 52 78H8Q0 78 0 70V8Q0 0 8 0Z"/><path d="M42 0V12Q42 18 48 18H60M13 34H47M18 54L27 63L44 46"/></g></g></g></svg><a class="t-button inline-flex items-center justify-center gap-2 rounded-[2px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap hover:opacity-85" href="/demo/"><span>Request a Pilot</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></div></section></main>
 <!-- Footer with link columns (R4) -->
 <footer class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5;border-top:1px solid rgba(255,255,255,0.1)">
 <div style="max-width:1240px;margin:0 auto;padding:80px 24px;box-sizing:border-box">

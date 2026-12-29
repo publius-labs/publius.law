@@ -61,6 +61,7 @@ PAGES = [
     ("playbook/index.html", "/playbook/", "Playbook: Know What Comes Next in Every Case | Publius", "WebPage", [("Playbook", "/playbook/")]),
     ("practice/index.html", "/practice/", "Practice Areas | Case Intelligence by Publius", "CollectionPage", [("Practice Areas", "/practice/")]),
     ("practice/litigation/index.html", "/practice/litigation/", "Litigation Software for Small Law Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Litigation", "/practice/litigation/")]),
+    ("practice/personal-injury/index.html", "/practice/personal-injury/", "Personal Injury Software for Small Law Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Personal Injury", "/practice/personal-injury/")]),
     ("practice/criminal-defense/index.html", "/practice/criminal-defense/", "Criminal Defense Case Software for Discovery | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Criminal Defense", "/practice/criminal-defense/")]),
     ("practice/immigration-law/index.html", "/practice/immigration-law/", "Immigration Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Immigration Law", "/practice/immigration-law/")]),
     ("practice/family-law/index.html", "/practice/family-law/", "Family Law Case Software for Small Firms | Publius", "WebPage", [("Practice Areas", "/practice/"), ("Family Law", "/practice/family-law/")]),
@@ -80,6 +81,7 @@ PAGES = [
 REBUILD_OG = {
     "legal-terms/index.html", "terms-of-service/index.html", "index.html", "about/index.html",
     "process/index.html", "playbook/index.html", "practice/index.html", "practice/litigation/index.html",
+    "practice/personal-injury/index.html",
     "practice/criminal-defense/index.html", "practice/immigration-law/index.html",
     "practice/family-law/index.html", "practice/estate-planning/index.html",
     "practice/bankruptcy/index.html",

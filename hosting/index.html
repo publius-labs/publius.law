@@ -22,7 +22,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <style>
 /* hosting page */
 .ho-sprite{position:absolute;width:0;height:0;overflow:hidden}
-.hx{--ink:#0F0D0B;--mut:oklch(42% .005 70);--line:oklch(86% .005 80);--sep:#211808;color:var(--ink);font-size:16px;line-height:1.625}
+.hx{--ink:#0F0D0B;--mut:#4F4D4A;--line:oklch(86% .005 80);--sep:#211808;color:var(--ink);font-size:16px;line-height:1.6}
 .hx *{box-sizing:border-box;min-width:0}
 .hx a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .hx [id]{scroll-margin-top:90px}
@@ -34,14 +34,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx h2{margin-top:16px;max-width:860px}
 
 .hx p{margin:0}
-.hx .eye{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.hx .eye{color:var(--mut);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;line-height:1.5}
 .hx .lead{font-size:18px;color:var(--mut);max-width:680px;margin-top:28px}
-.hx .small{font-size:14px;color:var(--mut);margin-top:24px;max-width:760px}
+.hx .small{font-size:14px;color:var(--mut);margin-top:24px;max-width:760px;line-height:1.5}
 .hx>section{padding-top:88px;padding-bottom:88px}
 .hx>.dark,.hx>.tint{padding-left:0;padding-right:0}
 .hx>.notewrap{padding-top:0;padding-bottom:0}
 .hx .dark{background:linear-gradient(#1a1408,#211808 45%,#1a1206);color:#FAFAF5}
-.hx .dark .eye,.hx .dark .small{color:rgba(250,250,245,.65)}
+.hx .dark .eye,.hx .dark .small{color:rgba(250,250,245,.8)}
 .hx .tint{background:#F2EFE8}
 .hx .three{list-style:none;padding:0;margin:56px 0 0;display:grid;gap:48px 28px}
 .hx .three svg{display:block;width:100%;height:auto;border-radius:2px}
@@ -49,7 +49,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx .three h2+p{margin-top:12px;color:var(--mut)}
 .hx .price{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
 .hx .price b{font-weight:600}
-.hx .st{margin-top:20px;font-size:14px;display:flex;gap:10px;align-items:center}
+.hx .st{margin-top:20px;font-size:14px;display:flex;gap:10px;align-items:center;line-height:1.5}
 .hx .st::before{content:"";width:10px;height:10px;border:2px solid var(--ink);border-radius:50%;flex:none}
 .hx .st.on::before{background:var(--ink)}
 .hx .flow{list-style:none;padding:0;margin:48px 0 0}
@@ -59,18 +59,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx .flow>.end::after{display:none}
 .hx .flow>.end::before{background:#FAFAF5}
 .hx .flow>.end{padding-bottom:0}
-.hx .q p,.hx .a p{margin-top:6px;font-size:15.5px;color:rgba(250,250,245,.7)}
+.hx .q p,.hx .a p{margin-top:6px;font-size:16px;color:rgba(250,250,245,.8)}
 .hx .a{border:1px solid rgba(250,250,245,.45);border-radius:2px;padding:18px 22px}
 .hx .a.pick{background:#FAFAF5;color:var(--ink)}
 .hx .a.pick p{color:var(--mut)}
-.hx .yes{font-size:15px}
+.hx .yes{font-size:14px;line-height:1.5}
 .hx .end .yes{display:none}
 .hx .who{margin-top:48px;display:grid;gap:6px}
 .hx .who>div{display:grid;gap:6px}
 .hx .who .hd{display:none}
 .hx .who [role=rowheader]{font-weight:500;padding-top:18px}
-.hx .who [role=cell]{padding:12px 16px;border:1px solid var(--ink);border-radius:2px;font-size:15px;line-height:1.45}
-.hx .who [role=cell]::before{content:attr(data-o);display:block;font-size:13px;opacity:.75}
+.hx .who [role=cell]{padding:12px 16px;border:1px solid var(--ink);border-radius:2px;font-size:14px;line-height:1.5}
+.hx .who [role=cell]::before{content:attr(data-o);display:block;font-size:14px;opacity:.75;line-height:1.5}
 .hx .who .p{background:var(--sep);color:#FAFAF5}
 .hx .who .f{background:#fff}
 .hx .who .tx [role=cell]{border-color:var(--line)}
@@ -78,20 +78,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx .cost>div{display:grid;gap:8px}
 
 .hx .b{display:grid;gap:8px}
-.hx .b p{display:flex;align-items:center;gap:10px;font-size:15px;height:26px}
+.hx .b p{display:flex;align-items:center;gap:10px;font-size:14px;height:26px;line-height:1.5}
 .hx .b i{display:block;height:26px;flex:none}
 .hx .c,.hx .b .c{background:#B8B1A4}
 .hx .ff{background:#0F0D0B}
 .hx .pa{background:#6E604E}
 .hx .b .ff+.pa{margin-left:-8px}
-.hx .key{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14px;margin-top:28px}
+.hx .key{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:14px;margin-top:28px;line-height:1.5}
 .hx .key span{display:flex;gap:8px;align-items:center}
 .hx .key i{width:16px;height:16px}
 .hx .sys{list-style:none;padding:0;margin:48px 0 0}
 .hx .sys li{display:grid;margin-bottom:20px}
 .hx .sys b,.hx .sys span{display:block}
 .hx .sys b{font-weight:500}
-.hx .sys span{color:var(--mut);font-size:15px}
+.hx .sys span{color:var(--mut);font-size:14px;line-height:1.5}
 .hx .sys li>div:first-child{border:2px solid var(--ink);background:#fff;padding:18px 20px}
 .hx .sys li>div:last-child{background:var(--sep);color:#FAFAF5;padding:18px 20px}
 .hx .time{list-style:none;padding:0;margin:56px 0 0;display:grid;gap:36px}
@@ -100,7 +100,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx .time>.now{border-top-style:solid;border-color:#FAFAF5}
 .hx .time>.now::before{background:#FAFAF5}
 .hx .time ul{padding:0;margin:14px 0 0;list-style:none}
-.hx .time ul li{padding:8px 0;color:rgba(250,250,245,.8);font-size:15.5px;line-height:1.5}
+.hx .time ul li{padding:8px 0;color:rgba(250,250,245,.8);font-size:16px;line-height:1.6}
 @media(min-width:800px){.hx .three{grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(5,auto)}
 .hx .three>li{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0}
 .hx .three{row-gap:0}
@@ -122,7 +122,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .hx .sys li>div:last-child{display:flex;align-items:center;padding-left:32px}
 .hx .time{grid-template-columns:1.25fr 1.1fr .9fr;gap:0}
 .hx .time>li{padding-right:32px}}
-.hx .flow>li:not(.end)>.q::after{content:"No";position:absolute;left:0;bottom:4px;background:#1f1709;font-size:14px;line-height:1.4;padding:2px 0;z-index:1}
+.hx .flow>li:not(.end)>.q::after{content:"No";position:absolute;left:0;bottom:4px;background:#1f1709;font-size:14px;line-height:1.5;padding:2px 0;z-index:1}
 .hx .sys .hd{display:none}
 @media(max-width:799px){.hx .who>div:not(.tx):not(.hd){grid-template-columns:repeat(3,1fr)}
 .hx .who>div:not(.tx)>[role=rowheader]{grid-column:1/-1}
@@ -254,7 +254,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <p class="small">These are plans, and dates may change.</p>
 </div></section>
 </div>
-<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p><h2 class="t-section">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is Private Cloud more secure than In-Cloud?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">It gives you more separation. In-Cloud data is encrypted and each client workspace is isolated. Private Cloud adds an environment used only by your firm. Which one you need depends on your obligations.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can we upload medical records?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Contact us first, whichever option you choose. Our work on agreements covering health data is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is case data sent to outside AI providers?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Only when your firm asks for it, for example by connecting its own AI assistant.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens to our data if we leave?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">You have 30 days to export it. After that it is deleted from active systems, and encrypted backup copies expire within 90 days, unless the law requires us to keep something longer.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is Publius SOC 2 certified?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">No. The Type I audit is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can you complete our security questionnaire?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Send it to <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p></div></div></div></div></section><section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="t-section text-[#FAFAF5]">Not sure which one fits?</h2><p class="mt-5 text-[17px] text-white/70 leading-relaxed max-w-xl">Send us the client or policy requirement you have to meet, and we will talk through the options.</p></div><div class="md:col-span-4 md:text-right"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" href="/contact/"><span>Discuss Hosting</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section></main>
+<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12"><div class="md:col-span-4"><p class="t-label text-muted-foreground mb-5">Common Questions</p><h2 class="t-section">Frequently asked</h2></div><div class="md:col-span-8"><div class="border-t border-[var(--hairline)]"><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is Private Cloud more secure than In-Cloud?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">It gives you more separation. In-Cloud data is encrypted and each client workspace is isolated. Private Cloud adds an environment used only by your firm. Which one you need depends on your obligations.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can we upload medical records?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Contact us first, whichever option you choose. Our work on agreements covering health data is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is case data sent to outside AI providers?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Only when your firm asks for it, for example by connecting its own AI assistant.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">What happens to our data if we leave?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">You have 30 days to export it. After that it is deleted from active systems, and encrypted backup copies expire within 90 days, unless the law requires us to keep something longer.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Is Publius SOC 2 certified?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">No. The Type I audit is planned for Q1 2027.</p></div><div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">Can you complete our security questionnaire?</h3><p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">Yes. Send it to <a class="text-foreground underline underline-offset-2" href="mailto:info@publius.law">info@publius.law</a>.</p></div></div></div></div></section><section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end"><div class="md:col-span-8"><h2 class="t-section text-[#FAFAF5]">Not sure which one fits?</h2><p class="t-lead mt-5 t-dark max-w-xl">Send us the client or policy requirement you have to meet, and we will talk through the options.</p></div><div class="md:col-span-4 md:text-right"><a class="t-button inline-flex items-center justify-center gap-2 rounded-[2px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" href="/contact/"><span>Discuss Hosting</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section></main>
 <!-- Footer with link columns (R4) -->
 <footer class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5;border-top:1px solid rgba(255,255,255,0.1)">
 <div style="max-width:1240px;margin:0 auto;padding:80px 24px;box-sizing:border-box">

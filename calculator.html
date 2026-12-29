@@ -111,11 +111,11 @@
       <section class="relative overflow-hidden bg-[var(--ink)]">
         <div class="absolute inset-0" style="background:linear-gradient(180deg, rgba(10,10,10,0.65) 0%, rgba(10,10,10,0.55) 50%, rgba(10,10,10,0.7) 100%)"></div>
         <div class="relative container-x min-h-[40vh] py-24 flex flex-col justify-end">
-          <p class="eyebrow text-[#FAFAF5]/75 mb-6">Calculator</p>
+          <p class="t-label t-dark mb-6">Calculator</p>
           <h1 class="t-title text-[#FAFAF5]">
             Cost of manual labor per month.
           </h1>
-          <p class="mt-6 max-w-2xl text-[17px] leading-relaxed text-[#FAFAF5]/80">
+          <p class="t-lead mt-6 max-w-2xl t-dark">
             Compare staff document review costs against Publius subscription tiers and see your estimated return on investment.
           </p>
         </div>
@@ -128,93 +128,93 @@
             <!-- Inputs -->
             <div class="bg-[var(--ivory)] p-8 md:p-12 space-y-10">
               <div>
-                <label for="billable-staff" class="eyebrow text-muted-foreground">Number of employees</label>
+                <label for="billable-staff" class="t-label text-muted-foreground">Number of employees</label>
                 <input type="number" id="billable-staff" name="billable-staff" value="3" min="0" step="1"
                   class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
               </div>
 
               <div>
                 <div class="flex justify-between items-baseline">
-                  <label for="daily-hours" class="eyebrow text-muted-foreground">Hours spent per day</label>
+                  <label for="daily-hours" class="t-label text-muted-foreground">Hours spent per day</label>
                   <span id="daily-hours-value" class="font-serif text-xl">0 hours</span>
                 </div>
                 <input type="range" id="daily-hours" name="daily-hours" min="0" max="8" step="0.5" value="0" class="mt-4">
               </div>
 
               <div>
-                <label for="hourly-rate" class="eyebrow text-muted-foreground">Hourly rate ($)</label>
+                <label for="hourly-rate" class="t-label text-muted-foreground">Hourly rate ($)</label>
                 <input type="number" id="hourly-rate" name="hourly-rate" value="70" min="0" step="10"
                   class="calc-number mt-3 w-full bg-transparent border-b border-foreground/30 py-3 text-[15px] font-serif text-2xl focus:outline-none focus:border-foreground">
               </div>
 
               <div>
                 <div class="flex justify-between items-baseline">
-                  <label for="documents-per-hour" class="eyebrow text-muted-foreground">Documents you process per hour</label>
+                  <label for="documents-per-hour" class="t-label text-muted-foreground">Documents you process per hour</label>
                   <span id="documents-per-hour-value" class="font-serif text-xl">1 document</span>
                 </div>
                 <input type="range" id="documents-per-hour" name="documents-per-hour" min="0" max="7" step="1" value="0" class="mt-4">
               </div>
 
               <div>
-                <p class="eyebrow text-muted-foreground mb-4">Publius plan</p>
+                <p class="t-label text-muted-foreground mb-4">Publius plan</p>
                 <div class="grid grid-cols-2 gap-px bg-[var(--hairline)] border border-[var(--hairline)]">
                   <button type="button" class="tier-btn active p-5 text-center" data-tier="solo" data-price="249">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Solo</span>
+                    <span class="t-label block">Solo</span>
                     <span class="tier-price block font-serif text-2xl mt-1">$249</span>
-                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
+                    <span class="t-note block mt-1 opacity-70">a month, billed annually</span>
                   </button>
                   <button type="button" class="tier-btn p-5 text-center" data-tier="premium" data-price="349">
-                    <span class="block text-[12px] uppercase tracking-[0.1em]">Premium</span>
+                    <span class="t-label block">Premium</span>
                     <span class="tier-price block font-serif text-2xl mt-1">$349</span>
-                    <span class="block text-[12px] mt-1 opacity-70">a month, billed annually</span>
+                    <span class="t-note block mt-1 opacity-70">a month, billed annually</span>
                   </button>
                 </div>
-                <p class="mt-4 text-[13px] text-muted-foreground leading-relaxed">Both plans are for one attorney. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
+                <p class="t-note mt-4 text-muted-foreground">Both plans are for one attorney. <a href="/pricing/" class="text-foreground underline underline-offset-2">See pricing</a>.</p>
               </div>
 
               <button type="button" id="reset-button"
-                class="w-full border border-foreground/30 py-3 text-[13px] uppercase tracking-[0.12em] hover:bg-foreground hover:text-background transition-colors">
+                class="t-button w-full border border-foreground/30 py-3 hover:bg-foreground hover:text-background transition-colors">
                 Reset calculator
               </button>
             </div>
 
             <!-- Results -->
             <div class="bg-[var(--ivory)] p-8 md:p-12 flex flex-col">
-              <p class="eyebrow text-muted-foreground mb-8">Results</p>
+              <p class="t-label text-muted-foreground mb-8">Results</p>
 
               <div class="text-center pb-10 border-b border-[var(--hairline)]">
-                <p class="text-[13px] uppercase tracking-[0.14em] text-muted-foreground">Estimated monthly cost</p>
+                <p class="t-label text-muted-foreground">Estimated monthly cost</p>
                 <p id="revenue-increase" class="font-serif mt-3" style="font-size:clamp(40px, 6vw, 56px);letter-spacing:-0.02em">$0</p>
               </div>
 
               <dl class="mt-8 space-y-0 flex-1">
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Monthly admin hours saved</dt>
+                  <dt class="t-note text-muted-foreground">Monthly admin hours saved</dt>
                   <dd id="admin-hours-saved" class="font-serif text-xl">0 hours</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Your staff documents processed</dt>
+                  <dt class="t-note text-muted-foreground">Your staff documents processed</dt>
                   <dd id="user-documents" class="font-serif text-xl">0</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Cost per document (staff)</dt>
+                  <dt class="t-note text-muted-foreground">Cost per document (staff)</dt>
                   <dd id="labor-cost-per-doc" class="font-serif text-xl">$0.00</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Total cost for staff processing</dt>
+                  <dt class="t-note text-muted-foreground">Total cost for staff processing</dt>
                   <dd id="total-staff-cost" class="font-serif text-xl">$0</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-4 border-b border-[var(--hairline)]">
-                  <dt class="text-[14px] text-muted-foreground">Monthly Publius subscription</dt>
+                  <dt class="t-note text-muted-foreground">Monthly Publius subscription</dt>
                   <dd id="monthly-cost" class="font-serif text-xl">$249</dd>
                 </div>
                 <div class="flex justify-between items-baseline py-6">
-                  <dt class="text-[14px] uppercase tracking-[0.1em] text-foreground">Return on investment</dt>
+                  <dt class="t-label text-foreground">Return on investment</dt>
                   <dd id="roi" class="font-serif text-3xl">0x</dd>
                 </div>
               </dl>
 
-              <a href="/demo/" class="mt-8 inline-flex items-center justify-center gap-2 bg-[#0A0A0A] text-[#FAFAF5] rounded-[2px] px-7 py-[14px] text-[14px] uppercase tracking-[0.04em] hover:opacity-85 transition-opacity w-full md:w-auto text-center">
+              <a href="/demo/" class="t-button mt-8 inline-flex items-center justify-center gap-2 bg-[#0A0A0A] text-[#FAFAF5] rounded-[2px] px-7 py-[14px] hover:opacity-85 transition-opacity w-full md:w-auto text-center">
                 Request a demo <span aria-hidden="true">→</span>
               </a>
             </div>
