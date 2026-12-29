@@ -43,13 +43,13 @@ def hero(back, eyebrow, h1, lead):
     mt = "mt-10 " if back else ""
     return (f'<section class="container-x pt-24 pb-20 border-b border-[var(--hairline)]">{back_html}'
             f'<p class="eyebrow {mt}text-muted-foreground">{E(eyebrow)}</p>'
-            f'<h1 class="font-serif mt-6 text-[clamp(44px,6.5vw,84px)] leading-[0.98] tracking-[-0.03em] max-w-4xl">{E(h1)}</h1>'
+            f'<h1 class="t-title mt-6 max-w-4xl">{E(h1)}</h1>'
             f'<p class="mt-10 max-w-2xl text-lg leading-relaxed text-muted-foreground">{lead}</p></section>')
 
 
 def cards(eyebrow, items):
     cells = "".join(
-        f'<div class="bg-[var(--ivory)] p-10"><h3 class="font-serif text-2xl tracking-[-0.01em]">{E(t)}</h3>'
+        f'<div class="bg-[var(--ivory)] p-10"><h3 class="t-card">{E(t)}</h3>'
         f'<p class="mt-4 text-muted-foreground leading-relaxed">{d}</p></div>' for t, d in items)
     return (f'<section class="container-x py-24"><p class="eyebrow text-muted-foreground">{E(eyebrow)}</p>'
             f'<div class="mt-12 grid gap-px bg-[var(--hairline)] md:grid-cols-3 border border-[var(--hairline)]">{cells}</div></section>')
@@ -59,7 +59,7 @@ def listing(eyebrow, h2, items):
     lis = "".join(f'<li class="py-6 text-xl leading-snug">{i}</li>' for i in items)
     return (f'<section class="container-x pb-32"><div class="grid md:grid-cols-12 gap-12 border-t border-[var(--hairline)] pt-16">'
             f'<div class="md:col-span-4"><p class="eyebrow text-muted-foreground">{E(eyebrow)}</p>'
-            f'<h2 class="font-serif mt-6 text-4xl tracking-[-0.02em]">{E(h2)}</h2></div>'
+            f'<h2 class="t-section mt-6">{E(h2)}</h2></div>'
             f'<ul class="md:col-span-8 divide-y divide-[var(--hairline)]">{lis}</ul></div></section>')
 
 
@@ -69,7 +69,7 @@ def faq(items):
         f'<p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">{a}</p></div>' for q, a in items)
     return ('<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12">'
             '<div class="md:col-span-4"><p class="eyebrow text-muted-foreground mb-5">Common Questions</p>'
-            '<h2 class="font-serif" style="font-size:clamp(32px, 3.8vw, 52px);letter-spacing:-0.025em;line-height:1.05">Frequently asked</h2></div>'
+            '<h2 class="t-section">Frequently asked</h2></div>'
             f'<div class="md:col-span-8"><div class="border-t border-[var(--hairline)]">{qs}</div></div></div></section>')
 
 
@@ -83,7 +83,7 @@ def related(eyebrow, links):
 
 def cta(h2, sub, label, href):
     return ('<section class="bg-sepia-dark text-[#FAFAF5]"><div class="container-x py-24 md:py-32"><div class="grid md:grid-cols-12 gap-10 items-end">'
-            f'<div class="md:col-span-8"><h2 class="font-serif text-[#FAFAF5]" style="font-size:clamp(34px, 4.4vw, 60px);letter-spacing:-0.025em;line-height:1.05">{E(h2)}</h2>'
+            f'<div class="md:col-span-8"><h2 class="t-section text-[#FAFAF5]">{E(h2)}</h2>'
             f'<p class="mt-5 text-[17px] text-white/70 leading-relaxed max-w-xl">{sub}</p></div>'
             '<div class="md:col-span-4 md:text-right"><a class="inline-flex items-center justify-center gap-2 rounded-[2px] font-medium uppercase tracking-[0.04em] text-[14px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#FAFAF5] text-[#0A0A0A] hover:opacity-85" '
             f'href="{href}"><span>{E(label)}</span><span aria-hidden="true" class="ml-1">→</span></a></div></div></div></section>')
@@ -108,7 +108,7 @@ PAGES = {
                 ("Independent assessment", "Publius completed the Google CASA security assessment in December 2026."),
             ]),
             listing("What is in progress", "Plans, with dates that may change.", [
-                "SOC 2. Publius is not yet SOC 2 certified or attested. The Type I audit is planned for Q1 2027.",
+                "SOC 2. The Type I audit is planned for Q1 2027.",
                 "AWS. Case files are stored on AWS today. Other parts of the service are still moving there, with that work planned for Q1 2027.",
                 "Health records. Work on agreements covering health data is planned for Q1 2027. Contact us before uploading medical records.",
                 "Publius does not send your case data to outside AI providers unless your firm asks us to. For example, your firm may choose to connect its own AI assistant.",
@@ -167,7 +167,7 @@ PAGES = {
                 ("Where are the plan prices?",
                  f"Solo is $249 a month billed annually, or $299 month to month. Premium is $349 a month billed annually, or $399 month to month. See {LINK('/pricing/', 'Pricing')} and {LINK('/get-started/', 'Get Started')}."),
                 ("What is the holiday offer?",
-                 "New customers who sign up by January 15, 2027 get the first 30 days at $0. You add a card when you create your account. Cancel before the 30 days end and you pay nothing. After that you pay the regular price of your plan. Data export is not included."),
+                 "Your plan is $0 for 30 days. After that you pay its regular price, the one crossed out on the plan. You add a card when you create your account. Cancel before the trial ends and you pay nothing."),
                 ("Who are pilots for?",
                  "Solo practitioners and small litigation firms handling document-heavy matters, civil and criminal."),
                 ("How long does it take to get started?",

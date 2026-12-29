@@ -10,15 +10,15 @@
 - Data handling: client data is encrypted in transit and at rest; each client workspace is isolated; case data is never used to train models. Case files are stored in Amazon S3. Case data does not go to outside AI providers unless the firm asks for it, for example by connecting its own AI assistant.
 - MCP connector: available now, read-only, included with annual billing or Private Cloud.
 - Intake: firms can upload emails, photos, archives and scans, and connect Clio, Google and Outlook.
-- Compliance: Publius is not yet SOC 2 certified or attested. The Type I audit is planned for Q1 2027. Publius completed the Google CASA security assessment in December 2026.
+- Compliance: The SOC 2 Type I audit is planned for Q1 2027. Publius completed the Google CASA security assessment in December 2026.
 - Company: Publius Legal Inc. (Delaware C-corp), founded February 27, 2026. Founder and CEO: Edward Kabatsky. Jason Tate is Head of Growth.
-- Pricing: Solo is $249 a month billed annually ($2,988 a year), or $299 month to month. Premium is $349 a month billed annually ($4,188 a year), or $399 month to month. Both are for one attorney; larger firms contact Publius. New customers who sign up by January 15, 2027 get the first 30 days at $0. You add a card when you create your account. Cancel before the 30 days end and you pay nothing. After that you pay the regular price of your plan. Data export is not included. Prices are subject to change. Plans are listed at https://publius.law/pricing/ and https://publius.law/get-started/.
+- Pricing: Solo is $249 a month billed annually ($2,988 a year), or $299 month to month. Premium is $349 a month billed annually ($4,188 a year), or $399 month to month. Both are for one attorney; larger firms contact Publius. Your plan is $0 for 30 days. After that you pay its regular price, the one crossed out on the plan. You add a card when you create your account. Cancel before the trial ends and you pay nothing. Plans are listed at https://publius.law/pricing/ and https://publius.law/get-started/.
 
 ## Core pages
 
 - [Homepage](https://publius.law/): From raw client data to court-ready work.
-- [How It Works](https://publius.law/process/): How a case moves through Publius, from files to a playbook.
-- [Playbook](https://publius.law/playbook/): A plan for the whole case, built for the type of case, the state and the court, with documents, dates and email for each step.
+- [How It Works](https://publius.law/process/): How a case moves through Publius, from files to a checked draft.
+- [Playbook](https://publius.law/playbook/): A case’s tasks, deadlines and documents in one plan, with attorney approval before anything goes out.
 - [Hosting](https://publius.law/hosting/): In-Cloud, Private Cloud and On-Premise options.
 - [Security](https://publius.law/security/): Encryption, isolated workspaces, AI processing, hosting, retention and deletion. SOC 2 Type I audit planned for Q1 2027.
 - [Pricing](https://publius.law/pricing/): Solo and Premium plans, add-on capacity, Private Cloud and On-Premise.
@@ -35,7 +35,6 @@
 - [Immigration Law](https://publius.law/practice/immigration-law/)
 - [Family Law](https://publius.law/practice/family-law/)
 - [Estate Planning](https://publius.law/practice/estate-planning/)
-- [Employment Law](https://publius.law/practice/employment-law/)
 - [Bankruptcy](https://publius.law/practice/bankruptcy/)
 
 ## Optional
