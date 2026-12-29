@@ -27,6 +27,8 @@ MUTED = "color:oklch(0.42 0.005 70)"
 def shell():
     raw = SHELL.read_text(encoding="utf-8")
     head = raw[: raw.index("<!-- seo:begin -->")]
+    # The practice pages carry their own scoped styles; the generated pages don't need them.
+    head = re.sub(r"\n/\* practice:begin \*/.*?/\* practice:end \*/\n", "", head, flags=re.S)
     head = re.sub(r"<title>.*?</title>", "<title>@@TITLE@@</title>", head, flags=re.S)
     head = re.sub(r'<meta content="[^"]*" name="description"/>', '<meta content="@@DESC@@" name="description"/>', head)
     body = raw[raw.index("</head>"):]
@@ -65,8 +67,8 @@ def listing(eyebrow, h2, items):
 
 def faq(items):
     qs = "".join(
-        f'<div class="border-b border-[var(--hairline)] py-6"><h3 class="font-serif text-[20px] md:text-[22px] tracking-tight">{E(q)}</h3>'
-        f'<p class="mt-3 text-[15px] leading-relaxed text-muted-foreground">{a}</p></div>' for q, a in items)
+        f'<div class="border-b border-[var(--hairline)] py-6"><h3 class="t-question">{E(q)}</h3>'
+        f'<p class="t-body mt-3 text-muted-foreground">{a}</p></div>' for q, a in items)
     return ('<section class="container-x py-28 border-t border-[var(--hairline)]"><div class="grid md:grid-cols-12 gap-12">'
             '<div class="md:col-span-4"><p class="t-label text-muted-foreground mb-5">Common Questions</p>'
             '<h2 class="t-section">Frequently asked</h2></div>'

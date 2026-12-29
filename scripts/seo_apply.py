@@ -74,6 +74,7 @@ PAGES = [
     ("security/index.html", "/security/", "Security and Data Handling for Law Firms | Publius", "WebPage", [("Security", "/security/")]),
     ("pricing/index.html", "/pricing/", "Publius Pricing | Plans for Solo and Small Law Firms", "WebPage", [("Pricing", "/pricing/")]),
     ("get-started/index.html", "/get-started/", "Get Started — Create Your Publius Account | Publius", "WebPage", [("Get Started", "/get-started/")]),
+    ("qr/index.html", "/qr/", "Scan to Get Started | Publius", "WebPage", [("QR", "/qr/")]),
     ("legal-terms/index.html", "/legal-terms/", None, "WebPage", [("Legal Terms", "/legal-terms/")]),
     ("terms-of-service/index.html", "/terms-of-service/", None, "WebPage", [("Terms of Service", "/terms-of-service/")]),
 ]
@@ -87,7 +88,7 @@ REBUILD_OG = {
     "practice/bankruptcy/index.html",
     "news/index.html", "contact/index.html", "demo/index.html",
     "hosting/index.html", "security/index.html",
-    "pricing/index.html", "get-started/index.html",
+    "pricing/index.html", "get-started/index.html", "qr/index.html",
 }
 # Internal calculators stay out of search indexes. Investor and competition pages were removed from the public site.
 NOINDEX = ["ROI.html", "calculator.html"]
@@ -161,8 +162,8 @@ def faq_pairs(body):
     if pairs:
         return pairs
     for q, a in re.findall(
-        r'<h3 class="font-serif text-\[20px\] md:text-\[22px\] tracking-tight">(.*?)</h3>\s*'
-        r'<p class="mt-3 text-\[15px\] leading-relaxed text-muted-foreground">(.*?)</p>',
+        r'<h3 class="t-question">(.*?)</h3>\s*'
+        r'<p class="t-body mt-3 text-muted-foreground">(.*?)</p>',
         body,
         re.S,
     ):

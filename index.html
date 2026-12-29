@@ -97,18 +97,123 @@ details[open] summary::after{content:"–"}
 
 
 <!-- One case, start to finish -->
-<section style="padding:clamp(96px,10vw,144px) 0;background:oklch(0.985 0.005 85)">
-<div style="max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">One case, start to finish</p>
-<h2 class="t-section" style="margin:0">From the first upload to trial prep.</h2>
-<div style="margin-top:56px;display:grid;gap:1px;background:oklch(0.86 0.005 80);border:1px solid oklch(0.86 0.005 80)">
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><p class="t-card" style="margin:0">1. Bring the case in</p><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">Cases rarely arrive organized. Publius reads emails, photos, archives and scans, and connects to the tools your firm already uses, including Clio, Google and Outlook. An MCP connector lets you ask about a case from an AI assistant such as Claude.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><p class="t-card" style="margin:0">2. Understand what happened</p><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">Publius finds the people, events and relationships in the file and places them on a chronology. Each event carries its exact quote and page.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><p class="t-card" style="margin:0">3. Build the argument</p><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">See the facts, claims, damages and risks in one view. Research case law beside the record, and check that the cases you cite exist.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><p class="t-card" style="margin:0">4. Prepare the work</p><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">Draft from templates and forms using details from the case file, then send documents for signature.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><p class="t-card" style="margin:0">5. Keep it moving</p><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">A playbook turns the case into tasks and deadlines, so everyone knows what comes next.</p></div>
+<style>
+.hs{--ink:#0F0D0B;--mut:#4F4D4A;--line:#D9D5CD;padding:clamp(88px,9vw,128px) 0 clamp(64px,7vw,96px);background:oklch(0.985 0.005 85);color:var(--ink)}
+.hs *{box-sizing:border-box;min-width:0}
+.hs .in{max-width:1240px;margin:0 auto;padding:0 24px}
+.hs h2,.hs h3,.hs p,.hs ol,.hs ul{margin:0;padding:0;list-style:none}
+.hs b{font-weight:600}
+.hs .mut{color:var(--mut)}
+.hs .t-lead{margin-top:20px;max-width:600px;color:var(--mut)}
+.hs .step{display:grid;gap:32px;padding:56px 0;border-top:1px solid var(--line)}
+.hs .steps{margin-top:64px}
+.hs .num{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-size:44px;line-height:1;letter-spacing:-.02em;color:#6F4E12}
+.hs .step h3{margin-top:20px}
+.hs .say p{margin-top:14px;max-width:420px;color:var(--mut)}
+.hs .say .num{margin:0;color:#6F4E12}
+.hs p{text-wrap:pretty}
+.hs a.more{border-bottom:1px solid #989590;padding-bottom:1px;color:var(--ink)}
+.hs .frame{padding:clamp(14px,3vw,36px);border-radius:16px;background:linear-gradient(#F8F2E4,#F0E6D0)}
+.hs .view{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 20px 44px -24px rgba(26,20,8,.35)}
+.hs .bar{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;align-items:baseline;padding:14px 20px;border-bottom:1px solid var(--line);background:#FCFAF5}
+.hs .bar b{font-size:16px;line-height:1.5}
+.hs .r{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center;padding:14px 20px}
+.hs .r+.r,.hs .cells+.r{border-top:1px solid var(--line)}
+.hs .r>div{flex:1 1 130px}
+.hs .chip,.hs .src{display:inline-block;padding:3px 11px;font-size:14px;line-height:1.5}
+.hs .chip{border-radius:99px;background:#F0E2C3}
+.hs .chip.line{background:none;box-shadow:inset 0 0 0 1px #989590}
+.hs .src{border:1px solid var(--line);border-radius:8px;background:#FCFAF5;color:#6F4E12}
+.hs .time{padding:22px 20px 24px}
+.hs .time li{position:relative;padding:0 0 24px 32px}
+.hs .time li:last-child{padding-bottom:0}
+.hs .time li::before{content:"";position:absolute;left:5px;top:14px;bottom:-8px;width:2px;background:#E3CC99}
+.hs .time li:last-child::before{display:none}
+.hs .time li::after{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border-radius:50%;background:#D9B46A;border:1.75px solid #8A6A28}
+.hs .time .src{margin-top:8px}
+.hs .cells{display:grid;gap:1px;background:var(--line)}
+.hs .cells>div{padding:16px 20px;background:#fff}
+.hs .cells p{margin-top:4px}
+.hs .cells .src{margin-top:8px}
+.hs .blank{padding:5px 12px;border:1px dashed #989590;border-radius:8px}
+.hs .tick{flex:none!important;width:22px;height:22px}
+.hs .r .task{display:flex;gap:14px;align-items:center}
+.hs .close{display:grid;gap:28px 72px;margin-top:8px;padding:clamp(28px,4vw,48px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(#FCFAF5,#F8F2E4)}
+.hs .close p{margin-top:12px;color:var(--mut)}
+@media(min-width:560px){.hs .cells{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.hs .step{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:72px;align-items:center;padding:64px 0}.hs .close{grid-template-columns:1fr 1fr}}
+@media(max-width:599px){.hs .step{padding:44px 0}.hs .steps{margin-top:44px}}
+</style>
+<section class="hs" id="steps">
+<div class="in">
+<p class="t-label mut" style="margin:0 0 24px">One case, start to finish</p>
+<h2 class="t-section">From the first upload to trial prep.</h2>
+<p class="t-lead">Follow one collision case through Publius, from the files a client sends to the next deadline.</p>
+<ol class="steps">
+
+<li class="step">
+<div class="say"><p class="num" aria-hidden="true">01</p><h3 class="t-card">Bring the case in</h3><p class="t-body">Cases rarely arrive organized. Upload the emails, photos, scans and archives as they are, or bring them in from Clio, Google and Outlook. Publius reads each document and labels it by type.</p></div>
+<div class="frame"><div class="view t-body" role="group" aria-label="Four files from different places, each labeled by type">
+<div class="bar"><b>Case file</b><span class="t-note mut">As it arrived</span></div>
+<div class="r"><div><p>scan_0417.pdf</p><p class="t-note mut">Uploaded</p></div><span class="chip">Police report</span></div>
+<div class="r"><div><p>What I saw</p><p class="t-note mut">Email from Outlook</p></div><span class="chip">Witness statement</span></div>
+<div class="r"><div><p>Insurer_letter.pdf</p><p class="t-note mut">From Clio</p></div><span class="chip">Insurer letter</span></div>
+<div class="r"><div><p>scene.zip</p><p class="t-note mut">From Google Drive</p></div><span class="chip">Photos</span></div>
+</div></div>
+</li>
+
+<li class="step">
+<div class="say"><p class="num" aria-hidden="true">02</p><h3 class="t-card">Understand what happened</h3><p class="t-body">Publius finds the people, events and relationships in the file and places the events on a chronology. Each one carries its exact quote and page, so you can check it.</p></div>
+<div class="frame"><div class="view t-body" role="group" aria-label="A chronology of two events with quotes and pages">
+<div class="bar"><b>Chronology</b><span class="t-note mut">Quote and page for each event</span></div>
+<ul class="time">
+<li><p class="t-note mut">March 14, 2026</p><p><b>Rear-end collision</b></p><p>“Unit 2 struck Unit 1 from behind.”</p><span class="src">Police report, page 2</span><p style="margin-top:12px">“The van never braked.”</p><span class="src">Witness statement, page 1</span></li>
+<li><p class="t-note mut">May 20, 2026</p><p><b>Insurer acknowledges representation</b></p><p>“We reserve all rights.”</p><span class="src">Insurer letter, page 1</span></li>
+</ul>
+</div></div>
+</li>
+
+<li class="step">
+<div class="say"><p class="num" aria-hidden="true">03</p><h3 class="t-card">Build the argument</h3><p class="t-body">See the facts, claims, damages and risks in one view. Research case law beside the record, and check that the cases you cite exist.</p></div>
+<div class="frame"><div class="view t-body" role="group" aria-label="Facts, claims, damages and risks, with a cite check below">
+<div class="bar"><b>Analysis</b><span class="t-note mut">What helps and what hurts</span></div>
+<div class="cells">
+<div><b>Facts</b><p>The van driver was cited.</p><span class="src">Police report, page 3</span></div>
+<div><b>Claims</b><p>Negligence by the driver. Employer liability.</p></div>
+<div><b>Damages</b><p>Car damage and lost wages.</p></div>
+<div><b>Risks</b><p>The insurer reserved all rights.</p><span class="src">Insurer letter, page 1</span></div>
 </div>
-<p class="t-body" style="margin:28px 0 0;max-width:720px;color:#4F4D4A"><strong style="color:oklch(0.16 0.005 60)">You stay in charge.</strong> Publius does the organizing. The attorney checks the sources and makes the decisions.</p>
+<div class="r"><b>Cite check</b></div>
+<div class="r"><span>First case cited</span><b>Found</b></div>
+<div class="r"><span>Second case cited</span><b style="color:#9B2C1F">Not found</b></div>
+</div></div>
+</li>
+
+<li class="step">
+<div class="say"><p class="num" aria-hidden="true">04</p><h3 class="t-card">Prepare the work</h3><p class="t-body">Draft from templates and forms using details from the case file. Review the draft, then send it for signature.</p></div>
+<div class="frame"><div class="view t-body" role="group" aria-label="A demand letter with two details from the case file and one left for the attorney">
+<div class="bar"><b>Demand letter</b><span class="t-note mut">Draft from a template</span></div>
+<div class="r"><div><p class="t-note mut">Date of collision</p><p>March 14, 2026</p></div><span class="src">Police report, page 1</span></div>
+<div class="r"><div><p class="t-note mut">Defendant</p><p>Delmar Supply Co.</p></div><span class="src">Police report, page 1</span></div>
+<div class="r"><div><p class="t-note mut">Demand amount</p></div><span class="blank t-note mut">The attorney enters this</span></div>
+<div class="r" style="background:#FCFAF5"><span class="t-note mut">Next: attorney review, then signature</span></div>
+</div></div>
+</li>
+
+<li class="step">
+<div class="say"><p class="num" aria-hidden="true">05</p><h3 class="t-card">Keep it moving</h3><p class="t-body">A playbook turns the case into tasks and deadlines, so everyone knows what comes next.</p><p class="t-body"><a class="more" href="/playbook/">See what Playbook does</a></p></div>
+<div class="frame"><div class="view t-body" role="group" aria-label="Three tasks: one done, one due next, one waiting for the attorney">
+<div class="bar"><b>Playbook</b><span class="t-note mut">Tasks and deadlines</span></div>
+<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#D9B46A" stroke="#8A6A28" stroke-width="1.5"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#0F0D0B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><div><p>Send letter of representation</p><p class="t-note mut">April 15</p></div></div><span class="chip line">Done</span></div>
+<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#fff" stroke="#8A6A28" stroke-width="1.5"/></svg><div><p><b>Reply to the insurer</b></p><p class="t-note mut">Due June 19</p></div></div><span class="chip">Next</span></div>
+<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#fff" stroke="#989590" stroke-width="1.5"/></svg><div><p>Approve the demand letter</p><p class="t-note mut">Before it goes out</p></div></div><span class="chip line">Attorney</span></div>
+</div></div>
+</li>
+</ol>
+<div class="close">
+<div><h3 class="t-card">You stay in charge.</h3><p class="t-body">Publius does the organizing. The attorney checks the sources and makes the decisions.</p><p class="t-body"><a class="more" href="/process/">See how it works</a></p></div>
+<div><h3 class="t-card">Ask from your own AI assistant.</h3><p class="t-body">An optional MCP connector lets you ask about a case from an assistant such as Claude. It comes with annual billing or Private Cloud.</p></div>
+</div>
 </div>
 </section>
 
