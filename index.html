@@ -73,285 +73,216 @@ details[open] summary::after{content:"–"}
 <script>(function(){var g=document.querySelector(".nav-group"),b=g.querySelector("button");function set(o){g.toggleAttribute("data-open",o);b.setAttribute("aria-expanded",o)}b.addEventListener("click",function(){set(!g.hasAttribute("data-open"))});g.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse")set(false)});g.addEventListener("focusout",function(e){if(e.relatedTarget&&!g.contains(e.relatedTarget))set(false)});document.addEventListener("click",function(e){if(!g.contains(e.target))set(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&g.hasAttribute("data-open")){set(false);b.focus()}})})();</script>
 </header>
 
-<!-- Hero: headline left, product right (R1) -->
-<section class="on-dark" style="position:relative;overflow:hidden;background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5">
-<img src="/assets/hero-attorney-BgfVu0lT.jpg" alt="" role="presentation" width="1920" height="1080" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(1);opacity:0.16">
-<div style="position:relative;max-width:1376px;margin:0 auto;padding:96px 24px 112px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:center;gap:56px 64px">
-<div style="flex:1 1 380px;min-width:0">
-<p class="t-label t-dark" style="margin:0 0 24px">Case intelligence for solo and small litigation firms</p>
-<h1 class="t-title" style="margin:0;color:#FAFAF5;text-wrap:balance">From raw client data to court-ready work.</h1>
-<p class="t-lead t-dark" style="margin:28px 0 0;max-width:560px">Publius reads the case file, shows what happened and where it says so, then helps you research, draft and meet your deadlines. One workspace, from the first upload to trial prep.</p>
-<div style="margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px">
-<a class="t-button" href="/demo/" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:2px;background:#FAFAF5;color:#0A0A0A;white-space:nowrap"><span>Request a Pilot</span><span aria-hidden="true">→</span></a>
-<a class="t-note t-dark" href="/process/" style="border-bottom:1px solid rgba(250,250,245,0.4);padding-bottom:1px">See how it works</a>
-</div>
-</div>
-
-<div style="flex:2.04 1 672px;min-width:0">
-<div style="border-radius:6px;border:1px solid rgba(0,0,0,0.1);background:#ffffff;overflow:hidden;box-shadow:0 25px 50px -12px rgba(0,0,0,0.45)">
-<img src="/assets/home/case-overview.png" alt="Publius case Overview for a multi-vehicle accident: summary, documents, people, and history" width="3766" height="1890" style="display:block;width:100%;height:auto">
-</div>
-</div>
-</div>
-</section>
-
-
-<!-- One case, start to finish -->
 <style>
-.hs{--ink:#0F0D0B;--mut:#4F4D4A;--line:#D9D5CD;padding:clamp(88px,9vw,128px) 0 clamp(64px,7vw,96px);background:oklch(0.985 0.005 85);color:var(--ink)}
-.hs *{box-sizing:border-box;min-width:0}
-.hs .in{max-width:1240px;margin:0 auto;padding:0 24px}
-.hs h2,.hs h3,.hs p,.hs ol,.hs ul{margin:0;padding:0;list-style:none}
-.hs b{font-weight:600}
-.hs .mut{color:var(--mut)}
-.hs .t-lead{margin-top:20px;max-width:600px;color:var(--mut)}
-.hs .step{display:grid;gap:32px;padding:56px 0;border-top:1px solid var(--line)}
-.hs .steps{margin-top:64px}
-.hs .num{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-size:44px;line-height:1;letter-spacing:-.02em;color:#6F4E12}
-.hs .step h3{margin-top:20px}
-.hs .say p{margin-top:14px;max-width:420px;color:var(--mut)}
-.hs .say .num{margin:0;color:#6F4E12}
-.hs p{text-wrap:pretty}
-.hs a.more{border-bottom:1px solid #989590;padding-bottom:1px;color:var(--ink)}
-.hs .frame{padding:clamp(14px,3vw,36px);border-radius:16px;background:linear-gradient(#F8F2E4,#F0E6D0)}
-.hs .view{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 20px 44px -24px rgba(26,20,8,.35)}
-.hs .bar{display:flex;flex-wrap:wrap;gap:2px 16px;justify-content:space-between;align-items:baseline;padding:14px 20px;border-bottom:1px solid var(--line);background:#FCFAF5}
-.hs .bar b{font-size:16px;line-height:1.5}
-.hs .r{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:space-between;align-items:center;padding:14px 20px}
-.hs .r+.r,.hs .cells+.r{border-top:1px solid var(--line)}
-.hs .r>div{flex:1 1 130px}
-.hs .chip,.hs .src{display:inline-block;padding:3px 11px;font-size:14px;line-height:1.5}
-.hs .chip{border-radius:99px;background:#F0E2C3}
-.hs .chip.line{background:none;box-shadow:inset 0 0 0 1px #989590}
-.hs .src{border:1px solid var(--line);border-radius:8px;background:#FCFAF5;color:#6F4E12}
-.hs .time{padding:22px 20px 24px}
-.hs .time li{position:relative;padding:0 0 24px 32px}
-.hs .time li:last-child{padding-bottom:0}
-.hs .time li::before{content:"";position:absolute;left:5px;top:14px;bottom:-8px;width:2px;background:#E3CC99}
-.hs .time li:last-child::before{display:none}
-.hs .time li::after{content:"";position:absolute;left:0;top:5px;width:12px;height:12px;border-radius:50%;background:#D9B46A;border:1.75px solid #8A6A28}
-.hs .time .src{margin-top:8px}
-.hs .cells{display:grid;gap:1px;background:var(--line)}
-.hs .cells>div{padding:16px 20px;background:#fff}
-.hs .cells p{margin-top:4px}
-.hs .cells .src{margin-top:8px}
-.hs .blank{padding:5px 12px;border:1px dashed #989590;border-radius:8px}
-.hs .tick{flex:none!important;width:22px;height:22px}
-.hs .r .task{display:flex;gap:14px;align-items:center}
-.hs .close{display:grid;gap:28px 72px;margin-top:8px;padding:clamp(28px,4vw,48px);border:1px solid var(--line);border-radius:16px;background:linear-gradient(#FCFAF5,#F8F2E4)}
-.hs .close p{margin-top:12px;color:var(--mut)}
-@media(min-width:560px){.hs .cells{grid-template-columns:1fr 1fr}}
-@media(min-width:900px){.hs .step{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:72px;align-items:center;padding:64px 0}.hs .close{grid-template-columns:1fr 1fr}}
-@media(max-width:599px){.hs .step{padding:44px 0}.hs .steps{margin-top:44px}}
+/* Home only. Smaller headings than assets/headings.css sets for the other pages. */
+.hm{--ink:#0F0D0B;--mut:#4F4D4A;--line:#E3DFD7;--gold:#7A5A1E;color:var(--ink)}
+.hm *{box-sizing:border-box;min-width:0}
+.hm h1,.hm h2,.hm h3,.hm p,.hm ul,.hm ol,.hm figure,.hm blockquote{margin:0;padding:0;list-style:none}
+.hm p{text-wrap:pretty}
+.hm .in{position:relative;max-width:1240px;margin:0 auto;padding:0 24px}
+.hm .t-title{font-size:clamp(38px,4.9vw,62px);line-height:1.02;font-weight:400;letter-spacing:-.025em}
+.hm .t-section{font-size:clamp(29px,3vw,40px);line-height:1.12;letter-spacing:-.02em}
+.hm .t-card{font-size:23px;line-height:1.2;letter-spacing:-.012em}
+.hm .t-lead{font-size:17px;color:var(--mut)}
+.hm .t-body{font-size:15px;color:var(--mut)}
+.hm .t-note{font-size:14px;color:var(--mut)}
+.hm section{padding:clamp(64px,7vw,96px) 0}
+.hm a.more,.hm .who a,.hm .soc a{color:var(--ink);border-bottom:1px solid #BDB7AB;padding-bottom:1px}
+.hm .btn{display:inline-flex;gap:8px;align-items:center;padding:12px 24px;border-radius:10px;background:var(--ink);color:#FAFAF5;font-size:13px;white-space:nowrap}
+.hm .acts{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;margin-top:26px}
+.hm .hero{position:relative;overflow:hidden;padding-bottom:0;background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5}
+.hm .hero .bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;filter:sepia(1);opacity:.16}
+.hm .hero .t-title{color:#FAFAF5}
+.hm .hero .t-label,.hm .hero .t-lead,.hm .hero .more{color:rgba(250,250,245,.8)}
+.hm .hero .more{border-color:rgba(250,250,245,.4)}
+.hm .hero .btn{background:#FAFAF5;color:#0A0A0A}
+.hm .head{display:grid;gap:22px 72px;align-items:end}
+.hm .top{margin-top:clamp(40px,4.6vw,60px);overflow:hidden;border:1px solid #DCD6CA;border-bottom:0;border-radius:12px 12px 0 0;background:#fff;box-shadow:0 24px 60px -28px rgba(60,44,12,.38)}
+.hm .top img{display:block;width:100%;height:auto}
+.hm .steps{margin-top:clamp(28px,3vw,40px)}
+.hm .step{display:grid;gap:26px;padding:44px 0}
+.hm .step+.step{border-top:1px solid var(--line)}
+.hm .num{font-family:"Cormorant Garamond",ui-serif,Georgia,serif;font-size:21px;line-height:1;color:var(--gold)}
+.hm .step h3{margin-top:12px}
+.hm .step .t-body{margin-top:10px;max-width:380px}
+.hm .shot{overflow:hidden;border:1px solid var(--line);border-radius:12px;background:#fff;box-shadow:0 18px 40px -28px rgba(60,44,12,.4)}
+.hm .shot img{display:block;width:100%;height:auto}
+.hm .band{margin-top:44px}
+.hm .small{width:100%;max-width:460px;justify-self:center}
+.hm .pair{display:grid;gap:18px}
+.hm .paper{justify-self:center;width:100%;max-width:460px;padding:34px 36px 38px;background:#fff;border:1px solid var(--line);border-radius:3px;box-shadow:0 18px 40px -28px rgba(60,44,12,.4);font:15px/1.7 "Cormorant Garamond",ui-serif,Georgia,serif;font-size:18px}
+.hm .paper b{display:block;margin-bottom:14px;font-weight:500;font-size:20px;text-align:center}
+.hm .paper mark{padding:1px 4px;background:#F3E4C0;color:inherit}
+.hm .paper i{display:inline-block;line-height:1.4;padding:1px 8px;border:1px dashed #989590;font-style:normal;color:var(--mut)}
+.hm .next{display:grid;width:100%;max-width:460px;justify-self:center}
+.hm .next li{position:relative;padding:0 0 26px 34px}
+.hm .next li:last-child{padding-bottom:0}
+.hm .next li::before{content:"";position:absolute;left:5px;top:12px;bottom:-10px;width:1.5px;background:#DCC48E}
+.hm .next li:last-child::before{display:none}
+.hm .next li::after{content:"";position:absolute;left:0;top:6px;width:11px;height:11px;border-radius:50%;border:1.5px solid #A5802F;background:#FCFAF5}
+.hm .next li.done::after{background:#D9B46A}
+.hm .next p:first-child{color:var(--ink);font-size:16px}
+.hm .two{display:grid;gap:22px 72px}
+.hm .two .t-body+.t-body{margin-top:12px}
+.hm .soft{background:#F8F5EE}
+.hm .cols{display:grid;gap:30px 48px;margin-top:36px}
+.hm .cols>li{padding-top:18px;border-top:1px solid #D3CDC1}
+.hm .cols .t-body{margin-top:8px}
+.hm .soc{margin-top:28px}
+.hm .quote{text-align:center}
+.hm .quote blockquote{max-width:680px;margin:0 auto;font:italic 400 clamp(25px,2.6vw,34px)/1.3 "Cormorant Garamond",ui-serif,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+.hm .quote img{display:block;width:52px;height:52px;margin:26px auto 12px;border-radius:50%;object-fit:cover}
+.hm .quote .t-note:last-child{margin-top:14px}
+.hm .who{display:grid;gap:30px 40px;margin-top:36px}
+.hm .who .role{margin-top:4px;color:var(--gold)}
+.hm .who .t-note:not(.role):not(a){margin-top:8px}
+.hm .who a{display:inline-block;margin-top:10px}
+.hm .sub{margin-top:52px;padding-top:26px;border-top:1px solid var(--line);color:var(--mut)}
+.hm .logos{display:flex;flex-wrap:wrap;gap:28px 72px;align-items:center;margin-top:26px}
+.hm .logos li{display:grid;gap:12px}
+.hm .logos span{display:flex;align-items:center;height:48px}
+.hm .logos img{display:block;width:auto;max-width:100%}
+.hm .faq details{border-top:1px solid var(--line)}
+.hm .faq details:last-child{border-bottom:1px solid var(--line)}
+.hm .faq summary{padding:17px 0;font-size:20px}
+.hm .faq summary::after{font:300 20px/1 Inter,sans-serif}
+.hm .faq details p{margin-bottom:20px!important}
+.hm .last{border-top:1px solid var(--line);background:linear-gradient(#FCFAF5,#F6EFDF)}
+.hm .last .in{display:flex;flex-wrap:wrap;gap:26px 60px;align-items:center;justify-content:space-between}
+.hm .last .t-lead{margin-top:10px}
+@media(min-width:600px){.hm .cols.four,.hm .who{grid-template-columns:1fr 1fr}}
+@media(min-width:900px){.hm .head{grid-template-columns:1.3fr 1fr}.hm .step{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:80px;align-items:center;padding:56px 0}
+.hm .two{grid-template-columns:1fr 1.25fr}.hm .cols.three,.hm .who.three{grid-template-columns:repeat(3,1fr)}.hm .cols.four,.hm .who{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:899px){.hm .small,.hm .paper,.hm .next{justify-self:start}}
+@media(max-width:699px){.hm .top{margin-right:-24px;border-right:0;border-radius:12px 0 0 0;height:300px}.hm .top img{width:900px;max-width:none;margin-left:-178px}
+.hm .shot.wide{margin-right:-24px;border-right:0;border-radius:12px 0 0 12px}.hm .shot.wide img{width:560px;max-width:none}.hm .band img{width:900px;max-width:none;margin-left:calc(100% - 900px)}.hm .paper{padding:26px 22px}}
+@media(min-width:900px){.hm .soft .cols{grid-template-columns:1fr 1fr;gap:48px 72px}}
 </style>
-<section class="hs" id="steps">
+<div class="hm">
+<section class="hero on-dark">
+<img class="bg" src="/assets/hero-attorney-BgfVu0lT.jpg" alt="" role="presentation" width="1920" height="1080">
 <div class="in">
-<p class="t-label mut" style="margin:0 0 24px">One case, start to finish</p>
+<div class="head">
+<div><p class="t-label" style="margin:0 0 20px">For solo and small litigation firms</p>
+<h1 class="t-title">From raw client data to court-ready work.</h1></div>
+<div><p class="t-lead">Publius reads the case file, shows what happened and where it says so, then helps you research, draft and meet your deadlines.</p>
+<div class="acts"><a class="t-button btn" href="/demo/">Request a Pilot <span aria-hidden="true">→</span></a><a class="t-note more" href="/process/">See how it works</a></div></div>
+</div>
+<div class="top"><img src="/assets/home/screen-case-details.webp" width="2400" height="1059" alt="The Details tab of a rear-end collision case in Publius, with the case description, facts and claims" fetchpriority="high"></div>
+</div>
+</section>
+
+<section id="steps">
+<div class="in">
 <h2 class="t-section">From the first upload to trial prep.</h2>
-<p class="t-lead">Follow one collision case through Publius, from the files a client sends to the next deadline.</p>
 <ol class="steps">
-
-<li class="step">
-<div class="say"><p class="num" aria-hidden="true">01</p><h3 class="t-card">Bring the case in</h3><p class="t-body">Cases rarely arrive organized. Upload the emails, photos, scans and archives as they are, or bring them in from Clio, Google and Outlook. Publius reads each document and labels it by type.</p></div>
-<div class="frame"><div class="view t-body" role="group" aria-label="Four files from different places, each labeled by type">
-<div class="bar"><b>Case file</b><span class="t-note mut">As it arrived</span></div>
-<div class="r"><div><p>scan_0417.pdf</p><p class="t-note mut">Uploaded</p></div><span class="chip">Police report</span></div>
-<div class="r"><div><p>What I saw</p><p class="t-note mut">Email from Outlook</p></div><span class="chip">Witness statement</span></div>
-<div class="r"><div><p>Insurer_letter.pdf</p><p class="t-note mut">From Clio</p></div><span class="chip">Insurer letter</span></div>
-<div class="r"><div><p>scene.zip</p><p class="t-note mut">From Google Drive</p></div><span class="chip">Photos</span></div>
-</div></div>
-</li>
-
-<li class="step">
-<div class="say"><p class="num" aria-hidden="true">02</p><h3 class="t-card">Understand what happened</h3><p class="t-body">Publius finds the people, events and relationships in the file and places the events on a chronology. Each one carries its exact quote and page, so you can check it.</p></div>
-<div class="frame"><div class="view t-body" role="group" aria-label="A chronology of two events with quotes and pages">
-<div class="bar"><b>Chronology</b><span class="t-note mut">Quote and page for each event</span></div>
-<ul class="time">
-<li><p class="t-note mut">March 14, 2026</p><p><b>Rear-end collision</b></p><p>“Unit 2 struck Unit 1 from behind.”</p><span class="src">Police report, page 2</span><p style="margin-top:12px">“The van never braked.”</p><span class="src">Witness statement, page 1</span></li>
-<li><p class="t-note mut">May 20, 2026</p><p><b>Insurer acknowledges representation</b></p><p>“We reserve all rights.”</p><span class="src">Insurer letter, page 1</span></li>
-</ul>
-</div></div>
-</li>
-
-<li class="step">
-<div class="say"><p class="num" aria-hidden="true">03</p><h3 class="t-card">Build the argument</h3><p class="t-body">See the facts, claims, damages and risks in one view. Research case law beside the record, and check that the cases you cite exist.</p></div>
-<div class="frame"><div class="view t-body" role="group" aria-label="Facts, claims, damages and risks, with a cite check below">
-<div class="bar"><b>Analysis</b><span class="t-note mut">What helps and what hurts</span></div>
-<div class="cells">
-<div><b>Facts</b><p>The van driver was cited.</p><span class="src">Police report, page 3</span></div>
-<div><b>Claims</b><p>Negligence by the driver. Employer liability.</p></div>
-<div><b>Damages</b><p>Car damage and lost wages.</p></div>
-<div><b>Risks</b><p>The insurer reserved all rights.</p><span class="src">Insurer letter, page 1</span></div>
-</div>
-<div class="r"><b>Cite check</b></div>
-<div class="r"><span>First case cited</span><b>Found</b></div>
-<div class="r"><span>Second case cited</span><b style="color:#9B2C1F">Not found</b></div>
-</div></div>
-</li>
-
-<li class="step">
-<div class="say"><p class="num" aria-hidden="true">04</p><h3 class="t-card">Prepare the work</h3><p class="t-body">Draft from templates and forms using details from the case file. Review the draft, then send it for signature.</p></div>
-<div class="frame"><div class="view t-body" role="group" aria-label="A demand letter with two details from the case file and one left for the attorney">
-<div class="bar"><b>Demand letter</b><span class="t-note mut">Draft from a template</span></div>
-<div class="r"><div><p class="t-note mut">Date of collision</p><p>March 14, 2026</p></div><span class="src">Police report, page 1</span></div>
-<div class="r"><div><p class="t-note mut">Defendant</p><p>Delmar Supply Co.</p></div><span class="src">Police report, page 1</span></div>
-<div class="r"><div><p class="t-note mut">Demand amount</p></div><span class="blank t-note mut">The attorney enters this</span></div>
-<div class="r" style="background:#FCFAF5"><span class="t-note mut">Next: attorney review, then signature</span></div>
-</div></div>
-</li>
-
-<li class="step">
-<div class="say"><p class="num" aria-hidden="true">05</p><h3 class="t-card">Keep it moving</h3><p class="t-body">A playbook turns the case into tasks and deadlines, so everyone knows what comes next.</p><p class="t-body"><a class="more" href="/playbook/">See what Playbook does</a></p></div>
-<div class="frame"><div class="view t-body" role="group" aria-label="Three tasks: one done, one due next, one waiting for the attorney">
-<div class="bar"><b>Playbook</b><span class="t-note mut">Tasks and deadlines</span></div>
-<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#D9B46A" stroke="#8A6A28" stroke-width="1.5"/><path d="M6.5 11.5l3 3 6-7" fill="none" stroke="#0F0D0B" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg><div><p>Send letter of representation</p><p class="t-note mut">April 15</p></div></div><span class="chip line">Done</span></div>
-<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#fff" stroke="#8A6A28" stroke-width="1.5"/></svg><div><p><b>Reply to the insurer</b></p><p class="t-note mut">Due June 19</p></div></div><span class="chip">Next</span></div>
-<div class="r"><div class="task"><svg class="tick" viewBox="0 0 22 22" aria-hidden="true"><circle cx="11" cy="11" r="10" fill="#fff" stroke="#989590" stroke-width="1.5"/></svg><div><p>Approve the demand letter</p><p class="t-note mut">Before it goes out</p></div></div><span class="chip line">Attorney</span></div>
-</div></div>
-</li>
+<li class="step"><div><p class="num" aria-hidden="true">01</p><h3 class="t-card">Bring the case in</h3><p class="t-body">Upload emails, photos, scans and archives as they are, or bring them in from Clio, Google and Outlook. Publius reads each document and labels it by type.</p></div>
+<figure class="shot small"><img src="/assets/home/screen-upload.webp" width="624" height="271" alt="The Upload menu in Publius: from PC, Google Drive, Clio or Gmail" loading="lazy" decoding="sync"></figure></li>
+<li class="step"><div><p class="num" aria-hidden="true">02</p><h3 class="t-card">Understand what happened</h3><p class="t-body">Publius finds the people, events and relationships in the file and places the events on a chronology. Each event names the document it came from, so you can check the quote.</p></div>
+<div class="pair"><figure class="shot wide"><img src="/assets/home/screen-data-map.webp" width="1500" height="358" alt="The Data Map in Publius, linking Maria L. Torres to Alan Reyes and Northbridge ED" loading="lazy" decoding="sync"></figure>
+<figure class="shot wide"><img src="/assets/home/screen-chronology.webp" width="1228" height="309" alt="The Chronology in Publius: a traffic crash on March 14, 2026, with the place, the people and the police report it came from" loading="lazy" decoding="sync"></figure></div></li>
+<li class="step"><div><p class="num" aria-hidden="true">03</p><h3 class="t-card">Build the argument</h3><p class="t-body">See the facts, claims, damages and risks in one view. Research case law beside the record, and check that the cases you cite exist.</p></div>
+<div class="pair"><figure class="shot "><img src="/assets/home/screen-claims.webp" width="1352" height="571" alt="The Claims card of a collision case in Publius, listing four possible claims" loading="lazy" decoding="sync"></figure>
+<figure class="shot "><img src="/assets/home/screen-research.webp" width="1115" height="235" alt="The Legal Research question box in Publius, with a choice of jurisdiction" loading="lazy" decoding="sync"></figure></div></li>
+<li class="step"><div><p class="num" aria-hidden="true">04</p><h3 class="t-card">Prepare the work</h3><p class="t-body">Draft from templates and forms using details from the case file. Review the draft, then send it for signature.</p></div>
+<div class="paper" role="img" aria-label="A demand letter with the date and the company filled in from the case file and the amount left for the attorney"><b>Demand letter</b>On <mark>March 14, 2026</mark>, a van owned by <mark>Delmar Supply Co.</mark> struck our client’s car from behind. We demand <i>amount set by the attorney</i> to resolve this claim.</div></li>
+<li class="step"><div><p class="num" aria-hidden="true">05</p><h3 class="t-card">Keep it moving</h3><p class="t-body">A playbook turns the case into tasks and deadlines, so everyone knows what comes next.</p><p class="t-body"><a class="more" href="/playbook/">See what Playbook does</a></p></div>
+<ul class="next" aria-label="Tasks in order"><li class="done"><p>Send the letter of representation</p><p class="t-note">Done April 15</p></li><li><p>Reply to the insurer</p><p class="t-note">Due June 19</p></li><li><p>Approve the demand letter</p><p class="t-note">Attorney, before it goes out</p></li></ul></li>
 </ol>
-<div class="close">
-<div><h3 class="t-card">You stay in charge.</h3><p class="t-body">Publius does the organizing. The attorney checks the sources and makes the decisions.</p><p class="t-body"><a class="more" href="/process/">See how it works</a></p></div>
-<div><h3 class="t-card">Ask from your own AI assistant.</h3><p class="t-body">An optional MCP connector lets you ask about a case from an assistant such as Claude. It comes with annual billing or Private Cloud.</p></div>
-</div>
 </div>
 </section>
 
-<section style="padding:clamp(96px,10vw,144px) 0;background:#F2EFE8">
-<div style="max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">Built for Small Firms</p>
-<h2 class="t-section" style="margin:0">Built for the firms that carry every case personally.</h2>
-<p class="t-body" style="margin:20px 0 0;max-width:720px;color:#4F4D4A">In a small firm, the person who takes the intake call may also take the deposition and try the case. Publius keeps the record connected, so each stage starts from what you already know.</p>
-<p class="t-body" style="margin:16px 0 0;max-width:720px;color:#4F4D4A">It works with your current tools. Your practice management system can stay where it is, and Publius works on the case itself.</p>
+<section class="soft">
+<div class="in">
+<div class="two">
+<h2 class="t-section">Built for the firms that carry every case personally.</h2>
+<div><p class="t-body">In a small firm, the person who takes the intake call may also take the deposition and try the case. Publius keeps the record connected, so each stage starts from what you already know.</p>
+<p class="t-body">It works with your current tools. Your practice management system can stay where it is, and Publius works on the case itself.</p></div>
+</div>
+<ul class="cols" style="margin-top:44px">
+<li><h3 class="t-card">Ask from your own AI assistant.</h3><p class="t-body">An optional MCP connector lets you ask about a case from an assistant such as Claude. It comes with annual billing or Private Cloud.</p></li>
+<li><h3 class="t-card">You stay in charge.</h3><p class="t-body">Publius does the organizing. The attorney checks the sources and makes the decisions. When Publius suggests a party to the case, no one is added until someone accepts.</p></li>
+</ul>
+<div class="band"><figure class="shot "><img src="/assets/home/screen-parties.webp" width="2400" height="451" alt="The Parties tab in Publius: three suggested parties, each with buttons to dismiss, edit or accept" loading="lazy" decoding="sync"></figure></div>
 </div>
 </section>
 
-<section style="padding:clamp(96px,10vw,144px) 0;background:oklch(0.985 0.005 85)">
-<div style="max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">Hosting</p>
-<h2 class="t-section" style="margin:0">Choose where Publius runs.</h2>
-<div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:oklch(0.86 0.005 80);border:1px solid oklch(0.86 0.005 80)">
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><h3 class="t-card" style="margin:0">In-Cloud</h3><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">Hosted by Publius. No IT team needed. The fastest way to start.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><h3 class="t-card" style="margin:0">Private Cloud</h3><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">An environment dedicated to your firm and managed by Publius.</p></div>
-<div style="padding:32px 28px;background:oklch(0.985 0.005 85)"><h3 class="t-card" style="margin:0">On-Premise</h3><p class="t-body" style="margin:12px 0 0;color:#4F4D4A">On your firm’s own servers. First installation planned for Q2 2027.</p></div>
-</div>
-<p style="margin:24px 0 0"><a class="t-body" href="/hosting/" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">Compare hosting options</a></p>
-</div>
-</section>
-
-<section style="background:oklch(0.985 0.005 85);border-top:1px solid oklch(0.86 0.005 80);border-bottom:1px solid oklch(0.86 0.005 80)">
-<div style="max-width:1240px;margin:0 auto;padding:56px 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 32px;color:#4F4D4A">How we handle case data</p>
-<div style="display:flex;flex-wrap:wrap;gap:32px 40px">
-<div style="flex:1 1 220px;min-width:0"><h3 class="t-card" style="margin:0">Sources you can check</h3><p class="t-body" style="margin:8px 0 0;color:#4F4D4A">Answers link back to the document and passage.</p></div>
-<div style="flex:1 1 220px;min-width:0"><h3 class="t-card" style="margin:0">Encrypted</h3><p class="t-body" style="margin:8px 0 0;color:#4F4D4A">Data is encrypted in transit and at rest.</p></div>
-<div style="flex:1 1 220px;min-width:0"><h3 class="t-card" style="margin:0">Isolated</h3><p class="t-body" style="margin:8px 0 0;color:#4F4D4A">Each client workspace is separate.</p></div>
-<div style="flex:1 1 220px;min-width:0"><h3 class="t-card" style="margin:0">No training</h3><p class="t-body" style="margin:8px 0 0;color:#4F4D4A">Your case data is never used to train models.</p></div>
-</div>
-<p class="t-note" style="margin:32px 0 0;color:#4F4D4A">SOC 2 is in progress. <a href="/security/" style="border-bottom:1px solid currentColor">Read the Security page</a>.</p>
+<section>
+<div class="in">
+<h2 class="t-section">Choose where Publius runs.</h2>
+<ul class="cols three">
+<li><h3 class="t-card">In-Cloud</h3><p class="t-body">Hosted by Publius. No IT team needed. The fastest way to start.</p></li>
+<li><h3 class="t-card">Private Cloud</h3><p class="t-body">An environment dedicated to your firm and managed by Publius.</p></li>
+<li><h3 class="t-card">On-Premise</h3><p class="t-body">On your firm’s own servers. First installation planned for Q2 2027.</p></li>
+</ul>
+<p class="soc"><a class="t-note" href="/hosting/">Compare hosting options</a></p>
+<h2 class="t-section" style="margin-top:clamp(56px,6vw,84px)">How we handle case data.</h2>
+<ul class="cols four">
+<li><h3 class="t-card">Sources you can check</h3><p class="t-body">Answers link back to the document and passage.</p></li>
+<li><h3 class="t-card">Encrypted</h3><p class="t-body">Data is encrypted in transit and at rest.</p></li>
+<li><h3 class="t-card">Isolated</h3><p class="t-body">Each client workspace is separate.</p></li>
+<li><h3 class="t-card">No training</h3><p class="t-body">Your case data is never used to train models.</p></li>
+</ul>
+<p class="t-note soc">SOC 2 is in progress. <a href="/security/">Read the Security page</a>.</p>
 </div>
 </section>
 
-<!-- Testimonial: honest placeholder until permission (R7) -->
-<section style="padding:clamp(96px,9vw,128px) 0;background:#F2EFE8">
-<div style="max-width:896px;margin:0 auto;padding:0 24px;box-sizing:border-box;text-align:center">
-<div style="height:1px;width:64px;margin:0 auto;background:oklch(0.16 0.005 60 / 0.3)"></div>
-<blockquote style="margin:48px 0 0;font-family:'Cormorant Garamond',ui-serif,Georgia,serif;font-style:italic;font-size:clamp(28px,3.4vw,46px);line-height:1.2;letter-spacing:-0.015em;color:oklch(0.16 0.005 60);text-wrap:balance">“This is exactly what solo practitioners have needed for years.”</blockquote>
-<img src="/assets/home/attorney-headshot.jpg" alt="Alex Meyerovich, M.C.Law Group" width="72" height="72" style="display:block;margin:40px auto 0;width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:center;border:1px solid oklch(0.86 0.005 80)">
-<p class="t-note" style="margin:16px 0 0;color:#4F4D4A">Alex Meyerovich, Immigration Court Attorney</p>
-<p class="t-label" style="margin:4px 0 0;color:#4F4D4A">M.C.Law Group</p>
-<p class="t-note" style="margin:16px auto 0;max-width:512px;color:#4F4D4A">Publius is currently piloting with litigation teams on document-heavy matters.</p>
-<div style="height:1px;width:64px;margin:48px auto 0;background:oklch(0.16 0.005 60 / 0.3)"></div>
+<section class="soft quote">
+<div class="in">
+<blockquote>“This is exactly what solo practitioners have needed for years.”</blockquote>
+<img loading="lazy" src="/assets/home/attorney-headshot.jpg" alt="Alex Meyerovich, M.C.Law Group" width="52" height="52">
+<p class="t-note" style="color:#0F0D0B">Alex Meyerovich, Immigration Court Attorney</p>
+<p class="t-note">M.C.Law Group</p>
+<p class="t-note">Publius is currently piloting with litigation teams on document-heavy matters.</p>
 </div>
 </section>
 
-<!-- Team (R6): text taken from the About page -->
-<section style="padding:clamp(96px,9vw,128px) 0;background:oklch(0.985 0.005 85)">
-<div style="max-width:1240px;margin:0 auto;padding:0 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">The Team</p>
-<h2 class="t-section" style="margin:0">Who we are.</h2>
-<div style="margin-top:48px;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1px;background:oklch(0.86 0.005 80);border:1px solid oklch(0.86 0.005 80)">
-<div style="flex:1 1 260px;min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Edward Kabatsky</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Founder &amp; CEO</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">Legal technology, document workflows, and product direction.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/ekabatsky/" target="_blank" rel="noopener noreferrer" aria-label="Edward Kabatsky on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-<div style="flex:1 1 260px;min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Neal Wojdowski</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">E-Discovery and Litigation Support Expert</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">Digital forensics, eDiscovery, and litigation workflows.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/nealwojdowski" target="_blank" rel="noopener noreferrer" aria-label="Neal Wojdowski on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-<div style="flex:1 1 260px;min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Jason Tate</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Head of Growth</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">20+ years leading go-to-market strategy, partnerships, and operational efficiency.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/jasonltate/" target="_blank" rel="noopener noreferrer" aria-label="Jason Tate on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-<div style="min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Engineering</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Product &amp; infrastructure</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">A team of talented engineers.</p>
-</div>
-</div>
-<p class="t-label" style="margin:56px 0 24px;color:#4F4D4A">Advisors</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:1px;background:oklch(0.86 0.005 80);border:1px solid oklch(0.86 0.005 80)">
-<div style="min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Vitaly Leokumovich</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Advisor</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">Lektra, cloud services provider.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/leokumovich/" target="_blank" rel="noopener noreferrer" aria-label="Vitaly Leokumovich on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-<div style="min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Arthur Osmanov</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Advisor</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">Branding and user experience.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/arthur-osmanov/" target="_blank" rel="noopener noreferrer" aria-label="Arthur Osmanov on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-<div style="min-width:0;box-sizing:border-box;padding:40px;background:oklch(0.985 0.005 85)">
-<h3 class="t-card" style="margin:0">Rob Matzkin</h3>
-<p class="t-label" style="margin:8px 0 0;color:#4F4D4A">Advisor</p>
-<p class="t-body" style="margin:16px 0 0;color:#4F4D4A">Revenue architecture, go-to-market execution, and the enterprise motion.</p>
-<p class="t-note" style="margin:20px 0 0"><a href="https://www.linkedin.com/in/rob-j-matzkin-06027634/" target="_blank" rel="noopener noreferrer" aria-label="Rob Matzkin on LinkedIn (opens in a new tab)" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">LinkedIn ↗</a></p>
-</div>
-</div>
-<p class="t-note" style="margin:24px 0 0"><a href="/about/" style="border-bottom:1px solid oklch(0.16 0.005 60 / 0.4);padding-bottom:1px">About Publius →</a></p>
-<div style="margin-top:72px;padding-top:40px;border-top:1px solid oklch(0.86 0.005 80)">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">Our Supporters</p>
-<div style="display:flex;flex-wrap:wrap;gap:1px;background:oklch(0.86 0.005 80);border:1px solid oklch(0.86 0.005 80)">
-<div style="flex:1 1 220px;min-width:0;box-sizing:border-box;padding:32px 24px;background:oklch(0.985 0.005 85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;text-align:center"><div style="height:72px;width:100%;display:flex;align-items:center;justify-content:center"><a href="https://cnp.benfranklin.org/" target="_blank" rel="noopener noreferrer" aria-label="Ben Franklin Technology Partners of Central &amp; Northern PA (opens in a new tab)" style="display:flex;align-items:center;justify-content:center;height:100%;max-width:100%"><img loading="lazy" decoding="async" src="/assets/home/supporter-benfranklin.png" alt="Ben Franklin Technology Partners, Central &amp; Northern Pennsylvania" style="display:block;height:72px;width:auto;max-width:100%"></a></div><p class="t-label" style="margin:0;color:#4F4D4A">Our Investors</p></div>
-<div style="flex:1 1 220px;min-width:0;box-sizing:border-box;padding:32px 24px;background:oklch(0.985 0.005 85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;text-align:center"><div style="height:72px;width:100%;display:flex;align-items:center;justify-content:center"><a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer" aria-label="Amazon Web Services (opens in a new tab)" style="display:flex;align-items:center;justify-content:center;height:100%;max-width:100%"><img loading="lazy" decoding="async" src="/assets/home/supporter-aws.png" alt="AWS" style="display:block;height:42px;width:auto;max-width:100%"></a></div><p class="t-label" style="margin:0;color:#4F4D4A">Our Sponsors</p></div>
-<div style="flex:1 1 220px;min-width:0;box-sizing:border-box;padding:32px 24px;background:oklch(0.985 0.005 85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;text-align:center"><div style="height:72px;width:100%;display:flex;align-items:center;justify-content:center"><img loading="lazy" decoding="async" src="/assets/home/supporter-innovative.png" alt="Innovative Solutions, AWS Premier Tier Services Partner and Publius technology partner" style="display:block;height:34px;width:auto;max-width:100%"></div><p class="t-label" style="margin:0;color:#4F4D4A">Our Technology Partners</p></div>
-</div>
-
-</div>
+<section>
+<div class="in">
+<h2 class="t-section">Who we are.</h2>
+<ul class="who">
+<li><h3 class="t-card">Edward Kabatsky</h3><p class="t-note role">Founder &amp; CEO</p><p class="t-note">Legal technology, document workflows, and product direction.</p><a class="t-note" href="https://www.linkedin.com/in/ekabatsky/" target="_blank" rel="noopener noreferrer" aria-label="Edward Kabatsky on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+<li><h3 class="t-card">Neal Wojdowski</h3><p class="t-note role">E-Discovery and Litigation Support Expert</p><p class="t-note">Digital forensics, eDiscovery, and litigation workflows.</p><a class="t-note" href="https://www.linkedin.com/in/nealwojdowski" target="_blank" rel="noopener noreferrer" aria-label="Neal Wojdowski on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+<li><h3 class="t-card">Jason Tate</h3><p class="t-note role">Head of Growth</p><p class="t-note">20+ years leading go-to-market strategy, partnerships, and operational efficiency.</p><a class="t-note" href="https://www.linkedin.com/in/jasonltate/" target="_blank" rel="noopener noreferrer" aria-label="Jason Tate on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+<li><h3 class="t-card">Engineering</h3><p class="t-note role">Product &amp; infrastructure</p><p class="t-note">A team of talented engineers.</p></li>
+</ul>
+<p class="t-label sub">Advisors</p>
+<ul class="who three" style="margin-top:22px">
+<li><h3 class="t-card">Vitaly Leokumovich</h3><p class="t-note">Lektra, cloud services provider.</p><a class="t-note" href="https://www.linkedin.com/in/leokumovich/" target="_blank" rel="noopener noreferrer" aria-label="Vitaly Leokumovich on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+<li><h3 class="t-card">Arthur Osmanov</h3><p class="t-note">Branding and user experience.</p><a class="t-note" href="https://www.linkedin.com/in/arthur-osmanov/" target="_blank" rel="noopener noreferrer" aria-label="Arthur Osmanov on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+<li><h3 class="t-card">Rob Matzkin</h3><p class="t-note">Revenue architecture, go-to-market execution, and the enterprise motion.</p><a class="t-note" href="https://www.linkedin.com/in/rob-j-matzkin-06027634/" target="_blank" rel="noopener noreferrer" aria-label="Rob Matzkin on LinkedIn (opens in a new tab)">LinkedIn ↗</a></li>
+</ul>
+<p class="soc"><a class="t-note" href="/about/">About Publius</a></p>
+<p class="t-label sub">Our Supporters</p>
+<ul class="logos">
+<li><span><a href="https://cnp.benfranklin.org/" target="_blank" rel="noopener noreferrer" aria-label="Ben Franklin Technology Partners of Central &amp; Northern PA (opens in a new tab)"><img loading="lazy" decoding="async" src="/assets/home/supporter-benfranklin.png" alt="Ben Franklin Technology Partners, Central &amp; Northern Pennsylvania" style="height:48px"></a></span><p class="t-note">Our Investors</p></li>
+<li><span><a href="https://aws.amazon.com/" target="_blank" rel="noopener noreferrer" aria-label="Amazon Web Services (opens in a new tab)"><img loading="lazy" decoding="async" src="/assets/home/supporter-aws.png" alt="AWS" style="height:32px"></a></span><p class="t-note">Our Sponsors</p></li>
+<li><span><img loading="lazy" decoding="async" src="/assets/home/supporter-innovative.png" alt="Innovative Solutions, AWS Premier Tier Services Partner and Publius technology partner" style="height:28px"></span><p class="t-note">Our Technology Partners</p></li>
+</ul>
 </div>
 </section>
 
-<!-- FAQ -->
-<section style="padding:clamp(96px,9vw,128px) 0;background:oklch(0.985 0.005 85);border-top:1px solid oklch(0.86 0.005 80)">
-<div style="max-width:896px;margin:0 auto;padding:0 24px;box-sizing:border-box">
-<p class="t-label" style="margin:0 0 24px;color:#4F4D4A">Common Questions</p>
-<h2 class="t-section" style="margin:0 0 40px">Frequently asked</h2>
-<div style="border-bottom:1px solid oklch(0.86 0.005 80)">
-<details style="border-top:1px solid oklch(0.86 0.005 80)">
+<section style="border-top:1px solid #E3DFD7">
+<div class="in two">
+<h2 class="t-section">Common questions</h2>
+<div class="faq">
+<details>
 <summary class="t-question">Who is Publius for?</summary>
 <p class="t-body" style="margin:0 0 24px;max-width:720px;color:#4F4D4A">Solo attorneys and small litigation firms with document-heavy cases, civil and criminal.</p>
 </details>
-<details style="border-top:1px solid oklch(0.86 0.005 80)">
+<details>
 <summary class="t-question">Do we have to replace Clio?</summary>
 <p class="t-body" style="margin:0 0 24px;max-width:720px;color:#4F4D4A">No. Publius connects to it and works on the case record.</p>
 </details>
-<details style="border-top:1px solid oklch(0.86 0.005 80)">
+<details>
 <summary class="t-question">Do we need an IT team?</summary>
 <p class="t-body" style="margin:0 0 24px;max-width:720px;color:#4F4D4A">Not for In-Cloud. We host and maintain it. Private Cloud is also managed by Publius.</p>
 </details>
-<details style="border-top:1px solid oklch(0.86 0.005 80)">
+<details>
 <summary class="t-question">How long does it take to start?</summary>
 <p class="t-body" style="margin:0 0 24px;max-width:720px;color:#4F4D4A">Most firms are up and running within a week on In-Cloud.</p>
 </details>
-<details style="border-top:1px solid oklch(0.86 0.005 80)">
+<details>
 <summary class="t-question">Does Publius replace attorney review?</summary>
 <p class="t-body" style="margin:0 0 24px;max-width:720px;color:#4F4D4A">No. Publius organizes the record and prepares drafts. An attorney reviews everything before it is used.</p>
 </details>
@@ -359,18 +290,10 @@ details[open] summary::after{content:"–"}
 </div>
 </section>
 
-<!-- Closing CTA -->
-<section class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5">
-<div style="max-width:1240px;margin:0 auto;padding:clamp(96px,9vw,128px) 24px;box-sizing:border-box;display:flex;flex-wrap:wrap;align-items:flex-end;gap:40px">
-<div style="flex:2 1 480px;min-width:0">
-<h2 class="t-section" style="margin:0;color:#FAFAF5;text-wrap:balance">Bring one matter.</h2>
-<p class="t-lead t-dark" style="margin:20px 0 0;max-width:576px">Start with one real question on one real case, and see what Publius finds.</p>
-</div>
-<div style="flex:1 1 240px;display:flex;justify-content:flex-end">
-<a class="t-button" href="/demo/" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:2px;background:#FAFAF5;color:#0A0A0A;white-space:nowrap"><span>Request a Pilot</span><span aria-hidden="true">→</span></a>
-</div>
-</div>
+<section class="last">
+<div class="in"><div><h2 class="t-section">Bring one matter.</h2><p class="t-lead">Start with one real question on one real case, and see what Publius finds.</p></div><a class="t-button btn" href="/demo/">Request a Pilot <span aria-hidden="true">→</span></a></div>
 </section>
+</div>
 
 <!-- Footer with link columns (R4) -->
 <footer class="on-dark" style="background:linear-gradient(#1a1408 0%,#211808 45%,#1a1206 100%);color:#FAFAF5;border-top:1px solid rgba(255,255,255,0.1)">
