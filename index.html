@@ -132,7 +132,8 @@ details[open] summary::after{content:"–"}
 .hm .quote{text-align:center}
 .hm .quote blockquote{max-width:680px;margin:0 auto;font:italic 400 clamp(25px,2.6vw,34px)/1.3 "Cormorant Garamond",ui-serif,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
 .hm .quote img{display:block;width:52px;height:52px;margin:26px auto 12px;border-radius:50%;object-fit:cover}
-.hm .quote .t-note:last-child{margin-top:14px}
+.hm .quote .voice+.voice{margin-top:56px;padding-top:48px;border-top:1px solid var(--line)}
+.hm .quote .firm{margin-top:4px}
 .hm .who{display:grid;gap:30px 40px;margin-top:36px}
 .hm .who .role{margin-top:4px;color:var(--gold)}
 .hm .who .t-note:not(.role):not(a){margin-top:8px}
@@ -165,7 +166,7 @@ details[open] summary::after{content:"–"}
 <div class="head">
 <div><p class="t-label" style="margin:0 0 20px">For solo and small litigation firms</p>
 <h1 class="t-title">From raw client data to court-ready work.</h1></div>
-<div><p class="t-lead">Publius reads the case file, shows what happened and where it says so, then helps you research, draft and meet your deadlines.</p>
+<div><p class="t-lead">Publius turns the case file into a chronology linked to its sources, then helps you research, draft and meet deadlines.</p>
 <div class="acts"><a class="t-button btn" href="/demo/">Request a Pilot <span aria-hidden="true">→</span></a><a class="t-note more" href="/process/">See how it works</a></div></div>
 </div>
 <div class="top"><img src="/assets/home/screen-case-details.webp" width="2400" height="1059" alt="The Details tab of a rear-end collision case in Publius, with the case description, facts and claims" fetchpriority="high"></div>
@@ -229,11 +230,18 @@ details[open] summary::after{content:"–"}
 
 <section class="soft quote">
 <div class="in">
+<figure class="voice">
 <blockquote>“This is exactly what solo practitioners have needed for years.”</blockquote>
 <img loading="lazy" src="/assets/home/attorney-headshot.jpg" alt="Alex Meyerovich, M.C.Law Group" width="52" height="52">
 <p class="t-note" style="color:#0F0D0B">Alex Meyerovich, Immigration Court Attorney</p>
-<p class="t-note">M.C.Law Group</p>
-<p class="t-note">Publius is currently piloting with litigation teams on document-heavy matters.</p>
+<p class="t-note firm">M.C.Law Group</p>
+</figure>
+<figure class="voice">
+<blockquote>“What I like about Publius is I can ask, ‘Didn’t he say just the opposite in his deposition?’”</blockquote>
+<img loading="lazy" src="/assets/home/jim-roberti.jpg" alt="Jim Roberti, Roberti Law" width="52" height="52">
+<p class="t-note" style="color:#0F0D0B">Jim Roberti, Real Estate Litigation Attorney</p>
+<p class="t-note firm">Roberti Law</p>
+</figure>
 </div>
 </section>
 
