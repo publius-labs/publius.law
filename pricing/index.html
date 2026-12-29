@@ -38,15 +38,12 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 .gs-plan li{position:relative;padding:0 0 8px 16px;font-size:14px;line-height:1.5;color:#4F4D4A}
 .gs-plan li.gs-plan-cap{font-weight:600;color:#1a1408}
 .gs-plan li:before{content:"–";position:absolute;left:0;top:0;color:#7e5e22}
-.gs-plan-units{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 0;padding:16px 0 0;border-top:1px solid #dcd6ca}
-.gs-plan-units p{margin:0;font-size:14px;color:#4F4D4A;line-height:1.5}
-.gs-plan-units strong{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:500;color:#7e5e22;margin-right:6px}
 .gs-plan-rec{background:#14110b;border-color:#14110b;color:#f4f1ea}
 .gs-plan-rec:hover{border-color:#c9a45c}
-.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec .gs-plan-units p,.gs-plan-rec .gs-plan-billed,.gs-plan-rec li{color:rgba(250,250,245,.8)}
-.gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before,.gs-plan-rec .gs-plan-units strong{color:#c9a45c}
+.gs-plan-rec .gs-plan-audience,.gs-plan-rec .gs-plan-price span,.gs-plan-rec .gs-plan-billed,.gs-plan-rec li{color:rgba(250,250,245,.8)}
+.gs-plan-rec .gs-plan-seats,.gs-plan-rec li:before{color:#c9a45c}
 .gs-plan-rec .gs-plan-includes,.gs-plan-rec li.gs-plan-cap{color:#f4f1ea}
-.gs-plan-rec .gs-plan-includes,.gs-plan-rec .gs-plan-units{border-top-color:#3d3527}
+.gs-plan-rec .gs-plan-includes{border-top-color:#3d3527}
 .gs-plan-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;background:#c9a45c;color:#14110b;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .gs-plan-lead{margin:0 0 22px;max-width:40rem;font-size:16px;line-height:1.6;color:#4F4D4A}
 .gs-options{display:grid;gap:16px;margin-top:16px}
@@ -141,7 +138,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <li>Timeline, facts and claims</li>
 <li>Drafting from templates</li>
 </ul>
-<div class="gs-plan-units"><p><strong><span data-annual="$24.90" data-monthly="$29.90">$24.90</span></strong>per case</p><p><strong><span data-annual="$8.30" data-monthly="$9.97">$8.30</span></strong>per document</p></div>
 </a>
 <a class="gs-plan gs-plan-rec" href="/get-started/">
 <div class="gs-plan-top"><p class="gs-plan-name">Premium</p><span class="gs-plan-badge">Recommended</span></div>
@@ -151,19 +147,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,t
 <p class="gs-plan-price">$0 <span>/ month</span></p>
 <p class="gs-plan-promo">$0 for the next 30 days</p>
 <p class="gs-plan-seats">One attorney</p>
-<p class="gs-plan-includes">Everything in Solo, plus:</p>
+<p class="gs-plan-includes">Includes:</p>
 <ul>
 <li class="gs-plan-cap">25 open cases</li>
 <li class="gs-plan-cap">50 files per case</li>
 <li class="gs-plan-cap">60 new documents a month</li>
+<li>Answers cited to the source</li>
+<li>Timeline, facts and claims</li>
+<li>Drafting from templates</li>
 <li>Case law and cite checks</li>
 <li>Clio, Google and Outlook</li>
 <li>Playbook tasks and deadlines</li>
 </ul>
-<div class="gs-plan-units"><p><strong><span data-annual="$13.96" data-monthly="$15.96">$13.96</span></strong>per case</p><p><strong><span data-annual="$5.82" data-monthly="$6.65">$5.82</span></strong>per document</p></div>
 </a>
 </div>
-<p class="gs-footnote">Per-case and per-document prices assume the full allowance is used. A document is a new draft, memo, letter or review; revisions do not count.</p>
+<p class="gs-footnote">A document is a new draft, memo, letter or review; revisions do not count.</p>
 <p class="gs-choose"><a class="t-button inline-flex items-center justify-center gap-2 rounded-[2px] transition-opacity duration-200 px-7 py-[14px] whitespace-nowrap bg-[#0A0A0A] text-[#FAFAF5] hover:opacity-85" href="/get-started/"><span>Choose a Plan</span><span aria-hidden="true" class="ml-1">→</span></a></p>
 <p class="t-label text-muted-foreground" style="margin:48px 0 12px">Add capacity</p>
 <p class="gs-plan-lead">Need more capacity, or a different deployment? These options can be added to any plan.</p>
